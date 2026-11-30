@@ -50,3 +50,10 @@ jobs:
             git push origin main || true
             echo "🚀 News updated."
           fi
+
+      - name: Purge jsDelivr CDN Cache
+        if: always()
+        run: |
+          for p in news/latest.json api/news.json api.json; do
+            curl -sI "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/data/$p" >/dev/null || true
+          done

@@ -1,165 +1,184 @@
 import {
   Competition,
+  CompetitionScorers,
+  CompetitionStandings,
   Fixture,
+  MatchEventsData,
   MatchLineups,
   MatchStatistics,
-  MatchEventsData,
-  CompetitionStandings,
-  CompetitionScorers,
-  NewsItem,
   NewsArticle,
+  NewsItem,
   SyncMeta,
-  MatchPreviewData
-} from '../types.js';
+} from '../types';
 
-// Live GitHub Raw data endpoint and local fallback
-const RAW_BASE_URL = 'https://raw.githubusercontent.com/Mubthaseem/zetasports-flutter/main/data';
+const CDN_BASE_URL =
+  'https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data';
+const PAGES_BASE_URL =
+  'https://mubthaseem.github.io/zetasports-flutter/data';
+const RAW_BASE_URL =
+  'https://raw.githubusercontent.com/Mubthaseem/zetasports-flutter/main/data';
 const LOCAL_BASE_URL = './data';
 
-async function fetchJson<T>(path: string): Promise<T | null> {
-  const cacheBuster = `?_t=${Date.now()}`;
-  const isLocalhost = typeof window !== 'undefined' && 
-    (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+const memCache = new Map<string, { ts: number; data: unknown }>();
 
-  const primaryUrl = isLocalhost 
-    ? `${LOCAL_BASE_URL}/${path}${cacheBuster}` 
-    : `${RAW_BASE_URL}/${path}${cacheBuster}`;
-
-  const fallbackUrl = isLocalhost 
-    ? `${RAW_BASE_URL}/${path}${cacheBuster}` 
-    : `${LOCAL_BASE_URL}/${path}${cacheBuster}`;
-
-  try {
-    const res = await fetch(primaryUrl);
-    if (res.ok) {
-      return await res.json() as T;
-    }
-  } catch {
-    // Primary failed, continue to fallback
+async function fetchJson<T>(path: string, ttlMs = 60_000): Promise<T | null> {
+  const now = Date.now();
+  const hit = memCache.get(path);
+  if (hit && now - hit.ts < ttlMs) {
+    return hit.data as T;
   }
 
-  try {
-    const res = await fetch(fallbackUrl);
-    if (res.ok) {
-      return await res.json() as T;
+  const cacheBuster = ttlMs <= 20_000 ? `?_t=${Math.floor(now / 15_000)}` : '';
+  const sources = [
+    `${LOCAL_BASE_URL}/${path}${cacheBuster}`,
+    `${CDN_BASE_URL}/${path}`,
+    `${RAW_BASE_URL}/${path}${cacheBuster}`,
+  ];
+
+  for (const url of sources) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) {
+        const parsed = (await res.json()) as T;
+        memCache.set(path, { ts: now, data: parsed });
+        return parsed;
+      }
+    } catch {
+      // Try next mirror
     }
-  } catch (err) {
-    console.warn(`[DataAPI] Failed to load ${path}:`, err);
   }
   return null;
 }
 
-// In-memory cache for ultra-fast single bundle delivery
-let cachedBundle: { generatedAt: string; matches: any[]; standings?: any } | null = null;
-let lastBundleFetch = 0;
-
-async function getLiveBundle() {
-  const now = Date.now();
-  if (cachedBundle && (now - lastBundleFetch < 15000)) {
-    return cachedBundle;
-  }
-  const bundle = await fetchJson<any>('live_bundle.json');
-  if (bundle) {
-    cachedBundle = bundle;
-    lastBundleFetch = now;
-  }
-  return cachedBundle;
-}
-
-function isMatchLive(m: Fixture): boolean {
+export function isMatchLive(m: Fixture): boolean {
   const status = String(m?.status || '').toUpperCase();
   const minute = String(m?.minute || '').toUpperCase().trim();
-  if (minute === 'FT' || minute === 'AET' || minute === 'PEN' || minute === 'CANC' || minute === 'PST') {
+  if (
+    minute === 'FT' ||
+    minute === 'AET' ||
+    minute === 'PEN' ||
+    minute === 'CANC' ||
+    minute === 'PST'
+  ) {
     return false;
   }
   return status === 'IN_PLAY' || status === 'PAUSED' || status === 'LIVE';
 }
 
 export const DataAPI = {
+  clearCache() {
+    memCache.clear();
+  },
+
+  getEndpoints() {
+    const pagesOrigin =
+      typeof window !== 'undefined' && window.location.hostname.includes('github.io')
+        ? new URL('./data/', window.location.href).href.replace(/\/$/, '')
+        : PAGES_BASE_URL;
+
+    return {
+      cdnBase: CDN_BASE_URL,
+      pagesBase: pagesOrigin,
+      rawBase: RAW_BASE_URL,
+      list: [
+        {
+          id: 'matches',
+          name: 'Matches Feed',
+          path: 'api/matches.json',
+          desc: 'Live in-play matches, today schedule, 30d upcoming fixtures, and 7d results.',
+        },
+        {
+          id: 'leagues',
+          name: 'Leagues, Standings & Scorers',
+          path: 'api/leagues.json',
+          desc: 'All 26+ competitions with full standings tables and top scorer leaderboards.',
+        },
+        {
+          id: 'news',
+          name: 'Football News Feed',
+          path: 'api/news.json',
+          desc: 'Latest global football headlines, summaries, and active article bodies.',
+        },
+        {
+          id: 'details',
+          name: 'Match Details Feed',
+          path: 'api/details.json',
+          desc: 'Pre-match previews, starting lineups, events, and team statistics.',
+        },
+        {
+          id: 'meta',
+          name: 'Sync Metadata',
+          path: 'meta.json',
+          desc: 'Platform health check, last successful sync timestamp, and active counts.',
+        },
+      ],
+    };
+  },
+
   async getMeta(): Promise<SyncMeta | null> {
-    return fetchJson<SyncMeta>('meta.json');
+    return fetchJson<SyncMeta>('meta.json', 15_000);
   },
 
   async getCompetitions(): Promise<Competition[]> {
-    return (await fetchJson<Competition[]>('competitions.json')) || [];
-  },
-
-  async getTodayFixtures(): Promise<Fixture[]> {
-    return (await fetchJson<Fixture[]>('fixtures/today.json')) || [];
+    return (await fetchJson<Competition[]>('competitions.json', 300_000)) || [];
   },
 
   async getLiveFixtures(): Promise<Fixture[]> {
-    const bundle = await getLiveBundle();
-    if (bundle && Array.isArray(bundle.matches) && bundle.matches.length > 0) {
-      return (bundle.matches as Fixture[]).filter(isMatchLive);
-    }
-    const live = (await fetchJson<Fixture[]>('fixtures/live.json')) || [];
+    const live = (await fetchJson<Fixture[]>('fixtures/live.json', 15_000)) || [];
     return live.filter(isMatchLive);
   },
 
+  async getTodayFixtures(): Promise<Fixture[]> {
+    return (await fetchJson<Fixture[]>('fixtures/today.json', 30_000)) || [];
+  },
+
   async getUpcomingFixtures(): Promise<Fixture[]> {
-    return (await fetchJson<Fixture[]>('fixtures/upcoming.json')) || [];
+    return (await fetchJson<Fixture[]>('fixtures/upcoming.json', 120_000)) || [];
   },
 
   async getResultsFixtures(): Promise<Fixture[]> {
-    return (await fetchJson<Fixture[]>('fixtures/results.json')) || [];
+    return (await fetchJson<Fixture[]>('fixtures/results.json', 120_000)) || [];
+  },
+
+  async findMatchById(matchId: string): Promise<Fixture | null> {
+    const [live, today, upcoming, results] = await Promise.all([
+      this.getLiveFixtures(),
+      this.getTodayFixtures(),
+      this.getUpcomingFixtures(),
+      this.getResultsFixtures(),
+    ]);
+    return (
+      [...live, ...today, ...upcoming, ...results].find(
+        (m) => String(m.id) === String(matchId)
+      ) || null
+    );
   },
 
   async getStandings(competitionId: string): Promise<CompetitionStandings | null> {
-    const bundle = await getLiveBundle();
-    if (bundle && bundle.standings && (competitionId === '516' || competitionId === 'algerian-ligue-1')) {
-      return {
-        competitionId: '516',
-        competitionName: 'Algerian Ligue 1',
-        updatedAt: bundle.generatedAt,
-        table: bundle.standings
-      } as any;
-    }
-    return fetchJson<CompetitionStandings>(`matches/standings/${competitionId}.json`);
+    return fetchJson<CompetitionStandings>(`matches/standings/${competitionId}.json`, 180_000);
   },
 
   async getScorers(competitionId: string): Promise<CompetitionScorers | null> {
-    return fetchJson<CompetitionScorers>(`matches/scorers/${competitionId}.json`);
+    return fetchJson<CompetitionScorers>(`matches/scorers/${competitionId}.json`, 180_000);
   },
 
   async getMatchLineups(matchId: string): Promise<MatchLineups | null> {
-    const bundle = await getLiveBundle();
-    const found = bundle?.matches?.find((m: any) => String(m.id) === String(matchId) || String(m.matchId) === String(matchId));
-    if (found && found.lineups) {
-      return { matchId, ...found.lineups };
-    }
-    return fetchJson<MatchLineups>(`matches/lineups/${matchId}.json`);
+    return fetchJson<MatchLineups>(`matches/lineups/${matchId}.json`, 60_000);
   },
 
   async getMatchStats(matchId: string): Promise<MatchStatistics | null> {
-    const bundle = await getLiveBundle();
-    const found = bundle?.matches?.find((m: any) => String(m.id) === String(matchId) || String(m.matchId) === String(matchId));
-    if (found && found.stats) {
-      return { matchId, ...found.stats };
-    }
-    return fetchJson<MatchStatistics>(`matches/statistics/${matchId}.json`);
+    return fetchJson<MatchStatistics>(`matches/statistics/${matchId}.json`, 60_000);
   },
 
   async getMatchEvents(matchId: string): Promise<MatchEventsData | null> {
-    const bundle = await getLiveBundle();
-    const found = bundle?.matches?.find((m: any) => String(m.id) === String(matchId) || String(m.matchId) === String(matchId));
-    if (found && found.events) {
-      return { matchId, events: found.events, updatedAt: found.updatedAt || new Date().toISOString() };
-    }
-    return fetchJson<MatchEventsData>(`matches/events/${matchId}.json`);
-  },
-
-  async getMatchPreview(matchId: string): Promise<MatchPreviewData | null> {
-    return fetchJson<MatchPreviewData>(`matches/preview/${matchId}.json`);
+    return fetchJson<MatchEventsData>(`matches/events/${matchId}.json`, 30_000);
   },
 
   async getLatestNews(): Promise<NewsItem[]> {
-    return (await fetchJson<NewsItem[]>('news/latest.json')) || [];
+    return (await fetchJson<NewsItem[]>('news/latest.json', 120_000)) || [];
   },
 
   async getNewsArticle(articleId: string): Promise<NewsArticle | null> {
-    return fetchJson<NewsArticle>(`news/articles/${articleId}.json`);
-  }
+    return fetchJson<NewsArticle>(`news/articles/${articleId}.json`, 300_000);
+  },
 };
-
-

@@ -19,7 +19,7 @@ export class DataStorage {
         path.resolve(__dirname, '../../../data'),
         path.resolve(__dirname, '../../data')
       ];
-      this.baseDir = candidates.find(c => fs.existsSync(c)) || path.resolve(process.cwd(), 'data');
+      this.baseDir = candidates.find(c => fs.existsSync(c)) || path.resolve(__dirname, '../../../data');
     }
   }
 
@@ -34,7 +34,7 @@ export class DataStorage {
   /**
    * Atomically writes JSON to disk: writes to temp file first then renames.
    */
-  public async writeJson<T>(relPath: string, data: T): Promise<void> {
+  public async writeJson<T>(relPath: string, data: T, minify = false): Promise<void> {
     const fullPath = this.resolvePath(relPath);
     const dir = path.dirname(fullPath);
 
@@ -43,7 +43,7 @@ export class DataStorage {
     }
 
     const tmpPath = `${fullPath}.tmp.${Date.now()}.${Math.random().toString(36).slice(2, 6)}`;
-    const jsonString = JSON.stringify(data, null, 2);
+    const jsonString = minify ? JSON.stringify(data) : JSON.stringify(data, null, 2);
 
     // Validate that it serializes correctly and is not empty
     if (!jsonString || jsonString.length < 2) {

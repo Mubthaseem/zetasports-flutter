@@ -46,8 +46,18 @@ export async function buildApiBundle(): Promise<void> {
 
   const generatedAt = new Date().toISOString();
   const apiKey = 'zeta_public_free_feed';
+  const cdnBase = 'https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data';
   const repoRawBase = 'https://raw.githubusercontent.com/Mubthaseem/zetasports-flutter/main/data';
   const pagesBase = 'https://mubthaseem.github.io/zetasports-flutter/data';
+
+  // Keep only articles referenced by current news headlines so bundles stay fast (<500 KB)
+  const activeNewsIds = new Set(news.map((n: any) => String(n.id)));
+  const activeArticles: Record<string, any> = {};
+  for (const [id, art] of Object.entries(articles)) {
+    if (activeNewsIds.has(id)) {
+      activeArticles[id] = art;
+    }
+  }
 
   const summary = {
     competitionsCount: competitions.length,
@@ -56,7 +66,7 @@ export async function buildApiBundle(): Promise<void> {
     upcomingMatches: upcoming.length,
     resultsMatches: results.length,
     newsHeadlinesCount: news.length,
-    fullArticlesCount: Object.keys(articles).length,
+    fullArticlesCount: Object.keys(activeArticles).length,
     standingsLeaguesCount: Object.keys(standings).length,
     scorersLeaguesCount: Object.keys(scorers).length,
     previewsCount: Object.keys(previews).length,
@@ -67,22 +77,27 @@ export async function buildApiBundle(): Promise<void> {
 
   const endpointLinks = {
     master: {
+      cdn: `${cdnBase}/api.json`,
       raw: `${repoRawBase}/api.json`,
       pages: `${pagesBase}/api.json`
     },
     matches: {
+      cdn: `${cdnBase}/api/matches.json`,
       raw: `${repoRawBase}/api/matches.json`,
       pages: `${pagesBase}/api/matches.json`
     },
     news: {
+      cdn: `${cdnBase}/api/news.json`,
       raw: `${repoRawBase}/api/news.json`,
       pages: `${pagesBase}/api/news.json`
     },
     leagues: {
+      cdn: `${cdnBase}/api/leagues.json`,
       raw: `${repoRawBase}/api/leagues.json`,
       pages: `${pagesBase}/api/leagues.json`
     },
     details: {
+      cdn: `${cdnBase}/api/details.json`,
       raw: `${repoRawBase}/api/details.json`,
       pages: `${pagesBase}/api/details.json`
     }
@@ -93,7 +108,7 @@ export async function buildApiBundle(): Promise<void> {
     status: 'success',
     meta: {
       platform: 'Zeta Sports Open Football API',
-      version: '1.2.0',
+      version: '2.0.0',
       generatedAt,
       provider: meta.provider || 'FotMob Free Public Gateway',
       apiKey,
@@ -106,7 +121,7 @@ export async function buildApiBundle(): Promise<void> {
     upcoming,
     results,
     news,
-    articles,
+    articles: activeArticles,
     standings,
     scorers,
     previews,
@@ -143,14 +158,15 @@ export async function buildApiBundle(): Promise<void> {
       platform: 'Zeta Sports Open Football API - News & Articles Feed',
       generatedAt,
       apiKey,
+      articleBaseUrl: `${cdnBase}/news/articles`,
       summary: {
         newsHeadlinesCount: news.length,
-        fullArticlesCount: Object.keys(articles).length
+        fullArticlesCount: Object.keys(activeArticles).length
       },
       endpoints: endpointLinks.news
     },
     news,
-    articles
+    articles: activeArticles
   };
 
   // 4. MODULAR LEAGUES & STANDINGS & SCORERS ENDPOINT (api/leagues.json)
@@ -199,12 +215,12 @@ export async function buildApiBundle(): Promise<void> {
     fs.mkdirSync(apiDir, { recursive: true });
   }
 
-  // Write all bundles
-  await storage.writeJson('api.json', masterBundle);
-  await storage.writeJson('api/matches.json', matchesBundle);
-  await storage.writeJson('api/news.json', newsBundle);
-  await storage.writeJson('api/leagues.json', leaguesBundle);
-  await storage.writeJson('api/details.json', detailsBundle);
+  // Write minified bundles for fast edge-CDN delivery
+  await storage.writeJson('api.json', masterBundle, true);
+  await storage.writeJson('api/matches.json', matchesBundle, true);
+  await storage.writeJson('api/news.json', newsBundle, true);
+  await storage.writeJson('api/leagues.json', leaguesBundle, true);
+  await storage.writeJson('api/details.json', detailsBundle, true);
 
   const masterKb = Math.round(JSON.stringify(masterBundle).length / 1024);
   const matchesKb = Math.round(JSON.stringify(matchesBundle).length / 1024);

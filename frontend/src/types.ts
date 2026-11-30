@@ -1,4 +1,11 @@
-export type MatchStatus = 'SCHEDULED' | 'IN_PLAY' | 'PAUSED' | 'FINISHED' | 'POSTPONED' | 'CANCELLED';
+export type MatchStatus =
+  | 'SCHEDULED'
+  | 'IN_PLAY'
+  | 'PAUSED'
+  | 'LIVE'
+  | 'FINISHED'
+  | 'POSTPONED'
+  | 'CANCELLED';
 
 export interface Competition {
   id: string;
@@ -48,25 +55,27 @@ export interface Fixture {
 }
 
 export interface MatchEvent {
-  id: string;
-  type: 'GOAL' | 'ASSIST' | 'CARD_YELLOW' | 'CARD_RED' | 'SUBSTITUTION' | 'VAR' | 'PENALTY_MISS';
-  minute: number;
+  id?: string;
+  type: string;
+  minute: number | string;
   extraTimeMinute?: number;
-  teamId: string;
-  playerName: string;
+  teamId?: string;
+  team?: string;
+  playerName?: string;
+  player?: string;
   assistPlayerName?: string;
+  assist?: string | null;
   subOffPlayerName?: string;
-  description?: string;
+  description?: string | null;
 }
 
 export interface LineupPlayer {
   id: string;
   name: string;
   number: number | string;
-  position: 'GK' | 'DF' | 'MF' | 'FW' | 'SUB';
+  position: string;
   rating?: number | null;
   captain?: boolean;
-  grid?: string;
 }
 
 export interface TeamLineup {
@@ -78,9 +87,11 @@ export interface TeamLineup {
 
 export interface MatchLineups {
   matchId: string;
-  updatedAt: string;
-  home: TeamLineup;
-  away: TeamLineup;
+  updatedAt?: string;
+  home?: TeamLineup;
+  away?: TeamLineup;
+  home_formation?: string;
+  away_formation?: string;
 }
 
 export interface StatItem {
@@ -92,13 +103,13 @@ export interface StatItem {
 
 export interface MatchStatistics {
   matchId: string;
-  updatedAt: string;
-  stats: StatItem[];
+  updatedAt?: string;
+  stats?: StatItem[];
 }
 
 export interface MatchEventsData {
   matchId: string;
-  updatedAt: string;
+  updatedAt?: string;
   events: MatchEvent[];
 }
 
@@ -106,8 +117,7 @@ export interface StandingRow {
   position: number;
   teamId: string;
   teamName: string;
-  shortName: string;
-  logoUrl: string;
+  teamLogoUrl: string;
   played: number;
   won: number;
   drawn: number;
@@ -117,13 +127,12 @@ export interface StandingRow {
   goalDifference: number;
   points: number;
   form?: string[];
-  qualificationZone?: string;
 }
 
 export interface CompetitionStandings {
   competitionId: string;
   competitionName: string;
-  season: string;
+  season?: string;
   updatedAt: string;
   table: StandingRow[];
 }
@@ -138,13 +147,12 @@ export interface TopScorer {
   goals: number;
   assists?: number;
   penalties?: number;
-  playedMatches?: number;
+  matchesPlayed?: number;
 }
 
 export interface CompetitionScorers {
   competitionId: string;
   competitionName: string;
-  season: string;
   updatedAt: string;
   scorers: TopScorer[];
 }
@@ -152,23 +160,16 @@ export interface CompetitionScorers {
 export interface NewsItem {
   id: string;
   title: string;
-  description: string;
+  summary: string;
+  imageUrl: string;
   source: string;
-  sourceUrl: string;
-  imageUrl?: string;
   publishedAt: string;
+  url: string;
+  category?: string;
 }
 
-export interface NewsArticle {
-  id: string;
-  title: string;
-  subtitle?: string;
-  source: string;
-  sourceUrl: string;
-  imageUrl?: string;
-  publishedAt: string;
-  paragraphs: string[];
-  html?: string;
+export interface NewsArticle extends NewsItem {
+  content: string[];
   author?: string;
 }
 
@@ -179,64 +180,4 @@ export interface SyncMeta {
   lastSuccessfulSync: string;
   activeMatchesCount: number;
   totalCompetitions: number;
-  staleThresholdMinutes: {
-    live: number;
-    fixtures: number;
-    standings: number;
-    news: number;
-  };
 }
-
-export interface TeamFormMatch {
-  result: 'W' | 'D' | 'L';
-  score: string;
-  opponentId: string;
-  opponentName: string;
-  opponentLogo: string;
-  isHome: boolean;
-  date: string;
-}
-
-export interface MatchPollFact {
-  oddsType: string;
-  defaultLabel: string;
-  defaultText: string;
-  options: string[];
-}
-
-export interface MatchVenueInfo {
-  name: string;
-  city: string;
-  country: string;
-  capacity?: number;
-  surface?: string;
-}
-
-export interface MatchPreviewData {
-  matchId: string;
-  updatedAt: string;
-  tournament?: {
-    name: string;
-    round?: string;
-  };
-  venue?: MatchVenueInfo;
-  weather?: {
-    temperature: number;
-    description: string;
-  };
-  fifaRank?: {
-    home?: number;
-    away?: number;
-  };
-  teamForm?: {
-    home: TeamFormMatch[];
-    away: TeamFormMatch[];
-  };
-  poll?: {
-    facts: MatchPollFact[];
-  };
-  h2h?: {
-    summary: [number, number, number];
-  };
-}
-

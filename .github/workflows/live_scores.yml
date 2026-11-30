@@ -72,3 +72,10 @@ jobs:
             git push origin main || true
             echo "🚀 Fresh live data pushed to GitHub repository."
           fi
+
+      - name: Purge jsDelivr CDN Cache
+        if: always()
+        run: |
+          for p in meta.json fixtures/live.json fixtures/today.json api/matches.json api.json; do
+            curl -sI "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/data/$p" >/dev/null || true
+          done

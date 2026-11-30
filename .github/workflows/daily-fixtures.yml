@@ -49,3 +49,10 @@ jobs:
             git push origin main || true
             echo "🚀 Fixtures data updated."
           fi
+
+      - name: Purge jsDelivr CDN Cache
+        if: always()
+        run: |
+          for p in meta.json competitions.json fixtures/today.json fixtures/upcoming.json fixtures/results.json api/matches.json api/leagues.json api.json; do
+            curl -sI "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/data/$p" >/dev/null || true
+          done

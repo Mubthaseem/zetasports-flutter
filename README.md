@@ -1,176 +1,97 @@
-# ZETA SPORTS — Autonomous Football Data Platform
+# ZETA SPORTS — Free Open-Source Football JSON API & Embeddable Widgets
 
-> **100% Free, Automated Football Data Infrastructure powered by GitHub Actions, Static Public JSON Feeds, and GitHub Pages.**
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CDN Powered by jsDelivr](https://img.shields.io/badge/CDN-jsDelivr%20Multi--CDN-orange.svg)](https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/meta.json)
+[![Live Playground](https://img.shields.io/badge/Live-API%20Playground%20%26%20Embeds-2563eb.svg)](https://mubthaseem.github.io/zetasports-flutter/)
 
----
+**Zero API keys. Zero rate limits. 100% CORS-enabled static JSON & 1-line `<iframe>` widgets.**  
+Built for developers, student projects, React/Next.js/Flutter apps, Notion dashboards, and sports blogs across **26+ global football competitions**.
 
-## Overview
-
-**ZETA SPORTS** is a serverless, zero-cost football statistics and live score platform. It eliminates the need for expensive cloud servers, VPS, Firebase, Supabase, or paid sports API subscriptions by utilizing:
-
-1. **GitHub Free & GitHub Actions**: Automated scheduled workflows sync fixtures, live scores, lineups, player statistics, league tables, and global news.
-2. **Public JSON Repository Layer (`data/`)**: Version-controlled, static JSON feeds published directly to the repository and served via GitHub Pages.
-3. **FotMob Free Data Adapter**: Direct integration with FotMob's public Next.js endpoints with automated build ID discovery, request throttling, and schema validation.
-4. **React + Vite + Tailwind Broadcast Frontend (`frontend/`)**: A responsive dark sports broadcast web application with electric blue accents, interactive pitch formations, match timelines, and statistical comparisons.
+**Live Portal & Interactive Playground:** https://mubthaseem.github.io/zetasports-flutter/
 
 ---
 
-## System Architecture
+## Free Open JSON Endpoints (jsDelivr Multi-CDN)
 
-```
-                               ┌────────────────────────────────┐
-                               │       FotMob Public API        │
-                               │  (Next.js Endpoints & Feeds)   │
-                               └───────────────┬────────────────┘
-                                               │
-                                               ▼
-┌─────────────────────────────────────────────────────────────────────────────────┐
-│                           GITHUB ACTIONS SCHEDULERS                             │
-│                                                                                 │
-│   • live-scores.yml   (Every 5m)  ──► Fast In-Play Updates                      │
-│   • daily-fixtures.yml(Every 6h)  ──► 24+ Leagues Fixtures & Schedule           │
-│   • match-details.yml (Every 15m) ──► Pitch Lineups, Stats & Incident Timelines│
-│   • standings.yml     (Every 6h)  ──► Tables, Points & Top Scorers              │
-│   • news-sync.yml     (Every 30m) ──► Breaking Football News Feed               │
-│   • historical-sync.yml(Daily)    ──► Match Results Archiving                   │
-└──────────────────────────────────────┬──────────────────────────────────────────┘
-                                       │ (Atomic Validated Commits)
-                                       ▼
-┌─────────────────────────────────────────────────────────────────────────────────┐
-│                        PUBLIC JSON REPOSITORY DATA STORE                        │
-│                                                                                 │
-│   data/                                                                         │
-│     ├── meta.json                (Last sync timestamps & freshness metrics)     │
-│     ├── competitions.json        (24+ tournaments with capability flags)        │
-│     ├── fixtures/                                                               │
-│     │     ├── today.json         (Today's schedule & in-flight matches)         │
-│     │     ├── live.json          (Currently active in-play matches)             │
-│     │     ├── upcoming.json      (Next 7 days scheduled games)                 │
-│     │     └── results.json       (Completed past matches & scores)              │
-│     ├── matches/                                                                │
-│     │     ├── standings/         ({compId}.json - League tables & points)       │
-│     │     ├── scorers/           ({compId}.json - Top goalscorers & assists)    │
-│     │     ├── lineups/           ({matchId}.json - Starting XI, bench & grid)   │
-│     │     ├── statistics/        ({matchId}.json - Possession, shots, fouls)    │
-│     │     └── events/            ({matchId}.json - Goals, cards, VAR incidents) │
-│     └── news/                                                                   │
-│           └── latest.json        (Breaking football articles)                   │
-└──────────────────────────────────────┬──────────────────────────────────────────┘
-                                       │ (Vite Build & Static Deployment)
-                                       ▼
-┌─────────────────────────────────────────────────────────────────────────────────┐
-│                       ZETA SPORTS WEB BROADCAST APP                             │
-│                       (Hosted on GitHub Pages)                                  │
-│                                                                                 │
-│   • Home         • Live Scores    • Fixtures       • Results                    │
-│   • Competitions • Match Center   • Pitch Lineups  • Head-to-Head Stats         │
-│   • Standings    • Top Scorers    • Football News                               │
-└─────────────────────────────────────────────────────────────────────────────────┘
+| Feed | jsDelivr CDN URL | Contents |
+|---|---|---|
+| **Matches** | `https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/api/matches.json` | Live in-play matches, today's fixtures, 30d upcoming, 7d results |
+| **Leagues & Tables** | `https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/api/leagues.json` | Competitions, standings tables, top scorers |
+| **Football News** | `https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/api/news.json` | Latest headlines, summaries, and active article bodies |
+| **Match Details** | `https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/api/details.json` | Lineups, goal/card events, and match stats |
+| **Health & Meta** | `https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/meta.json` | Sync timestamp and active live match count |
+
+> **Mirrors:** Replace the base URL with `https://mubthaseem.github.io/zetasports-flutter/data/...` or `https://raw.githubusercontent.com/Mubthaseem/zetasports-flutter/main/data/...`.
+
+### Quickstart (`fetch` / `curl` / `Python`)
+
+```javascript
+const res = await fetch(
+  'https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/api/matches.json'
+);
+const { live, today, upcoming, results } = await res.json();
 ```
 
----
-
-## Tournament Coverage (24+ Competitions)
-
-| ID | Tournament | Category | Country | Standings | Scorers | Lineups | Stats |
-| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **47** | Premier League | Domestic League | England | Yes | Yes | Yes | Yes |
-| **42** | UEFA Champions League | European Cup | Europe | Yes | Yes | Yes | Yes |
-| **87** | LaLiga | Domestic League | Spain | Yes | Yes | Yes | Yes |
-| **55** | Serie A | Domestic League | Italy | Yes | Yes | Yes | Yes |
-| **54** | Bundesliga | Domestic League | Germany | Yes | Yes | Yes | Yes |
-| **53** | Ligue 1 | Domestic League | France | Yes | Yes | Yes | Yes |
-| **73** | UEFA Europa League | European Cup | Europe | Yes | Yes | Yes | Yes |
-| **10216**| UEFA Conference League | European Cup | Europe | Yes | Yes | Yes | Yes |
-| **132**| FA Cup | Domestic Cup | England | Cup | Yes | Yes | Yes |
-| **133**| Carabao Cup | Domestic Cup | England | Cup | Yes | Yes | Yes |
-| **138**| Copa del Rey | Domestic Cup | Spain | Cup | Yes | Yes | Yes |
-| **209**| DFB-Pokal | Domestic Cup | Germany | Cup | Yes | Yes | Yes |
-| **141**| Coppa Italia | Domestic Cup | Italy | Cup | Yes | Yes | Yes |
-| **130**| Major League Soccer (MLS) | Domestic League | USA | Yes | Yes | Yes | Yes |
-| **536**| Saudi Pro League | Domestic League | Saudi Arabia | Yes | Yes | Yes | Yes |
-| **264**| AFC Champions League | Continental | Asia | Yes | Yes | Yes | Yes |
-| **9380**| Indian Super League (ISL) | Domestic League | India | Yes | Yes | Yes | Yes |
-| **57** | Eredivisie | Domestic League | Netherlands | Yes | Yes | Yes | Yes |
-| **61** | Liga Portugal | Domestic League | Portugal | Yes | Yes | Yes | Yes |
-| **268**| Brasileirão Série A | Domestic League | Brazil | Yes | Yes | Yes | Yes |
-| **77** | FIFA World Cup | International | Global | Tournament | Yes | Yes | Yes |
-| **50** | UEFA EURO | International | Europe | Tournament | Yes | Yes | Yes |
-| **44** | Copa América | International | South America | Tournament | Yes | Yes | Yes |
-| **100**| Africa Cup of Nations | International | Africa | Tournament | Yes | Yes | Yes |
-| **9806**| UEFA Nations League | International | Europe | Yes | Yes | Yes | Yes |
-
----
-
-## Directory Structure
-
-```
-zetasports/
-├── .github/
-│   └── workflows/
-│       ├── live-scores.yml         # 5-min live score sync
-│       ├── daily-fixtures.yml      # 6-hour fixtures sync
-│       ├── match-details.yml       # 15-min lineups, stats, events sync
-│       ├── standings.yml           # 6-hour league tables & scorers sync
-│       ├── news-sync.yml           # 30-min news sync
-│       ├── historical-sync.yml     # Daily results maintenance
-│       └── deploy-pages.yml        # Build & deploy to GitHub Pages
-├── data/                           # Public static JSON repository
-│   ├── meta.json                   # Sync health & metadata
-│   ├── competitions.json           # Tracked competitions catalog
-│   ├── fixtures/                   # today, live, upcoming, results
-│   ├── matches/                    # standings, scorers, lineups, stats, events
-│   └── news/                       # latest.json
-├── data-pipeline/                  # TypeScript Data Sync Engine
-│   ├── src/
-│   │   ├── core/types.ts           # Canonical data models
-│   │   ├── config/competitions.ts  # 24+ tournament configurations
-│   │   ├── adapters/               # FotMob & IFootballDataProvider
-│   │   ├── utils/                  # Atomic storage & validator
-│   │   └── sync/                   # Sync CLI scripts
-│   ├── package.json
-│   └── tsconfig.json
-├── frontend/                       # React 18 + Vite + Tailwind Web App
-│   ├── src/
-│   │   ├── components/             # Navbar, Footer, MatchCard, PitchLineup, StatBar
-│   │   ├── pages/                  # Home, Live, Fixtures, Results, Match Center, Standings...
-│   │   ├── services/api.ts         # Public JSON client
-│   │   └── App.tsx
-│   ├── index.html
-│   └── vite.config.ts
-├── docs/
-│   ├── SETUP_GUIDE.md              # Detailed deployment & operations guide
-│   └── API_BUDGET.md               # Request quotas & rate limit budget
-└── README.md
-```
-
----
-
-## Quick Start (Local Setup)
-
-### 1. Run Data Sync Pipeline
 ```bash
-cd data-pipeline
-npm install
-
-# Run full initial data harvest:
-npm run sync:all
+curl -s "https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/meta.json"
 ```
 
-### 2. Launch React Frontend
-```bash
-cd ../frontend
-npm install
-npm run dev
+```python
+import requests
+data = requests.get(
+    "https://cdn.jsdelivr.net/gh/Mubthaseem/zetasports-flutter@main/data/api/leagues.json"
+).json()
 ```
-Open [http://localhost:3000](http://localhost:3000) to view the live dashboard.
 
 ---
 
-## Enabling GitHub Pages & Automatic Sync
+## 1-Line Embeddable `<iframe>` Widgets
 
-1. Go to your GitHub repository **Settings** > **Actions** > **General** > **Workflow permissions** and select **Read and write permissions**.
-2. Go to **Settings** > **Pages** > **Build and deployment** > **Source** and select **GitHub Actions**.
-3. Push to `main` or trigger `Deploy ZETA SPORTS to GitHub Pages` from the **Actions** tab.
+Generate customized widgets in the [**Embed Studio**](https://mubthaseem.github.io/zetasports-flutter/) or paste any URL below with `&theme=light` or `&theme=dark`:
 
-For complete documentation, see [`docs/SETUP_GUIDE.md`](./docs/SETUP_GUIDE.md) and [`docs/API_BUDGET.md`](./docs/API_BUDGET.md).
+| Widget | Embed URL |
+|---|---|
+| **Player / Top Scorer Card** | `https://mubthaseem.github.io/zetasports-flutter/?embed=player&league=47&rank=1&theme=dark` |
+| **Match Scoreboard Card** | `https://mubthaseem.github.io/zetasports-flutter/?embed=match&theme=light` |
+| **Live Scores Ticker** | `https://mubthaseem.github.io/zetasports-flutter/?embed=live&limit=8&theme=light` |
+| **League Standings Table** | `https://mubthaseem.github.io/zetasports-flutter/?embed=standings&league=47&limit=10&theme=light` |
+| **Top Scorers Leaderboard** | `https://mubthaseem.github.io/zetasports-flutter/?embed=scorers&league=47&limit=8&theme=dark` |
+| **Upcoming Fixtures** | `https://mubthaseem.github.io/zetasports-flutter/?embed=fixtures&league=47&limit=6&theme=light` |
+
+```html
+<iframe
+  src="https://mubthaseem.github.io/zetasports-flutter/?embed=player&league=47&rank=1&theme=dark"
+  width="100%"
+  height="240"
+  style="border:0;border-radius:16px;overflow:hidden;"
+  loading="lazy"
+  title="ZETA SPORTS Player Card"
+></iframe>
+```
+
+---
+
+## Architecture (10,000+ Concurrent Users at $0 Cost)
+
+1. **Automated Sync Workflows (`.github/workflows/`):** TypeScript `data-pipeline` syncs fixtures, live scores, standings, top scorers, and news on schedule and pushes static JSON to `data/`.
+2. **jsDelivr Multi-CDN + Auto-Purge:** Workflows automatically purge updated endpoints on `purge.jsdelivr.net`, keeping global edge caches fresh with unlimited bandwidth.
+3. **Resilient Frontend (`frontend/`):** React + Vite + Tailwind app deployed to GitHub Pages with in-memory caching, dual-CDN failover, visibility-aware polling, and strict in-play match filtering.
+
+## Local Development
+
+```bash
+# Sync fresh football data into data/
+npm ci --prefix data-pipeline
+npm run sync:fixtures --prefix data-pipeline
+npm run sync:live --prefix data-pipeline
+npm run sync:standings --prefix data-pipeline
+npm run sync:news --prefix data-pipeline
+
+# Run frontend locally
+npm ci --prefix frontend
+npm run dev --prefix frontend
+```
+
+## License
+
+[MIT](LICENSE)
