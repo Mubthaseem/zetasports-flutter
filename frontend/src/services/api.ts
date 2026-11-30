@@ -66,6 +66,15 @@ async function getLiveBundle() {
   return cachedBundle;
 }
 
+function isMatchLive(m: Fixture): boolean {
+  const status = String(m?.status || '').toUpperCase();
+  const minute = String(m?.minute || '').toUpperCase().trim();
+  if (minute === 'FT' || minute === 'AET' || minute === 'PEN' || minute === 'CANC' || minute === 'PST') {
+    return false;
+  }
+  return status === 'IN_PLAY' || status === 'PAUSED' || status === 'LIVE';
+}
+
 export const DataAPI = {
   async getMeta(): Promise<SyncMeta | null> {
     return fetchJson<SyncMeta>('meta.json');
@@ -82,9 +91,10 @@ export const DataAPI = {
   async getLiveFixtures(): Promise<Fixture[]> {
     const bundle = await getLiveBundle();
     if (bundle && Array.isArray(bundle.matches) && bundle.matches.length > 0) {
-      return bundle.matches as Fixture[];
+      return (bundle.matches as Fixture[]).filter(isMatchLive);
     }
-    return (await fetchJson<Fixture[]>('fixtures/live.json')) || [];
+    const live = (await fetchJson<Fixture[]>('fixtures/live.json')) || [];
+    return live.filter(isMatchLive);
   },
 
   async getUpcomingFixtures(): Promise<Fixture[]> {

@@ -40,12 +40,18 @@ export class FotMobAdapter implements IFootballDataProvider {
     try {
       const res = await this.fetchWithRetry('https://www.fotmob.com/', 2);
       const html = await res.text();
-      const match = html.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/);
+      const match = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
       if (match) {
         const data = JSON.parse(match[1]);
         if (data.buildId) {
           this.buildId = data.buildId;
           console.log(`[FotMobAdapter] Detected active buildId: ${this.buildId}`);
+        }
+      } else {
+        const fallbackMatch = html.match(/"buildId"\s*:\s*"([^"]+)"/);
+        if (fallbackMatch?.[1]) {
+          this.buildId = fallbackMatch[1];
+          console.log(`[FotMobAdapter] Detected active buildId (regex): ${this.buildId}`);
         }
       }
     } catch (e) {

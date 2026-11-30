@@ -18,12 +18,20 @@ export const StaleDataBanner: React.FC<Props> = ({ meta }) => {
 
   if (!isStale) return null;
 
+  const formatAge = (mins: number) => {
+    if (mins < 60) return `${mins} minutes ago`;
+    const hours = Math.floor(mins / 60);
+    if (hours < 24) return `${hours}h ${mins % 60}m ago`;
+    const days = Math.floor(hours / 24);
+    return `${days}d ${hours % 24}h ago`;
+  };
+
   return (
     <div className="bg-amber-50 border border-amber-200 text-amber-900 px-4 py-2.5 rounded-lg flex items-center justify-between gap-3 text-sm shadow-sm mb-4">
       <div className="flex items-center gap-2.5">
         <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
         <span>
-          <strong>Data freshness notice:</strong> Match data was last synchronized <strong>{diffMinutes} minutes ago</strong>. Scheduled GitHub Actions workflow may be awaiting run window.
+          <strong>Data freshness notice:</strong> Match data was last synchronized <strong>{formatAge(diffMinutes)}</strong>. Scheduled GitHub Actions workflow may be awaiting run window.
         </span>
       </div>
       <div className="hidden sm:flex items-center gap-1.5 text-xs text-amber-700 font-mono">

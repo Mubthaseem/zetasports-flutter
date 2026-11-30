@@ -1,9 +1,8 @@
 name: Daily Fixtures Sync
 
 on:
-  # Cron disabled: migrated to 24/7 autonomous Hugging Face Space (MUBTHAASEEM/zetasports-backend)
-  # schedule:
-  #   - cron: '0 */6 * * *'
+  schedule:
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 concurrency:

@@ -1,9 +1,8 @@
 name: Live Score & Telemetry Synchronizer
 
 on:
-  # Cron disabled: migrated to 24/7 autonomous Hugging Face Space (MUBTHAASEEM/zetasports-backend)
-  # schedule:
-  #   - cron: '*/5 * * * *'
+  schedule:
+    - cron: '*/15 * * * *'
   workflow_dispatch: # Manual trigger from GitHub Actions or Admin Panel
     inputs:
       match_id:
