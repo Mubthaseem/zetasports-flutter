@@ -5,6 +5,7 @@ import {
   ChevronLeft,
   Code2,
   ExternalLink,
+  Film,
   Flame,
   Globe,
   Layers,
@@ -12,9 +13,11 @@ import {
   Radio,
   RefreshCw,
   Search,
+  SlidersHorizontal,
   Trophy,
+  X,
 } from 'lucide-react';
-import { DataAPI } from './services/api';
+import { DataAPI, PlayerDirectoryEntry } from './services/api';
 import {
   Competition,
   CompetitionScorers,
@@ -29,8 +32,9 @@ import { EmbedParams, EmbedType, EmbedView } from './components/EmbedView';
 import { MatchCenterPage } from './pages/MatchCenterPage';
 import { OpenApiPage } from './pages/OpenApiPage';
 import { EmbedBuilderPage } from './pages/EmbedBuilderPage';
+import { VideoStudioPage } from './pages/VideoStudioPage';
 
-type Tab = 'home' | 'api' | 'embeds' | 'live' | 'fixtures' | 'standings' | 'news';
+type Tab = 'home' | 'api' | 'embeds' | 'video' | 'live' | 'fixtures' | 'standings' | 'news';
 
 function parseEmbedParams(): EmbedParams | null {
   if (typeof window === 'undefined') return null;
@@ -50,6 +54,23 @@ function parseEmbedParams(): EmbedParams | null {
     player: sp.get('player') || undefined,
     theme: sp.get('theme') === 'dark' ? 'dark' : 'light',
     limit: sp.get('limit') ? Number(sp.get('limit')) : 8,
+    bg1: sp.get('bg1') || undefined,
+    bg2: sp.get('bg2') || undefined,
+    angle: sp.get('angle') ? Number(sp.get('angle')) : undefined,
+    text: sp.get('text') || undefined,
+    muted: sp.get('muted') || undefined,
+    accent: sp.get('accent') || undefined,
+    border: sp.get('border') || undefined,
+    bw: sp.get('bw') ? Number(sp.get('bw')) : undefined,
+    radius: sp.get('radius') ? Number(sp.get('radius')) : undefined,
+    shadow: (sp.get('shadow') as EmbedParams['shadow']) || undefined,
+    font: (sp.get('font') as EmbedParams['font']) || undefined,
+    pad: (sp.get('pad') as EmbedParams['pad']) || undefined,
+    align: (sp.get('align') as EmbedParams['align']) || undefined,
+    logos: sp.get('logos') !== '0',
+    stats: sp.get('stats') !== '0',
+    header: sp.get('header') !== '0',
+    branding: sp.get('branding') !== '0',
   };
 }
 
@@ -71,8 +92,16 @@ export const App: React.FC = () => {
   const [upcomingMatches, setUpcomingMatches] = React.useState<Fixture[]>([]);
   const [resultsMatches, setResultsMatches] = React.useState<Fixture[]>([]);
   const [news, setNews] = React.useState<NewsItem[]>([]);
+  const [players, setPlayers] = React.useState<PlayerDirectoryEntry[]>([]);
   const [loading, setLoading] = React.useState(true);
   const [refreshing, setRefreshing] = React.useState(false);
+
+  const [favoriteLeagues, setFavoriteLeagues] = React.useState<string[]>(() =>
+    DataAPI.getCustomLeagues()
+  );
+  const [showCustomizeModal, setShowCustomizeModal] = React.useState(false);
+  const [proxyInput, setProxyInput] = React.useState(() => DataAPI.getProxyUrl());
+  const [customMatchInput, setCustomMatchInput] = React.useState('');
 
   const [fixtureMode, setFixtureMode] = React.useState<'upcoming' | 'results'>('upcoming');
   const [selectedCompId, setSelectedCompId] = React.useState<string>('47');
@@ -85,7 +114,7 @@ export const App: React.FC = () => {
       DataAPI.clearCache();
     }
     try {
-      const [m, c, l, t, u, r, n] = await Promise.all([
+      const [m, c, l, t, u, r, n, p] = await Promise.all([
         DataAPI.getMeta(),
         DataAPI.getCompetitions(),
         DataAPI.getLiveFixtures(),
@@ -93,6 +122,7 @@ export const App: React.FC = () => {
         DataAPI.getUpcomingFixtures(),
         DataAPI.getResultsFixtures(),
         DataAPI.getLatestNews(),
+        DataAPI.getPlayersIndex(),
       ]);
       setMeta(m);
       setCompetitions(c);
@@ -101,6 +131,7 @@ export const App: React.FC = () => {
       setUpcomingMatches(u);
       setResultsMatches(r);
       setNews(n);
+      setPlayers(p);
     } finally {
       setLoading(false);
       setRefreshing(false);
@@ -129,6 +160,24 @@ export const App: React.FC = () => {
     });
   }, [tab, selectedCompId]);
 
+  const toggleFavoriteLeague = (id: string) => {
+    const next = favoriteLeagues.includes(id)
+      ? favoriteLeagues.filter((x) => x !== id)
+      : [...favoriteLeagues, id];
+    setFavoriteLeagues(next);
+    DataAPI.saveCustomLeagues(next);
+  };
+
+  const openCustomMatch = async () => {
+    const id = customMatchInput.trim();
+    if (!id) return;
+    const found = await DataAPI.fetchLiveMatchById(id);
+    if (found) {
+      setSelectedMatch(found);
+      setShowCustomizeModal(false);
+    }
+  };
+
   const openArticle = async (item: NewsItem) => {
     setSelectedArticle(item);
     const full = await DataAPI.getNewsArticle(item.id);
@@ -137,13 +186,17 @@ export const App: React.FC = () => {
 
   const filterMatches = (list: Fixture[]) => {
     const q = search.trim().toLowerCase();
-    if (!q) return list;
-    return list.filter(
-      (m) =>
+    return list.filter((m) => {
+      if (favoriteLeagues.length > 0 && !favoriteLeagues.includes(String(m.competitionId))) {
+        return false;
+      }
+      if (!q) return true;
+      return (
         m.homeTeam.name.toLowerCase().includes(q) ||
         m.awayTeam.name.toLowerCase().includes(q) ||
         m.competitionName.toLowerCase().includes(q)
-    );
+      );
+    });
   };
 
   const syncLabel = React.useMemo(() => {
@@ -162,6 +215,7 @@ export const App: React.FC = () => {
     { id: 'home', label: 'Overview' },
     { id: 'api', label: 'API Playground' },
     { id: 'embeds', label: 'Embed Studio' },
+    { id: 'video', label: 'Video & Thumbnails' },
     { id: 'live', label: 'Live', badge: liveMatches.length > 0 ? liveMatches.length : undefined },
     { id: 'fixtures', label: 'Matches' },
     { id: 'standings', label: 'Standings' },
@@ -169,13 +223,18 @@ export const App: React.FC = () => {
   ];
 
   const standingComps = competitions.filter((c) => c.hasStandings || c.hasTopScorers);
-  const allMatches = [...liveMatches, ...todayMatches, ...upcomingMatches, ...resultsMatches];
+  const allMatches = React.useMemo(() => {
+    const map = new Map<string, Fixture>();
+    for (const m of [...liveMatches, ...todayMatches, ...upcomingMatches, ...resultsMatches]) {
+      map.set(String(m.id), m);
+    }
+    return Array.from(map.values());
+  }, [liveMatches, todayMatches, upcomingMatches, resultsMatches]);
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
-      {/* Top Navbar */}
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
           <button
             type="button"
             onClick={() => {
@@ -193,12 +252,12 @@ export const App: React.FC = () => {
                 ZETA <span className="text-blue-600">SPORTS</span>
               </div>
               <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-                Open Football API &amp; Embeds
+                Open API · Embeds · Video
               </div>
             </div>
           </button>
 
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden xl:flex items-center gap-1">
             {navItems.map((item) => {
               const active = !selectedMatch && !selectedArticle && tab === item.id;
               return (
@@ -210,7 +269,7 @@ export const App: React.FC = () => {
                     setSelectedArticle(null);
                     setTab(item.id);
                   }}
-                  className={`px-3 py-2 rounded-xl text-sm font-semibold transition-colors inline-flex items-center gap-1.5 ${
+                  className={`px-2.5 py-2 rounded-xl text-xs font-bold transition-colors inline-flex items-center gap-1.5 ${
                     active
                       ? 'bg-blue-50 text-blue-700'
                       : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
@@ -231,18 +290,34 @@ export const App: React.FC = () => {
           </nav>
 
           <div className="flex items-center gap-2">
-            <div className="relative hidden sm:block">
+            <div className="relative hidden md:block">
               <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
               <input
                 type="search"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search team or league..."
-                className="pl-9 pr-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:bg-white focus:outline-none focus:border-blue-500 w-40 xl:w-52"
+                className="pl-9 pr-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-xs focus:bg-white focus:outline-none focus:border-blue-500 w-36 xl:w-44"
               />
             </div>
 
-            <span className="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold">
+            <button
+              type="button"
+              onClick={() => setShowCustomizeModal(true)}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border text-xs font-bold ${
+                favoriteLeagues.length > 0
+                  ? 'bg-blue-50 border-blue-300 text-blue-700'
+                  : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
+              }`}
+              title="Customize Leagues & Live Gateway"
+            >
+              <SlidersHorizontal className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">
+                {favoriteLeagues.length > 0 ? `Leagues (${favoriteLeagues.length})` : 'Customize'}
+              </span>
+            </button>
+
+            <span className="hidden 2xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
               {syncLabel}
             </span>
@@ -258,8 +333,7 @@ export const App: React.FC = () => {
           </div>
         </div>
 
-        {/* Mobile/Tablet Nav */}
-        <div className="lg:hidden flex items-center gap-1 px-4 pb-2 overflow-x-auto no-scrollbar">
+        <div className="xl:hidden flex items-center gap-1 px-4 pb-2 overflow-x-auto no-scrollbar">
           {navItems.map((item) => {
             const active = !selectedMatch && !selectedArticle && tab === item.id;
             return (
@@ -283,7 +357,110 @@ export const App: React.FC = () => {
         </div>
       </header>
 
-      {/* Main Content */}
+      {/* Customize Leagues & Live Gateway Modal */}
+      {showCustomizeModal && (
+        <div className="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-5 shadow-xl">
+            <div className="flex items-center justify-between">
+              <h2 className="text-lg font-black text-slate-950">
+                Customize Leagues &amp; Live Match Lookup
+              </h2>
+              <button
+                type="button"
+                onClick={() => setShowCustomizeModal(false)}
+                className="p-1.5 rounded-xl bg-slate-100 hover:bg-slate-200"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  Filter App to Specific Leagues ({favoriteLeagues.length || 'All'})
+                </span>
+                {favoriteLeagues.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setFavoriteLeagues([]);
+                      DataAPI.saveCustomLeagues([]);
+                    }}
+                    className="text-xs font-bold text-blue-600 hover:underline"
+                  >
+                    Reset to All
+                  </button>
+                )}
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 max-h-56 overflow-y-auto p-1">
+                {competitions.map((c) => {
+                  const selected = favoriteLeagues.includes(String(c.id));
+                  return (
+                    <button
+                      key={c.id}
+                      type="button"
+                      onClick={() => toggleFavoriteLeague(String(c.id))}
+                      className={`p-2 rounded-xl border text-left text-xs font-semibold transition-all ${
+                        selected
+                          ? 'bg-blue-50 border-blue-500 text-blue-800'
+                          : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100'
+                      }`}
+                    >
+                      <div className="truncate">{c.name}</div>
+                      <div className="text-[10px] opacity-70">{c.country}</div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="pt-3 border-t border-slate-200 space-y-2">
+              <label className="block text-xs font-bold text-slate-700">
+                Optional Live FotMob Worker / CORS Proxy URL (for any custom/historical match ID)
+              </label>
+              <div className="flex gap-2">
+                <input
+                  type="url"
+                  value={proxyInput}
+                  onChange={(e) => setProxyInput(e.target.value)}
+                  placeholder="https://your-worker.workers.dev"
+                  className="flex-1 px-3 py-2 rounded-xl border border-slate-200 text-xs"
+                />
+                <button
+                  type="button"
+                  onClick={() => DataAPI.setProxyUrl(proxyInput)}
+                  className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold"
+                >
+                  Save
+                </button>
+              </div>
+            </div>
+
+            <div className="pt-3 border-t border-slate-200 space-y-2">
+              <label className="block text-xs font-bold text-slate-700">
+                Open Any Match by FotMob Match ID
+              </label>
+              <div className="flex gap-2">
+                <input
+                  type="text"
+                  value={customMatchInput}
+                  onChange={(e) => setCustomMatchInput(e.target.value)}
+                  placeholder="e.g. 4506308"
+                  className="flex-1 px-3 py-2 rounded-xl border border-slate-200 text-xs"
+                />
+                <button
+                  type="button"
+                  onClick={openCustomMatch}
+                  className="px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold"
+                >
+                  Open Match
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
         {loading ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -331,7 +508,6 @@ export const App: React.FC = () => {
           </div>
         ) : tab === 'home' ? (
           <div className="space-y-10">
-            {/* Developer-First Hero */}
             <section className="rounded-3xl p-6 sm:p-8 bg-gradient-to-br from-slate-900 via-slate-800 to-blue-950 text-white shadow-lg">
               <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
                 <div className="space-y-3 max-w-2xl">
@@ -340,21 +516,20 @@ export const App: React.FC = () => {
                     MIT Open Source · Built for GitHub Developers
                   </div>
                   <h1 className="text-2xl sm:text-4xl font-black tracking-tight">
-                    Free Football JSON API &amp; 1-Line Iframe Widgets
+                    Free Football JSON API, Custom Embeds &amp; Video Studio
                   </h1>
                   <p className="text-sm sm:text-base text-slate-300">
-                    Zero API keys. CORS-enabled static JSON served via jsDelivr &amp; GitHub Pages CDN
-                    across {meta?.totalCompetitions || competitions.length || 26}+ competitions, plus
-                    embeddable player cards, scoreboards, and league tables.
+                    Zero API keys. Per-league, per-match &amp; per-player JSON endpoints on jsDelivr
+                    CDN, a Photoshop-like widget designer, and a browser video/thumbnail creator.
                   </p>
-                  <div className="flex flex-wrap gap-3 pt-1">
+                  <div className="flex flex-wrap gap-2.5 pt-1">
                     <button
                       type="button"
                       onClick={() => setTab('api')}
                       className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold shadow-sm"
                     >
                       <Code2 className="w-4 h-4" />
-                      Open API Playground
+                      API Playground
                     </button>
                     <button
                       type="button"
@@ -362,7 +537,15 @@ export const App: React.FC = () => {
                       className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-slate-950 hover:bg-slate-100 text-sm font-bold shadow-sm"
                     >
                       <Layers className="w-4 h-4 text-blue-600" />
-                      Build Iframe Widget
+                      Embed Studio
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setTab('video')}
+                      className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-sm font-bold shadow-sm"
+                    >
+                      <Film className="w-4 h-4" />
+                      Video &amp; Thumbnails
                     </button>
                     <a
                       href="https://github.com/Mubthaseem/zetasports-flutter"
@@ -370,27 +553,25 @@ export const App: React.FC = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-bold"
                     >
-                      GitHub Repo
+                      GitHub
                       <ExternalLink className="w-4 h-4" />
                     </a>
                   </div>
                 </div>
 
-                {/* Quick Live Snippet */}
                 <div className="lg:w-[380px] rounded-2xl bg-slate-950/90 border border-white/10 p-4 font-mono text-xs space-y-2 shrink-0">
-                  <div className="text-slate-400 text-[11px]">// Fetch live + today fixtures (no key)</div>
+                  <div className="text-slate-400 text-[11px]">// Per-league / Per-player JSON (no key)</div>
                   <div className="text-emerald-300 overflow-x-auto whitespace-pre">
 {`const res = await fetch(
   'https://cdn.jsdelivr.net/gh/Mubthaseem/' +
-  'zetasports-flutter@main/data/api/matches.json'
+  'zetasports-flutter@main/data/api/leagues/47.json'
 );
-const { live, today, upcoming } = await res.json();`}
+const { standings, scorers, fixtures } = await res.json();`}
                   </div>
                 </div>
               </div>
             </section>
 
-            {/* Live Now (strictly in-play only) */}
             {liveMatches.length > 0 && (
               <section className="rounded-3xl p-6 bg-gradient-to-r from-red-50 via-white to-rose-50 border border-red-200 shadow-sm space-y-4">
                 <div className="flex items-center justify-between">
@@ -418,7 +599,6 @@ const { live, today, upcoming } = await res.json();`}
               </section>
             )}
 
-            {/* Today's Matches */}
             <section className="space-y-4">
               <div className="flex items-center justify-between">
                 <h2 className="text-xl font-black text-slate-900 flex items-center gap-2">
@@ -442,7 +622,6 @@ const { live, today, upcoming } = await res.json();`}
               </div>
             </section>
 
-            {/* Recent Results */}
             <section className="space-y-4">
               <div className="flex items-center justify-between">
                 <h2 className="text-xl font-black text-slate-900 flex items-center gap-2">
@@ -469,7 +648,6 @@ const { live, today, upcoming } = await res.json();`}
               </div>
             </section>
 
-            {/* Top News */}
             {news.length > 0 && (
               <section className="space-y-4">
                 <div className="flex items-center justify-between">
@@ -516,9 +694,16 @@ const { live, today, upcoming } = await res.json();`}
             )}
           </div>
         ) : tab === 'api' ? (
-          <OpenApiPage />
+          <OpenApiPage competitions={competitions} matches={allMatches} players={players} />
         ) : tab === 'embeds' ? (
-          <EmbedBuilderPage competitions={competitions} matches={allMatches} />
+          <EmbedBuilderPage
+            competitions={competitions}
+            matches={allMatches}
+            players={players}
+            favoriteLeagues={favoriteLeagues}
+          />
+        ) : tab === 'video' ? (
+          <VideoStudioPage competitions={competitions} matches={allMatches} players={players} />
         ) : tab === 'live' ? (
           <div className="space-y-6">
             <h1 className="text-2xl font-black text-slate-950 flex items-center gap-2">
@@ -709,7 +894,7 @@ const { live, today, upcoming } = await res.json();`}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
           <div className="flex items-center gap-2 font-semibold text-slate-700">
             <Globe className="w-4 h-4 text-blue-600" />
-            ZETA SPORTS — Open-Source Football API &amp; Embeddable Widgets (MIT)
+            ZETA SPORTS — Open-Source Football API, Embeds &amp; Video Studio (MIT)
           </div>
           <div className="flex items-center gap-4">
             <a

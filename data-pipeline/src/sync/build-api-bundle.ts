@@ -209,11 +209,135 @@ export async function buildApiBundle(): Promise<void> {
     statistics
   };
 
-  // Ensure api/ directory exists
-  const apiDir = storage.resolvePath('api');
-  if (!fs.existsSync(apiDir)) {
-    fs.mkdirSync(apiDir, { recursive: true });
+  // Ensure api/ subdirectories exist
+  for (const sub of ['api', 'api/leagues', 'api/matches', 'api/players']) {
+    const dir = storage.resolvePath(sub);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
   }
+
+  // 6. PER-LEAGUE API ENDPOINTS (api/leagues/{id}.json)
+  const allFixtures = [...live, ...today, ...upcoming, ...results];
+  const uniqueFixturesMap = new Map<string, any>();
+  for (const f of allFixtures) {
+    if (f?.id) uniqueFixturesMap.set(String(f.id), f);
+  }
+
+  for (const comp of competitions) {
+    const cid = String(comp.id);
+    const leagueFixtures = Array.from(uniqueFixturesMap.values()).filter(
+      (f: any) => String(f.competitionId) === cid
+    );
+    await storage.writeJson(
+      `api/leagues/${cid}.json`,
+      {
+        status: 'success',
+        meta: {
+          platform: 'Zeta Sports Open Football API - Per-League Feed',
+          generatedAt,
+          apiKey,
+          competitionId: cid,
+          endpoints: {
+            cdn: `${cdnBase}/api/leagues/${cid}.json`,
+            pages: `${pagesBase}/api/leagues/${cid}.json`,
+            raw: `${repoRawBase}/api/leagues/${cid}.json`
+          }
+        },
+        league: comp,
+        standings: standings[cid] || null,
+        scorers: scorers[cid] || null,
+        fixtures: leagueFixtures
+      },
+      true
+    );
+  }
+
+  // 7. PER-MATCH API ENDPOINTS (api/matches/{id}.json)
+  const matchTargets = [
+    ...live,
+    ...today,
+    ...results.slice(0, 60),
+    ...upcoming.slice(0, 60)
+  ];
+  const seenMatchIds = new Set<string>();
+  for (const m of matchTargets) {
+    const mid = String(m.id);
+    if (seenMatchIds.has(mid)) continue;
+    seenMatchIds.add(mid);
+    await storage.writeJson(
+      `api/matches/${mid}.json`,
+      {
+        status: 'success',
+        meta: {
+          platform: 'Zeta Sports Open Football API - Per-Match Feed',
+          generatedAt,
+          apiKey,
+          matchId: mid,
+          endpoints: {
+            cdn: `${cdnBase}/api/matches/${mid}.json`,
+            pages: `${pagesBase}/api/matches/${mid}.json`,
+            raw: `${repoRawBase}/api/matches/${mid}.json`
+          }
+        },
+        match: m,
+        preview: previews[mid] || null,
+        events: events[mid] || null,
+        lineups: lineups[mid] || null,
+        statistics: statistics[mid] || null
+      },
+      true
+    );
+  }
+
+  // 8. PER-PLAYER API ENDPOINTS (api/players/{playerId}.json + api/players/index.json)
+  const playersDirectory: any[] = [];
+  for (const [cid, scorerData] of Object.entries(scorers)) {
+    const list = (scorerData as any)?.scorers || [];
+    for (const p of list) {
+      const pid = String(p.playerId);
+      const playerRecord = {
+        ...p,
+        competitionId: cid,
+        competitionName: (scorerData as any)?.competitionName || '',
+        endpoints: {
+          cdn: `${cdnBase}/api/players/${pid}.json`,
+          pages: `${pagesBase}/api/players/${pid}.json`,
+          raw: `${repoRawBase}/api/players/${pid}.json`,
+          embed: `https://mubthaseem.github.io/zetasports-flutter/?embed=player&league=${cid}&player=${pid}`
+        }
+      };
+      playersDirectory.push(playerRecord);
+      await storage.writeJson(
+        `api/players/${pid}.json`,
+        {
+          status: 'success',
+          meta: {
+            platform: 'Zeta Sports Open Football API - Per-Player Feed',
+            generatedAt,
+            apiKey,
+            playerId: pid
+          },
+          player: playerRecord
+        },
+        true
+      );
+    }
+  }
+  await storage.writeJson(
+    'api/players/index.json',
+    {
+      status: 'success',
+      meta: {
+        platform: 'Zeta Sports Open Football API - Players Index',
+        generatedAt,
+        apiKey,
+        count: playersDirectory.length
+      },
+      players: playersDirectory
+    },
+    true
+  );
 
   // Write minified bundles for fast edge-CDN delivery
   await storage.writeJson('api.json', masterBundle, true);

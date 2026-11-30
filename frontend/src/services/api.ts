@@ -65,7 +65,98 @@ export function isMatchLive(m: Fixture): boolean {
   return status === 'IN_PLAY' || status === 'PAUSED' || status === 'LIVE';
 }
 
+export interface PlayerDirectoryEntry {
+  playerId: string;
+  playerName: string;
+  teamId: string;
+  teamName: string;
+  teamLogoUrl: string;
+  competitionId: string;
+  competitionName: string;
+  rank: number;
+  goals: number;
+  assists?: number;
+  penalties?: number;
+  matchesPlayed?: number;
+}
+
+const FAV_LEAGUES_KEY = 'zeta_custom_leagues_v1';
+const PROXY_URL_KEY = 'zeta_live_proxy_v1';
+
 export const DataAPI = {
+  getProxyUrl(): string {
+    try {
+      return localStorage.getItem(PROXY_URL_KEY) || '';
+    } catch {
+      return '';
+    }
+  },
+
+  setProxyUrl(url: string) {
+    try {
+      if (url.trim()) localStorage.setItem(PROXY_URL_KEY, url.trim().replace(/\/$/, ''));
+      else localStorage.removeItem(PROXY_URL_KEY);
+    } catch {
+      // ignore
+    }
+  },
+
+  async fetchLiveMatchById(matchId: string): Promise<Fixture | null> {
+    const existing = await this.findMatchById(matchId);
+    if (existing) return existing;
+
+    const perMatch = await fetchJson<{ match?: Fixture }>(`api/matches/${matchId}.json`, 60_000);
+    if (perMatch?.match) return perMatch.match;
+
+    const proxy = this.getProxyUrl();
+    if (!proxy) return null;
+    try {
+      const target = encodeURIComponent(`https://www.fotmob.com/api/matchDetails?matchId=${matchId}`);
+      const res = await fetch(`${proxy}/?url=${target}`);
+      if (!res.ok) return null;
+      const d = await res.json();
+      const g = d?.general;
+      const h = d?.header?.teams?.[0];
+      const a = d?.header?.teams?.[1];
+      if (!g || !h || !a) return null;
+      return {
+        id: String(matchId),
+        competitionId: String(g.leagueId || '0'),
+        competitionName: g.leagueName || 'Match',
+        competitionSlug: 'league',
+        country: g.countryCode || '',
+        utcDate: g.matchTimeUTCDate || new Date().toISOString(),
+        status: d?.header?.status?.finished ? 'FINISHED' : d?.header?.status?.started ? 'IN_PLAY' : 'SCHEDULED',
+        minute: d?.header?.status?.liveTime?.short || null,
+        homeTeam: { id: String(h.id), name: h.name, shortName: h.name, logoUrl: `https://images.fotmob.com/image_resources/logo/teamlogo/${h.id}_small.png`, score: h.score },
+        awayTeam: { id: String(a.id), name: a.name, shortName: a.name, logoUrl: `https://images.fotmob.com/image_resources/logo/teamlogo/${a.id}_small.png`, score: a.score },
+        score: { home: h.score ?? null, away: a.score ?? null },
+        venue: d?.content?.matchFacts?.infoBox?.Stadium?.name,
+        updatedAt: new Date().toISOString(),
+      };
+    } catch {
+      return null;
+    }
+  },
+  getCustomLeagues(): string[] {
+    try {
+      const raw = localStorage.getItem(FAV_LEAGUES_KEY);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed.map(String) : [];
+    } catch {
+      return [];
+    }
+  },
+
+  saveCustomLeagues(ids: string[]) {
+    try {
+      localStorage.setItem(FAV_LEAGUES_KEY, JSON.stringify(ids));
+    } catch {
+      // ignore storage errors
+    }
+  },
+
   clearCache() {
     memCache.clear();
   },
@@ -106,6 +197,12 @@ export const DataAPI = {
           desc: 'Pre-match previews, starting lineups, events, and team statistics.',
         },
         {
+          id: 'players',
+          name: 'Players Directory',
+          path: 'api/players/index.json',
+          desc: 'Searchable index of top scorers across all tracked leagues with per-player URLs.',
+        },
+        {
           id: 'meta',
           name: 'Sync Metadata',
           path: 'meta.json',
@@ -113,6 +210,11 @@ export const DataAPI = {
         },
       ],
     };
+  },
+
+  async getPlayersIndex(): Promise<PlayerDirectoryEntry[]> {
+    const res = await fetchJson<{ players?: PlayerDirectoryEntry[] }>('api/players/index.json', 180_000);
+    return res?.players || [];
   },
 
   async getMeta(): Promise<SyncMeta | null> {
