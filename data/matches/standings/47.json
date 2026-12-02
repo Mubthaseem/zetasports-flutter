@@ -2,7 +2,7 @@
   "competitionId": "47",
   "competitionName": "Premier League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-01T01:11:46.606Z",
+  "updatedAt": "2026-12-02T01:21:35.611Z",
   "table": [
     {
       "position": 1,
@@ -216,6 +216,21 @@
     },
     {
       "position": 14,
+      "teamId": "8669",
+      "teamName": "Coventry City",
+      "shortName": "Coventry",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+      "played": 13,
+      "won": 5,
+      "drawn": 0,
+      "lost": 8,
+      "goalsFor": 15,
+      "goalsAgainst": 24,
+      "goalDifference": -9,
+      "points": 15
+    },
+    {
+      "position": 15,
       "teamId": "10203",
       "teamName": "Nottingham Forest",
       "shortName": "Nottm Forest",
@@ -230,33 +245,18 @@
       "points": 12
     },
     {
-      "position": 15,
+      "position": 16,
       "teamId": "9902",
       "teamName": "Ipswich Town",
       "shortName": "Ipswich",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "drawn": 3,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 17,
-      "goalsAgainst": 24,
-      "goalDifference": -7,
-      "points": 12
-    },
-    {
-      "position": 16,
-      "teamId": "8669",
-      "teamName": "Coventry City",
-      "shortName": "Coventry",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
-      "played": 12,
-      "won": 4,
-      "drawn": 0,
-      "lost": 8,
-      "goalsFor": 13,
-      "goalsAgainst": 24,
-      "goalDifference": -11,
+      "goalsAgainst": 26,
+      "goalDifference": -9,
       "points": 12
     },
     {
