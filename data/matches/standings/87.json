@@ -2,7 +2,7 @@
   "competitionId": "87",
   "competitionName": "LaLiga",
   "season": "2026/2027",
-  "updatedAt": "2026-12-04T07:33:18.364Z",
+  "updatedAt": "2026-12-04T20:22:27.120Z",
   "table": [
     {
       "position": 1,
@@ -78,6 +78,25 @@
     },
     {
       "position": 5,
+      "teamId": "9866",
+      "teamName": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+      "played": 15,
+      "won": 6,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 19,
+      "goalDifference": 2,
+      "points": 22,
+      "form": [
+        "#0046A7"
+      ],
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 6,
       "teamId": "8302",
       "teamName": "Sevilla",
       "shortName": "Sevilla",
@@ -91,11 +110,11 @@
       "goalDifference": 0,
       "points": 22,
       "form": [
-        "#0046A7"
+        "#02CCF0"
       ]
     },
     {
-      "position": 6,
+      "position": 7,
       "teamId": "8560",
       "teamName": "Real Sociedad",
       "shortName": "Real Sociedad",
@@ -107,13 +126,10 @@
       "goalsFor": 25,
       "goalsAgainst": 31,
       "goalDifference": -6,
-      "points": 22,
-      "form": [
-        "#02CCF0"
-      ]
+      "points": 22
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": "8696",
       "teamName": "Racing Santander",
       "shortName": "Racing Santander",
@@ -128,7 +144,7 @@
       "points": 20
     },
     {
-      "position": 8,
+      "position": 9,
       "teamId": "8315",
       "teamName": "Athletic Club",
       "shortName": "Athletic Club",
@@ -140,21 +156,6 @@
       "goalsFor": 19,
       "goalsAgainst": 15,
       "goalDifference": 4,
-      "points": 19
-    },
-    {
-      "position": 9,
-      "teamId": "9866",
-      "teamName": "Deportivo Alavés",
-      "shortName": "Deportivo Alavés",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
-      "played": 14,
-      "won": 5,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 20,
-      "goalsAgainst": 19,
-      "goalDifference": 1,
       "points": 19
     },
     {
@@ -178,14 +179,15 @@
       "teamName": "Espanyol",
       "shortName": "Espanyol",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8558.png",
-      "played": 14,
+      "played": 15,
       "won": 4,
       "drawn": 4,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 14,
-      "goalsAgainst": 14,
-      "goalDifference": 0,
-      "points": 16
+      "goalsAgainst": 15,
+      "goalDifference": -1,
+      "points": 16,
+      "qualificationZone": "Active"
     },
     {
       "position": 12,

@@ -2,7 +2,7 @@
   "competitionId": "55",
   "competitionName": "Serie A",
   "season": "2026/2027",
-  "updatedAt": "2026-12-04T07:33:19.470Z",
+  "updatedAt": "2026-12-04T20:22:28.318Z",
   "table": [
     {
       "position": 1,
@@ -28,17 +28,18 @@
       "teamName": "Roma",
       "shortName": "Roma",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-      "played": 13,
+      "played": 14,
       "won": 10,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 0,
       "goalsFor": 40,
       "goalsAgainst": 11,
       "goalDifference": 29,
-      "points": 33,
+      "points": 34,
       "form": [
         "#2AD572"
-      ]
+      ],
+      "qualificationZone": "Active"
     },
     {
       "position": 3,
@@ -129,6 +130,22 @@
     },
     {
       "position": 8,
+      "teamId": "9857",
+      "teamName": "Bologna",
+      "shortName": "Bologna",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9857.png",
+      "played": 14,
+      "won": 5,
+      "drawn": 5,
+      "lost": 4,
+      "goalsFor": 17,
+      "goalsAgainst": 15,
+      "goalDifference": 2,
+      "points": 20,
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 9,
       "teamId": "9875",
       "teamName": "Napoli",
       "shortName": "Napoli",
@@ -140,21 +157,6 @@
       "goalsFor": 19,
       "goalsAgainst": 14,
       "goalDifference": 5,
-      "points": 19
-    },
-    {
-      "position": 9,
-      "teamId": "9857",
-      "teamName": "Bologna",
-      "shortName": "Bologna",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9857.png",
-      "played": 13,
-      "won": 5,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 17,
-      "goalsAgainst": 15,
-      "goalDifference": 2,
       "points": 19
     },
     {

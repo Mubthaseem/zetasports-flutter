@@ -2,10 +2,29 @@
   "competitionId": "54",
   "competitionName": "Bundesliga",
   "season": "2026/2027",
-  "updatedAt": "2026-12-04T07:33:21.246Z",
+  "updatedAt": "2026-12-04T20:22:29.294Z",
   "table": [
     {
       "position": 1,
+      "teamId": "9823",
+      "teamName": "Bayern München",
+      "shortName": "Bayern München",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
+      "played": 12,
+      "won": 7,
+      "drawn": 5,
+      "lost": 0,
+      "goalsFor": 31,
+      "goalsAgainst": 10,
+      "goalDifference": 21,
+      "points": 26,
+      "form": [
+        "#2AD572"
+      ],
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 2,
       "teamId": "9789",
       "teamName": "Borussia Dortmund",
       "shortName": "Dortmund",
@@ -18,24 +37,6 @@
       "goalsAgainst": 9,
       "goalDifference": 9,
       "points": 24,
-      "form": [
-        "#2AD572"
-      ]
-    },
-    {
-      "position": 2,
-      "teamId": "9823",
-      "teamName": "Bayern München",
-      "shortName": "Bayern München",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
-      "played": 11,
-      "won": 6,
-      "drawn": 5,
-      "lost": 0,
-      "goalsFor": 30,
-      "goalsAgainst": 10,
-      "goalDifference": 20,
-      "points": 23,
       "form": [
         "#2AD572"
       ]
@@ -178,14 +179,15 @@
       "teamName": "Paderborn",
       "shortName": "Paderborn",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8460.png",
-      "played": 11,
+      "played": 12,
       "won": 3,
       "drawn": 4,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 16,
-      "goalsAgainst": 16,
-      "goalDifference": 0,
-      "points": 13
+      "goalsAgainst": 17,
+      "goalDifference": -1,
+      "points": 13,
+      "qualificationZone": "Active"
     },
     {
       "position": 12,
