@@ -2,7 +2,7 @@
   "competitionId": "47",
   "competitionName": "Premier League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-03T06:21:56.205Z",
+  "updatedAt": "2026-12-04T07:33:16.268Z",
   "table": [
     {
       "position": 1,
@@ -126,6 +126,21 @@
     },
     {
       "position": 8,
+      "teamId": "8586",
+      "teamName": "Tottenham Hotspur",
+      "shortName": "Tottenham",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "goalsFor": 15,
+      "goalsAgainst": 12,
+      "goalDifference": 3,
+      "points": 19
+    },
+    {
+      "position": 9,
       "teamId": "8455",
       "teamName": "Chelsea",
       "shortName": "Chelsea",
@@ -140,7 +155,7 @@
       "points": 19
     },
     {
-      "position": 9,
+      "position": 10,
       "teamId": "10261",
       "teamName": "Newcastle United",
       "shortName": "Newcastle",
@@ -155,7 +170,7 @@
       "points": 19
     },
     {
-      "position": 10,
+      "position": 11,
       "teamId": "8667",
       "teamName": "Hull City",
       "shortName": "Hull",
@@ -166,21 +181,6 @@
       "lost": 3,
       "goalsFor": 17,
       "goalsAgainst": 14,
-      "goalDifference": 3,
-      "points": 18
-    },
-    {
-      "position": 11,
-      "teamId": "8586",
-      "teamName": "Tottenham Hotspur",
-      "shortName": "Tottenham",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
-      "played": 12,
-      "won": 5,
-      "drawn": 3,
-      "lost": 4,
-      "goalsFor": 14,
-      "goalsAgainst": 11,
       "goalDifference": 3,
       "points": 18
     },
@@ -246,6 +246,21 @@
     },
     {
       "position": 16,
+      "teamId": "9879",
+      "teamName": "Fulham",
+      "shortName": "Fulham",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9879.png",
+      "played": 13,
+      "won": 2,
+      "drawn": 6,
+      "lost": 5,
+      "goalsFor": 13,
+      "goalsAgainst": 16,
+      "goalDifference": -3,
+      "points": 12
+    },
+    {
+      "position": 17,
       "teamId": "9902",
       "teamName": "Ipswich Town",
       "shortName": "Ipswich",
@@ -258,21 +273,6 @@
       "goalsAgainst": 26,
       "goalDifference": -9,
       "points": 12
-    },
-    {
-      "position": 17,
-      "teamId": "9879",
-      "teamName": "Fulham",
-      "shortName": "Fulham",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9879.png",
-      "played": 12,
-      "won": 2,
-      "drawn": 5,
-      "lost": 5,
-      "goalsFor": 12,
-      "goalsAgainst": 15,
-      "goalDifference": -3,
-      "points": 11
     },
     {
       "position": 18,
