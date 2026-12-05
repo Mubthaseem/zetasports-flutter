@@ -2,7 +2,7 @@
   "competitionId": "87",
   "competitionName": "LaLiga",
   "season": "2026/2027",
-  "updatedAt": "2026-12-04T20:22:27.120Z",
+  "updatedAt": "2026-12-05T06:16:21.298Z",
   "table": [
     {
       "position": 1,
@@ -78,25 +78,6 @@
     },
     {
       "position": 5,
-      "teamId": "9866",
-      "teamName": "Deportivo Alavés",
-      "shortName": "Deportivo Alavés",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
-      "played": 15,
-      "won": 6,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 19,
-      "goalDifference": 2,
-      "points": 22,
-      "form": [
-        "#0046A7"
-      ],
-      "qualificationZone": "Active"
-    },
-    {
-      "position": 6,
       "teamId": "8302",
       "teamName": "Sevilla",
       "shortName": "Sevilla",
@@ -110,11 +91,11 @@
       "goalDifference": 0,
       "points": 22,
       "form": [
-        "#02CCF0"
+        "#0046A7"
       ]
     },
     {
-      "position": 7,
+      "position": 6,
       "teamId": "8560",
       "teamName": "Real Sociedad",
       "shortName": "Real Sociedad",
@@ -126,7 +107,25 @@
       "goalsFor": 25,
       "goalsAgainst": 31,
       "goalDifference": -6,
-      "points": 22
+      "points": 22,
+      "form": [
+        "#02CCF0"
+      ]
+    },
+    {
+      "position": 7,
+      "teamId": "9866",
+      "teamName": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+      "played": 15,
+      "won": 5,
+      "drawn": 5,
+      "lost": 5,
+      "goalsFor": 22,
+      "goalsAgainst": 21,
+      "goalDifference": 1,
+      "points": 20
     },
     {
       "position": 8,
@@ -181,13 +180,12 @@
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8558.png",
       "played": 15,
       "won": 4,
-      "drawn": 4,
-      "lost": 7,
-      "goalsFor": 14,
-      "goalsAgainst": 15,
-      "goalDifference": -1,
-      "points": 16,
-      "qualificationZone": "Active"
+      "drawn": 5,
+      "lost": 6,
+      "goalsFor": 16,
+      "goalsAgainst": 16,
+      "goalDifference": 0,
+      "points": 17
     },
     {
       "position": 12,

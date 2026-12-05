@@ -2,7 +2,7 @@
   "competitionId": "55",
   "competitionName": "Serie A",
   "season": "2026/2027",
-  "updatedAt": "2026-12-04T20:22:28.318Z",
+  "updatedAt": "2026-12-05T06:16:23.072Z",
   "table": [
     {
       "position": 1,
@@ -30,16 +30,15 @@
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
       "played": 14,
       "won": 10,
-      "drawn": 4,
-      "lost": 0,
+      "drawn": 3,
+      "lost": 1,
       "goalsFor": 40,
-      "goalsAgainst": 11,
-      "goalDifference": 29,
-      "points": 34,
+      "goalsAgainst": 12,
+      "goalDifference": 28,
+      "points": 33,
       "form": [
         "#2AD572"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 3,
@@ -115,6 +114,21 @@
     },
     {
       "position": 7,
+      "teamId": "9857",
+      "teamName": "Bologna",
+      "shortName": "Bologna",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9857.png",
+      "played": 14,
+      "won": 6,
+      "drawn": 4,
+      "lost": 4,
+      "goalsFor": 18,
+      "goalsAgainst": 15,
+      "goalDifference": 3,
+      "points": 22
+    },
+    {
+      "position": 8,
       "teamId": "9885",
       "teamName": "Juventus",
       "shortName": "Juventus",
@@ -127,22 +141,6 @@
       "goalsAgainst": 15,
       "goalDifference": 4,
       "points": 21
-    },
-    {
-      "position": 8,
-      "teamId": "9857",
-      "teamName": "Bologna",
-      "shortName": "Bologna",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9857.png",
-      "played": 14,
-      "won": 5,
-      "drawn": 5,
-      "lost": 4,
-      "goalsFor": 17,
-      "goalsAgainst": 15,
-      "goalDifference": 2,
-      "points": 20,
-      "qualificationZone": "Active"
     },
     {
       "position": 9,
