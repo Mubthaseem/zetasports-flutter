@@ -2,10 +2,20 @@
   "competitionId": "54",
   "competitionName": "Bundesliga",
   "season": "2026/2027",
-  "updatedAt": "2026-12-05T06:16:24.868Z",
+  "updatedAt": "2026-12-05T19:55:36.748Z",
   "scorers": [
     {
       "rank": 1,
+      "playerId": "540097",
+      "playerName": "Patrik Schick",
+      "teamId": "8178",
+      "teamName": "Bayer Leverkusen",
+      "teamLogoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8178.png",
+      "goals": 13,
+      "assists": 0
+    },
+    {
+      "rank": 2,
       "playerId": "276791",
       "playerName": "Niclas Füllkrug",
       "teamId": "8697",
@@ -15,23 +25,13 @@
       "assists": 0
     },
     {
-      "rank": 2,
-      "playerId": "540097",
-      "playerName": "Patrik Schick",
-      "teamId": "8178",
-      "teamName": "Bayer Leverkusen",
-      "teamLogoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8178.png",
-      "goals": 10,
-      "assists": 0
-    },
-    {
       "rank": 3,
-      "playerId": "1029063",
-      "playerName": "Michael Olise",
-      "teamId": "9823",
-      "teamName": "Bayern München",
-      "teamLogoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
-      "goals": 7,
+      "playerId": "686315",
+      "playerName": "Phillip Tietz",
+      "teamId": "9905",
+      "teamName": "Mainz 05",
+      "teamLogoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9905.png",
+      "goals": 8,
       "assists": 0
     }
   ]

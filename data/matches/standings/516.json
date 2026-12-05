@@ -2,7 +2,7 @@
   "competitionId": "516",
   "competitionName": "Algerian Ligue 1",
   "season": "2026/2027",
-  "updatedAt": "2026-12-05T06:17:00.501Z",
+  "updatedAt": "2026-12-05T19:56:16.805Z",
   "table": [
     {
       "position": 1,
@@ -24,6 +24,24 @@
     },
     {
       "position": 2,
+      "teamId": "1660716",
+      "teamName": "Olympique Akbou",
+      "shortName": "Olympique Akbou",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1660716.png",
+      "played": 11,
+      "won": 6,
+      "drawn": 3,
+      "lost": 2,
+      "goalsFor": 13,
+      "goalsAgainst": 6,
+      "goalDifference": 7,
+      "points": 21,
+      "form": [
+        "#FFD908"
+      ]
+    },
+    {
+      "position": 3,
       "teamId": "101633",
       "teamName": "CR Bélouizdad",
       "shortName": "CR Bélouizdad",
@@ -37,11 +55,11 @@
       "goalDifference": 5,
       "points": 20,
       "form": [
-        "#FFD908"
+        "#0294F0"
       ]
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": "1792386",
       "teamName": "MB Rouissat",
       "shortName": "MB Rouissat",
@@ -53,25 +71,7 @@
       "goalsFor": 10,
       "goalsAgainst": 8,
       "goalDifference": 2,
-      "points": 19,
-      "form": [
-        "#0294F0"
-      ]
-    },
-    {
-      "position": 4,
-      "teamId": "1660716",
-      "teamName": "Olympique Akbou",
-      "shortName": "Olympique Akbou",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1660716.png",
-      "played": 10,
-      "won": 5,
-      "drawn": 3,
-      "lost": 2,
-      "goalsFor": 12,
-      "goalsAgainst": 6,
-      "goalDifference": 6,
-      "points": 18
+      "points": 19
     },
     {
       "position": 5,
@@ -232,13 +232,13 @@
       "teamName": "ASO Chlef",
       "shortName": "ASO Chlef",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101629.png",
-      "played": 11,
+      "played": 12,
       "won": 1,
       "drawn": 5,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 9,
-      "goalsAgainst": 15,
-      "goalDifference": -6,
+      "goalsAgainst": 16,
+      "goalDifference": -7,
       "points": 8,
       "form": [
         "#FF4646"
