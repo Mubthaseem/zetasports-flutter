@@ -2,7 +2,7 @@
   "competitionId": "264",
   "competitionName": "AFC Champions League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-06T15:32:02.870Z",
+  "updatedAt": "2026-12-06T23:58:18.839Z",
   "table": [
     {
       "position": 1,
@@ -28,14 +28,14 @@
       "teamName": "FCV Dender EH",
       "shortName": "FCV Dender EH",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7947.png",
-      "played": 11,
-      "won": 7,
+      "played": 12,
+      "won": 8,
       "drawn": 2,
       "lost": 2,
-      "goalsFor": 16,
-      "goalsAgainst": 6,
-      "goalDifference": 10,
-      "points": 23,
+      "goalsFor": 18,
+      "goalsAgainst": 7,
+      "goalDifference": 11,
+      "points": 26,
       "form": [
         "#FFD908"
       ]
@@ -47,17 +47,16 @@
       "shortName": "Eupen",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6351.png",
       "played": 12,
-      "won": 6,
+      "won": 7,
       "drawn": 2,
-      "lost": 4,
-      "goalsFor": 21,
-      "goalsAgainst": 15,
-      "goalDifference": 6,
-      "points": 20,
+      "lost": 3,
+      "goalsFor": 24,
+      "goalsAgainst": 16,
+      "goalDifference": 8,
+      "points": 23,
       "form": [
         "#FFD908"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 4,
@@ -187,22 +186,6 @@
     },
     {
       "position": 12,
-      "teamId": "149408",
-      "teamName": "RFC Seraing",
-      "shortName": "RFC Seraing",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/149408.png",
-      "played": 12,
-      "won": 3,
-      "drawn": 3,
-      "lost": 6,
-      "goalsFor": 14,
-      "goalsAgainst": 18,
-      "goalDifference": -4,
-      "points": 12,
-      "qualificationZone": "Active"
-    },
-    {
-      "position": 13,
       "teamId": "6363",
       "teamName": "FC Liège",
       "shortName": "FC Liège",
@@ -217,7 +200,7 @@
       "points": 11
     },
     {
-      "position": 14,
+      "position": 13,
       "teamId": "1378463",
       "teamName": "Genk U23",
       "shortName": "Genk U23",
@@ -229,25 +212,40 @@
       "goalsFor": 17,
       "goalsAgainst": 29,
       "goalDifference": -12,
-      "points": 11,
+      "points": 11
+    },
+    {
+      "position": 14,
+      "teamId": "1378461",
+      "teamName": "Anderlecht Futures",
+      "shortName": "Anderlecht Futures",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1378461.png",
+      "played": 12,
+      "won": 3,
+      "drawn": 1,
+      "lost": 8,
+      "goalsFor": 18,
+      "goalsAgainst": 21,
+      "goalDifference": -3,
+      "points": 10,
       "form": [
         "#FF4646"
       ]
     },
     {
       "position": 15,
-      "teamId": "1378461",
-      "teamName": "Anderlecht Futures",
-      "shortName": "Anderlecht Futures",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1378461.png",
-      "played": 11,
-      "won": 3,
-      "drawn": 1,
+      "teamId": "149408",
+      "teamName": "RFC Seraing",
+      "shortName": "RFC Seraing",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/149408.png",
+      "played": 12,
+      "won": 2,
+      "drawn": 3,
       "lost": 7,
-      "goalsFor": 17,
-      "goalsAgainst": 19,
-      "goalDifference": -2,
-      "points": 10,
+      "goalsFor": 15,
+      "goalsAgainst": 21,
+      "goalDifference": -6,
+      "points": 9,
       "form": [
         "#FF4646"
       ]

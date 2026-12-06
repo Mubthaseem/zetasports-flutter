@@ -2,7 +2,7 @@
   "competitionId": "61",
   "competitionName": "Liga Portugal",
   "season": "2026/2027",
-  "updatedAt": "2026-12-06T15:32:13.145Z",
+  "updatedAt": "2026-12-06T23:58:28.317Z",
   "table": [
     {
       "position": 1,
@@ -78,24 +78,6 @@
     },
     {
       "position": 5,
-      "teamId": "9764",
-      "teamName": "Gil Vicente",
-      "shortName": "Gil Vicente",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9764.png",
-      "played": 12,
-      "won": 6,
-      "drawn": 3,
-      "lost": 3,
-      "goalsFor": 14,
-      "goalsAgainst": 9,
-      "goalDifference": 5,
-      "points": 21,
-      "form": [
-        "#02CCF0"
-      ]
-    },
-    {
-      "position": 6,
       "teamId": "158085",
       "teamName": "Arouca",
       "shortName": "Arouca",
@@ -106,6 +88,24 @@
       "lost": 4,
       "goalsFor": 15,
       "goalsAgainst": 11,
+      "goalDifference": 4,
+      "points": 21,
+      "form": [
+        "#02CCF0"
+      ]
+    },
+    {
+      "position": 6,
+      "teamId": "9764",
+      "teamName": "Gil Vicente",
+      "shortName": "Gil Vicente",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9764.png",
+      "played": 13,
+      "won": 6,
+      "drawn": 3,
+      "lost": 4,
+      "goalsFor": 14,
+      "goalsAgainst": 10,
       "goalDifference": 4,
       "points": 21
     },
@@ -130,17 +130,32 @@
       "teamName": "Académico Viseu",
       "shortName": "Académico Viseu",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1786.png",
-      "played": 12,
+      "played": 13,
       "won": 6,
       "drawn": 2,
-      "lost": 4,
-      "goalsFor": 16,
-      "goalsAgainst": 15,
-      "goalDifference": 1,
+      "lost": 5,
+      "goalsFor": 17,
+      "goalsAgainst": 18,
+      "goalDifference": -1,
       "points": 20
     },
     {
       "position": 9,
+      "teamId": "1634",
+      "teamName": "Famalicão",
+      "shortName": "Famalicão",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1634.png",
+      "played": 13,
+      "won": 4,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 18,
+      "goalsAgainst": 19,
+      "goalDifference": -1,
+      "points": 16
+    },
+    {
+      "position": 10,
       "teamId": "9780",
       "teamName": "Alverca",
       "shortName": "Alverca",
@@ -155,7 +170,7 @@
       "points": 15
     },
     {
-      "position": 10,
+      "position": 11,
       "teamId": "8348",
       "teamName": "Moreirense",
       "shortName": "Moreirense",
@@ -170,22 +185,22 @@
       "points": 14
     },
     {
-      "position": 11,
-      "teamId": "1634",
-      "teamName": "Famalicão",
-      "shortName": "Famalicão",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1634.png",
-      "played": 12,
+      "position": 12,
+      "teamId": "1074320",
+      "teamName": "Estrela da Amadora",
+      "shortName": "Estrela da Amadora",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1074320.png",
+      "played": 13,
       "won": 3,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 5,
-      "goalsFor": 15,
-      "goalsAgainst": 18,
-      "goalDifference": -3,
-      "points": 13
+      "goalsFor": 19,
+      "goalsAgainst": 23,
+      "goalDifference": -4,
+      "points": 14
     },
     {
-      "position": 12,
+      "position": 13,
       "teamId": "10214",
       "teamName": "Nacional",
       "shortName": "Nacional",
@@ -200,34 +215,19 @@
       "points": 13
     },
     {
-      "position": 13,
-      "teamId": "1074320",
-      "teamName": "Estrela da Amadora",
-      "shortName": "Estrela da Amadora",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1074320.png",
-      "played": 12,
-      "won": 2,
-      "drawn": 5,
-      "lost": 5,
-      "goalsFor": 18,
-      "goalsAgainst": 23,
-      "goalDifference": -5,
-      "points": 11
-    },
-    {
       "position": 14,
       "teamId": "7844",
       "teamName": "Vitória de Guimarães",
       "shortName": "Vitória de Guimarães",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7844.png",
-      "played": 12,
+      "played": 13,
       "won": 2,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 6,
       "goalsFor": 12,
       "goalsAgainst": 13,
       "goalDifference": -1,
-      "points": 10
+      "points": 11
     },
     {
       "position": 15,
@@ -235,17 +235,35 @@
       "teamName": "Casa Pia AC",
       "shortName": "Casa Pia AC",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/212821.png",
-      "played": 12,
+      "played": 13,
       "won": 2,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 7,
-      "goalsFor": 7,
-      "goalsAgainst": 21,
+      "goalsFor": 9,
+      "goalsAgainst": 23,
       "goalDifference": -14,
-      "points": 9
+      "points": 10
     },
     {
       "position": 16,
+      "teamId": "7841",
+      "teamName": "Rio Ave",
+      "shortName": "Rio Ave",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7841.png",
+      "played": 13,
+      "won": 2,
+      "drawn": 3,
+      "lost": 8,
+      "goalsFor": 11,
+      "goalsAgainst": 26,
+      "goalDifference": -15,
+      "points": 9,
+      "form": [
+        "#FFA72F"
+      ]
+    },
+    {
+      "position": 17,
       "teamId": "10212",
       "teamName": "Marítimo",
       "shortName": "Marítimo",
@@ -259,24 +277,6 @@
       "goalDifference": -14,
       "points": 8,
       "form": [
-        "#FFA72F"
-      ]
-    },
-    {
-      "position": 17,
-      "teamId": "7841",
-      "teamName": "Rio Ave",
-      "shortName": "Rio Ave",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7841.png",
-      "played": 12,
-      "won": 2,
-      "drawn": 2,
-      "lost": 8,
-      "goalsFor": 9,
-      "goalsAgainst": 24,
-      "goalDifference": -15,
-      "points": 8,
-      "form": [
         "#FF4646"
       ]
     },
@@ -286,14 +286,14 @@
       "teamName": "Estoril",
       "shortName": "Estoril",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7842.png",
-      "played": 11,
+      "played": 12,
       "won": 0,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 9,
       "goalsFor": 6,
       "goalsAgainst": 23,
       "goalDifference": -17,
-      "points": 2,
+      "points": 3,
       "form": [
         "#FF4646"
       ]

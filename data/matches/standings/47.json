@@ -2,7 +2,7 @@
   "competitionId": "47",
   "competitionName": "Premier League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-06T15:31:46.625Z",
+  "updatedAt": "2026-12-06T23:58:02.107Z",
   "table": [
     {
       "position": 1,
@@ -10,14 +10,14 @@
       "teamName": "Arsenal",
       "shortName": "Arsenal",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
-      "played": 13,
+      "played": 14,
       "won": 9,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 1,
-      "goalsFor": 20,
-      "goalsAgainst": 10,
+      "goalsFor": 21,
+      "goalsAgainst": 11,
       "goalDifference": 10,
-      "points": 30,
+      "points": 31,
       "form": [
         "#2AD572"
       ]
@@ -156,37 +156,21 @@
     },
     {
       "position": 10,
-      "teamId": "8668",
-      "teamName": "Everton",
-      "shortName": "Everton",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
+      "teamId": "8586",
+      "teamName": "Tottenham Hotspur",
+      "shortName": "Tottenham",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
       "played": 14,
       "won": 5,
       "drawn": 5,
       "lost": 4,
       "goalsFor": 16,
-      "goalsAgainst": 18,
-      "goalDifference": -2,
-      "points": 20,
-      "qualificationZone": "Active"
+      "goalsAgainst": 13,
+      "goalDifference": 3,
+      "points": 20
     },
     {
       "position": 11,
-      "teamId": "8586",
-      "teamName": "Tottenham Hotspur",
-      "shortName": "Tottenham",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
-      "played": 13,
-      "won": 5,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 15,
-      "goalsAgainst": 12,
-      "goalDifference": 3,
-      "points": 19
-    },
-    {
-      "position": 12,
       "teamId": "10252",
       "teamName": "Aston Villa",
       "shortName": "Aston Villa",
@@ -201,7 +185,7 @@
       "points": 19
     },
     {
-      "position": 13,
+      "position": 12,
       "teamId": "10261",
       "teamName": "Newcastle United",
       "shortName": "Newcastle",
@@ -213,8 +197,22 @@
       "goalsFor": 18,
       "goalsAgainst": 20,
       "goalDifference": -2,
-      "points": 19,
-      "qualificationZone": "Active"
+      "points": 19
+    },
+    {
+      "position": 13,
+      "teamId": "8668",
+      "teamName": "Everton",
+      "shortName": "Everton",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
+      "played": 14,
+      "won": 4,
+      "drawn": 6,
+      "lost": 4,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
+      "goalDifference": -3,
+      "points": 18
     },
     {
       "position": 14,
@@ -254,13 +252,12 @@
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9879.png",
       "played": 14,
       "won": 2,
-      "drawn": 6,
-      "lost": 6,
-      "goalsFor": 14,
+      "drawn": 7,
+      "lost": 5,
+      "goalsFor": 15,
       "goalsAgainst": 18,
-      "goalDifference": -4,
-      "points": 12,
-      "qualificationZone": "Active"
+      "goalDifference": -3,
+      "points": 13
     },
     {
       "position": 17,
@@ -293,8 +290,7 @@
       "points": 12,
       "form": [
         "#FF4646"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 19,
