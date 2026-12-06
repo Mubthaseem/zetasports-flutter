@@ -1,12 +1,42 @@
 [
   {
+    "id": "6834675",
+    "competitionId": "130",
+    "competitionName": "MLS",
+    "competitionSlug": "mls",
+    "country": "USA",
+    "round": "Quarter-Finals",
+    "utcDate": "2026-12-06T00:30:00.000Z",
+    "status": "FINISHED",
+    "minute": "FT",
+    "homeTeam": {
+      "id": "6580",
+      "name": "New England Revolution",
+      "shortName": "New England",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6580.png",
+      "score": 2
+    },
+    "awayTeam": {
+      "id": "6001",
+      "name": "Columbus Crew",
+      "shortName": "Columbus",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6001.png",
+      "score": 1
+    },
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "updatedAt": "2026-12-06T05:15:30.762Z"
+  },
+  {
     "id": "5887692",
     "competitionId": "61",
     "competitionName": "Liga Portugal",
     "competitionSlug": "liga-portugal",
     "country": "Portugal",
     "round": 13,
-    "utcDate": "2026-12-05T20:30:00.000Z",
+    "utcDate": "2026-12-05T20:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -27,7 +57,7 @@
       "home": 3,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
+    "updatedAt": "2026-12-06T05:15:39.451Z"
   },
   {
     "id": "5795547",
@@ -36,7 +66,7 @@
     "competitionSlug": "premier-league",
     "country": "England",
     "round": 14,
-    "utcDate": "2026-12-05T20:00:00.000Z",
+    "utcDate": "2026-12-05T20:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -57,7 +87,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5868154",
@@ -66,7 +96,7 @@
     "competitionSlug": "laliga",
     "country": "Spain",
     "round": 15,
-    "utcDate": "2026-12-05T20:00:00.000Z",
+    "utcDate": "2026-12-05T20:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -87,7 +117,7 @@
       "home": 4,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "6615124",
@@ -96,7 +126,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T20:00:00.000Z",
+    "utcDate": "2026-12-05T20:00:00Z",
     "status": "FINISHED",
     "minute": "Pen",
     "homeTeam": {
@@ -117,7 +147,7 @@
       "home": 3,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "5781829",
@@ -126,7 +156,7 @@
     "competitionSlug": "eredivisie",
     "country": "Netherlands",
     "round": 15,
-    "utcDate": "2026-12-05T20:00:00.000Z",
+    "utcDate": "2026-12-05T20:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -147,7 +177,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "5749778",
@@ -156,7 +186,7 @@
     "competitionSlug": "serie-a",
     "country": "Italy",
     "round": 14,
-    "utcDate": "2026-12-05T19:45:00.000Z",
+    "utcDate": "2026-12-05T19:45:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -177,7 +207,7 @@
       "home": 0,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5803009",
@@ -186,7 +216,7 @@
     "competitionSlug": "ligue-1",
     "country": "France",
     "round": 13,
-    "utcDate": "2026-12-05T19:45:00.000Z",
+    "utcDate": "2026-12-05T19:45:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -207,7 +237,7 @@
       "home": 0,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "5803012",
@@ -216,7 +246,7 @@
     "competitionSlug": "ligue-1",
     "country": "France",
     "round": 13,
-    "utcDate": "2026-12-05T19:45:00.000Z",
+    "utcDate": "2026-12-05T19:45:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -237,7 +267,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "5803013",
@@ -246,7 +276,7 @@
     "competitionSlug": "ligue-1",
     "country": "France",
     "round": 13,
-    "utcDate": "2026-12-05T19:45:00.000Z",
+    "utcDate": "2026-12-05T19:45:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -267,7 +297,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "5803015",
@@ -276,7 +306,7 @@
     "competitionSlug": "ligue-1",
     "country": "France",
     "round": 13,
-    "utcDate": "2026-12-05T19:45:00.000Z",
+    "utcDate": "2026-12-05T19:45:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -297,7 +327,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "5781824",
@@ -306,7 +336,7 @@
     "competitionSlug": "eredivisie",
     "country": "Netherlands",
     "round": 15,
-    "utcDate": "2026-12-05T19:00:00.000Z",
+    "utcDate": "2026-12-05T19:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -327,7 +357,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "5887697",
@@ -336,7 +366,7 @@
     "competitionSlug": "liga-portugal",
     "country": "Portugal",
     "round": 13,
-    "utcDate": "2026-12-05T18:00:00.000Z",
+    "utcDate": "2026-12-05T18:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -357,7 +387,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
+    "updatedAt": "2026-12-06T05:15:39.451Z"
   },
   {
     "id": "5781830",
@@ -366,7 +396,7 @@
     "competitionSlug": "eredivisie",
     "country": "Netherlands",
     "round": 15,
-    "utcDate": "2026-12-05T17:45:00.000Z",
+    "utcDate": "2026-12-05T17:45:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -387,7 +417,7 @@
       "home": 0,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "5795553",
@@ -396,7 +426,7 @@
     "competitionSlug": "premier-league",
     "country": "England",
     "round": 14,
-    "utcDate": "2026-12-05T17:30:00.000Z",
+    "utcDate": "2026-12-05T17:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -417,7 +447,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5868160",
@@ -426,7 +456,7 @@
     "competitionSlug": "laliga",
     "country": "Spain",
     "round": 15,
-    "utcDate": "2026-12-05T17:30:00.000Z",
+    "utcDate": "2026-12-05T17:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -447,7 +477,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5881245",
@@ -456,7 +486,7 @@
     "competitionSlug": "bundesliga",
     "country": "Germany",
     "round": 12,
-    "utcDate": "2026-12-05T17:30:00.000Z",
+    "utcDate": "2026-12-05T17:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -477,7 +507,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "6615127",
@@ -486,7 +516,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T17:15:00.000Z",
+    "utcDate": "2026-12-05T17:15:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -507,7 +537,7 @@
       "home": 0,
       "away": 5
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "5749773",
@@ -516,7 +546,7 @@
     "competitionSlug": "serie-a",
     "country": "Italy",
     "round": 14,
-    "utcDate": "2026-12-05T17:00:00.000Z",
+    "utcDate": "2026-12-05T17:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -537,7 +567,7 @@
       "home": 4,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5989899",
@@ -546,7 +576,7 @@
     "competitionSlug": "algerian-ligue-1",
     "country": "Algeria",
     "round": 12,
-    "utcDate": "2026-12-05T16:45:00.000Z",
+    "utcDate": "2026-12-05T16:45:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -567,7 +597,7 @@
       "home": 0,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "5795551",
@@ -576,7 +606,7 @@
     "competitionSlug": "premier-league",
     "country": "England",
     "round": 14,
-    "utcDate": "2026-12-05T16:35:00.000Z",
+    "utcDate": "2026-12-05T16:35:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -597,7 +627,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5803010",
@@ -606,7 +636,7 @@
     "competitionSlug": "ligue-1",
     "country": "France",
     "round": 13,
-    "utcDate": "2026-12-05T16:15:00.000Z",
+    "utcDate": "2026-12-05T16:15:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -627,7 +657,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "5781823",
@@ -636,7 +666,7 @@
     "competitionSlug": "eredivisie",
     "country": "Netherlands",
     "round": 15,
-    "utcDate": "2026-12-05T15:30:00.000Z",
+    "utcDate": "2026-12-05T15:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -657,7 +687,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "5887695",
@@ -666,7 +696,7 @@
     "competitionSlug": "liga-portugal",
     "country": "Portugal",
     "round": 13,
-    "utcDate": "2026-12-05T15:30:00.000Z",
+    "utcDate": "2026-12-05T15:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -687,7 +717,7 @@
       "home": 0,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
+    "updatedAt": "2026-12-06T05:15:39.451Z"
   },
   {
     "id": "5868158",
@@ -696,7 +726,7 @@
     "competitionSlug": "laliga",
     "country": "Spain",
     "round": 15,
-    "utcDate": "2026-12-05T15:15:00.000Z",
+    "utcDate": "2026-12-05T15:15:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -717,7 +747,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5795545",
@@ -726,7 +756,7 @@
     "competitionSlug": "premier-league",
     "country": "England",
     "round": 14,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -747,7 +777,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795546",
@@ -756,7 +786,7 @@
     "competitionSlug": "premier-league",
     "country": "England",
     "round": 14,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -777,7 +807,7 @@
       "home": 3,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795550",
@@ -786,7 +816,7 @@
     "competitionSlug": "premier-league",
     "country": "England",
     "round": 14,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -807,7 +837,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "6615116",
@@ -816,7 +846,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -837,7 +867,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615125",
@@ -846,7 +876,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -867,7 +897,7 @@
       "home": 0,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615119",
@@ -876,7 +906,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -897,7 +927,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615129",
@@ -906,7 +936,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -927,7 +957,7 @@
       "home": 3,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615128",
@@ -936,7 +966,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "Pen",
     "homeTeam": {
@@ -957,7 +987,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615134",
@@ -966,7 +996,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -987,7 +1017,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615126",
@@ -996,7 +1026,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "AET",
     "homeTeam": {
@@ -1017,7 +1047,7 @@
       "home": 2,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615133",
@@ -1026,7 +1056,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1047,7 +1077,7 @@
       "home": 3,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615130",
@@ -1056,7 +1086,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1077,7 +1107,7 @@
       "home": 3,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615118",
@@ -1086,7 +1116,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1107,7 +1137,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "6615121",
@@ -1116,7 +1146,7 @@
     "competitionSlug": "fa-cup",
     "country": "England",
     "round": 2,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1137,7 +1167,7 @@
       "home": 6,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "1000015525",
@@ -1146,7 +1176,7 @@
     "competitionSlug": "afc-champions-league",
     "country": "Asia",
     "round": 13,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1167,7 +1197,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
+    "updatedAt": "2026-12-06T05:15:33.276Z"
   },
   {
     "id": "1000015526",
@@ -1176,7 +1206,7 @@
     "competitionSlug": "afc-champions-league",
     "country": "Asia",
     "round": 13,
-    "utcDate": "2026-12-05T15:00:00.000Z",
+    "utcDate": "2026-12-05T15:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1197,7 +1227,7 @@
       "home": 3,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
+    "updatedAt": "2026-12-06T05:15:33.276Z"
   },
   {
     "id": "1000021482",
@@ -1206,7 +1236,7 @@
     "competitionSlug": "saudi-professional-league",
     "country": "Saudi Arabia",
     "round": 14,
-    "utcDate": "2026-12-05T14:40:00.000Z",
+    "utcDate": "2026-12-05T14:40:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1227,7 +1257,7 @@
       "home": 2,
       "away": 6
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "5881242",
@@ -1236,7 +1266,7 @@
     "competitionSlug": "bundesliga",
     "country": "Germany",
     "round": 12,
-    "utcDate": "2026-12-05T14:30:00.000Z",
+    "utcDate": "2026-12-05T14:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1257,7 +1287,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "5881243",
@@ -1266,7 +1296,7 @@
     "competitionSlug": "bundesliga",
     "country": "Germany",
     "round": 12,
-    "utcDate": "2026-12-05T14:30:00.000Z",
+    "utcDate": "2026-12-05T14:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1287,7 +1317,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "5881247",
@@ -1296,7 +1326,7 @@
     "competitionSlug": "bundesliga",
     "country": "Germany",
     "round": 12,
-    "utcDate": "2026-12-05T14:30:00.000Z",
+    "utcDate": "2026-12-05T14:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1317,7 +1347,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "5881248",
@@ -1326,7 +1356,7 @@
     "competitionSlug": "bundesliga",
     "country": "Germany",
     "round": 12,
-    "utcDate": "2026-12-05T14:30:00.000Z",
+    "utcDate": "2026-12-05T14:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1347,7 +1377,7 @@
       "home": 1,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "5881250",
@@ -1356,7 +1386,7 @@
     "competitionSlug": "bundesliga",
     "country": "Germany",
     "round": 12,
-    "utcDate": "2026-12-05T14:30:00.000Z",
+    "utcDate": "2026-12-05T14:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1377,7 +1407,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "5749777",
@@ -1386,7 +1416,7 @@
     "competitionSlug": "serie-a",
     "country": "Italy",
     "round": 14,
-    "utcDate": "2026-12-05T14:00:00.000Z",
+    "utcDate": "2026-12-05T14:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1407,7 +1437,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5868157",
@@ -1416,7 +1446,7 @@
     "competitionSlug": "laliga",
     "country": "Spain",
     "round": 15,
-    "utcDate": "2026-12-05T13:00:00.000Z",
+    "utcDate": "2026-12-05T13:00:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1437,7 +1467,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5795548",
@@ -1446,7 +1476,7 @@
     "competitionSlug": "premier-league",
     "country": "England",
     "round": 14,
-    "utcDate": "2026-12-05T12:30:00.000Z",
+    "utcDate": "2026-12-05T12:30:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1467,7 +1497,7 @@
       "home": 3,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "1000021478",
@@ -1476,7 +1506,7 @@
     "competitionSlug": "saudi-professional-league",
     "country": "Saudi Arabia",
     "round": 14,
-    "utcDate": "2026-12-05T12:15:00.000Z",
+    "utcDate": "2026-12-05T12:15:00Z",
     "status": "FINISHED",
     "minute": "FT",
     "homeTeam": {
@@ -1497,7 +1527,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "5887698",
@@ -1527,7 +1557,7 @@
       "home": 3,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
+    "updatedAt": "2026-12-06T05:15:39.451Z"
   },
   {
     "id": "5868151",
@@ -1557,7 +1587,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5749771",
@@ -1587,7 +1617,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5803016",
@@ -1617,7 +1647,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "6615135",
@@ -1647,7 +1677,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "5881244",
@@ -1677,7 +1707,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "6615132",
@@ -1707,7 +1737,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:17.169Z"
+    "updatedAt": "2026-12-06T05:15:24.342Z"
   },
   {
     "id": "1000015528",
@@ -1737,7 +1767,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
+    "updatedAt": "2026-12-06T05:15:33.276Z"
   },
   {
     "id": "1000015527",
@@ -1767,7 +1797,7 @@
       "home": 2,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
+    "updatedAt": "2026-12-06T05:15:33.276Z"
   },
   {
     "id": "5781826",
@@ -1797,7 +1827,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "1000021481",
@@ -1827,7 +1857,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "5989900",
@@ -1857,7 +1887,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "5989894",
@@ -1887,7 +1917,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "1000021477",
@@ -1917,7 +1947,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "5989901",
@@ -1947,7 +1977,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "1000021480",
@@ -1977,7 +2007,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "1000021485",
@@ -2007,7 +2037,7 @@
       "home": 1,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "5795544",
@@ -2037,7 +2067,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "1000024665",
@@ -2067,7 +2097,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024659",
@@ -2097,7 +2127,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024655",
@@ -2127,7 +2157,7 @@
       "home": 5,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024644",
@@ -2157,7 +2187,7 @@
       "home": 0,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "6003680",
@@ -2187,7 +2217,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:20.926Z"
+    "updatedAt": "2026-12-06T05:15:28.632Z"
   },
   {
     "id": "1000024652",
@@ -2217,7 +2247,7 @@
       "home": 1,
       "away": 8
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024641",
@@ -2247,7 +2277,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000021479",
@@ -2277,7 +2307,7 @@
       "home": 3,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "1000021484",
@@ -2307,7 +2337,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "1000021483",
@@ -2337,7 +2367,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
+    "updatedAt": "2026-12-06T05:15:32.222Z"
   },
   {
     "id": "6833998",
@@ -2367,7 +2397,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
+    "updatedAt": "2026-12-06T05:15:30.762Z"
   },
   {
     "id": "6833997",
@@ -2397,7 +2427,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
+    "updatedAt": "2026-12-06T05:15:30.762Z"
   },
   {
     "id": "5103741",
@@ -2427,7 +2457,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103742",
@@ -2457,7 +2487,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103739",
@@ -2487,7 +2517,7 @@
       "home": 3,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103734",
@@ -2517,7 +2547,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103740",
@@ -2547,7 +2577,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103737",
@@ -2577,7 +2607,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103738",
@@ -2607,7 +2637,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103743",
@@ -2637,7 +2667,7 @@
       "home": 0,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103736",
@@ -2667,7 +2697,7 @@
       "home": 4,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103735",
@@ -2697,7 +2727,7 @@
       "home": 3,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "6833996",
@@ -2727,7 +2757,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
+    "updatedAt": "2026-12-06T05:15:30.762Z"
   },
   {
     "id": "5868237",
@@ -2757,7 +2787,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5795535",
@@ -2787,7 +2817,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795536",
@@ -2817,7 +2847,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795537",
@@ -2847,7 +2877,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795543",
@@ -2877,7 +2907,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "1000024640",
@@ -2907,7 +2937,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024653",
@@ -2937,7 +2967,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024642",
@@ -2967,7 +2997,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "6003678",
@@ -2997,7 +3027,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:20.926Z"
+    "updatedAt": "2026-12-06T05:15:28.632Z"
   },
   {
     "id": "6545823",
@@ -3027,7 +3057,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:20.100Z"
+    "updatedAt": "2026-12-06T05:15:27.620Z"
   },
   {
     "id": "6545816",
@@ -3057,7 +3087,7 @@
       "home": 5,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:20.100Z"
+    "updatedAt": "2026-12-06T05:15:27.620Z"
   },
   {
     "id": "5795538",
@@ -3087,7 +3117,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795540",
@@ -3117,7 +3147,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795541",
@@ -3147,7 +3177,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795542",
@@ -3177,7 +3207,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "1000024660",
@@ -3207,7 +3237,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024654",
@@ -3237,7 +3267,7 @@
       "home": 5,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024649",
@@ -3267,7 +3297,7 @@
       "home": 0,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024662",
@@ -3297,7 +3327,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024656",
@@ -3327,7 +3357,7 @@
       "home": 0,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024651",
@@ -3357,7 +3387,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "5868239",
@@ -3387,7 +3417,7 @@
       "home": 0,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "1000024645",
@@ -3417,7 +3447,7 @@
       "home": 2,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024648",
@@ -3447,7 +3477,7 @@
       "home": 3,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024663",
@@ -3477,7 +3507,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "6545818",
@@ -3507,7 +3537,7 @@
       "home": 4,
       "away": 5
     },
-    "updatedAt": "2026-12-05T23:42:20.100Z"
+    "updatedAt": "2026-12-06T05:15:27.620Z"
   },
   {
     "id": "6545821",
@@ -3537,7 +3567,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:20.100Z"
+    "updatedAt": "2026-12-06T05:15:27.620Z"
   },
   {
     "id": "5795539",
@@ -3567,7 +3597,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "1000024666",
@@ -3597,7 +3627,7 @@
       "home": 1,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024646",
@@ -3627,7 +3657,7 @@
       "home": 4,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024664",
@@ -3657,7 +3687,7 @@
       "home": 4,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024639",
@@ -3687,7 +3717,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024647",
@@ -3717,7 +3747,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "6003675",
@@ -3747,7 +3777,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:20.926Z"
+    "updatedAt": "2026-12-06T05:15:28.632Z"
   },
   {
     "id": "6545819",
@@ -3777,7 +3807,7 @@
       "home": 6,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:20.100Z"
+    "updatedAt": "2026-12-06T05:15:27.620Z"
   },
   {
     "id": "6545820",
@@ -3807,7 +3837,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:20.100Z"
+    "updatedAt": "2026-12-06T05:15:27.620Z"
   },
   {
     "id": "1000024661",
@@ -3837,7 +3867,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024650",
@@ -3867,7 +3897,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024657",
@@ -3897,7 +3927,7 @@
       "home": 2,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024658",
@@ -3927,7 +3957,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "1000024643",
@@ -3957,7 +3987,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:19.391Z"
+    "updatedAt": "2026-12-06T05:15:26.684Z"
   },
   {
     "id": "6545822",
@@ -3987,7 +4017,7 @@
       "home": 5,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:20.100Z"
+    "updatedAt": "2026-12-06T05:15:27.620Z"
   },
   {
     "id": "6545817",
@@ -4017,7 +4047,7 @@
       "home": 2,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:20.100Z"
+    "updatedAt": "2026-12-06T05:15:27.620Z"
   },
   {
     "id": "5989892",
@@ -4047,7 +4077,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "5989891",
@@ -4077,7 +4107,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "5989889",
@@ -4107,7 +4137,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "5887688",
@@ -4137,7 +4167,7 @@
       "home": 4,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
+    "updatedAt": "2026-12-06T05:15:39.451Z"
   },
   {
     "id": "5887683",
@@ -4167,7 +4197,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
+    "updatedAt": "2026-12-06T05:15:39.451Z"
   },
   {
     "id": "5868145",
@@ -4197,7 +4227,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5749761",
@@ -4227,7 +4257,7 @@
       "home": 0,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5749765",
@@ -4257,7 +4287,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5989888",
@@ -4287,7 +4317,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "5989886",
@@ -4317,7 +4347,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "5989887",
@@ -4347,7 +4377,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:41.619Z"
+    "updatedAt": "2026-12-06T05:15:49.644Z"
   },
   {
     "id": "5103729",
@@ -4377,7 +4407,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103727",
@@ -4407,7 +4437,7 @@
       "home": 3,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103730",
@@ -4437,7 +4467,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103728",
@@ -4467,7 +4497,7 @@
       "home": 3,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5887687",
@@ -4497,7 +4527,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
+    "updatedAt": "2026-12-06T05:15:39.451Z"
   },
   {
     "id": "5868149",
@@ -4527,7 +4557,7 @@
       "home": 2,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5749762",
@@ -4557,7 +4587,7 @@
       "home": 3,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5803005",
@@ -4587,7 +4617,7 @@
       "home": 1,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "5781818",
@@ -4617,7 +4647,7 @@
       "home": 0,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "5103731",
@@ -4647,7 +4677,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5103732",
@@ -4677,7 +4707,7 @@
       "home": 2,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   },
   {
     "id": "5881233",
@@ -4707,7 +4737,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "1000015520",
@@ -4737,7 +4767,7 @@
       "home": 5,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
+    "updatedAt": "2026-12-06T05:15:33.276Z"
   },
   {
     "id": "5887684",
@@ -4767,7 +4797,7 @@
       "home": 4,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
+    "updatedAt": "2026-12-06T05:15:39.451Z"
   },
   {
     "id": "5868142",
@@ -4797,7 +4827,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5749760",
@@ -4827,7 +4857,7 @@
       "home": 4,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5795525",
@@ -4857,7 +4887,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5881237",
@@ -4887,7 +4917,7 @@
       "home": 0,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "5803008",
@@ -4917,7 +4947,7 @@
       "home": 3,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "5781813",
@@ -4947,7 +4977,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "5868143",
@@ -4977,7 +5007,7 @@
       "home": 1,
       "away": 5
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "1000015519",
@@ -5007,7 +5037,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
+    "updatedAt": "2026-12-06T05:15:33.276Z"
   },
   {
     "id": "5881235",
@@ -5037,7 +5067,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
+    "updatedAt": "2026-12-06T05:15:20.109Z"
   },
   {
     "id": "5795526",
@@ -5067,7 +5097,7 @@
       "home": 0,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795527",
@@ -5097,7 +5127,7 @@
       "home": 2,
       "away": 3
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795529",
@@ -5127,7 +5157,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5795534",
@@ -5157,7 +5187,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5749766",
@@ -5187,7 +5217,7 @@
       "home": 0,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5803001",
@@ -5217,7 +5247,7 @@
       "home": 0,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
+    "updatedAt": "2026-12-06T05:15:20.984Z"
   },
   {
     "id": "5781817",
@@ -5247,7 +5277,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "5781814",
@@ -5277,7 +5307,7 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "5868150",
@@ -5307,7 +5337,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
+    "updatedAt": "2026-12-06T05:15:17.977Z"
   },
   {
     "id": "5795528",
@@ -5337,7 +5367,7 @@
       "home": 1,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
+    "updatedAt": "2026-12-06T05:15:15.038Z"
   },
   {
     "id": "5749768",
@@ -5367,7 +5397,7 @@
       "home": 1,
       "away": 0
     },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
+    "updatedAt": "2026-12-06T05:15:19.256Z"
   },
   {
     "id": "5781821",
@@ -5397,7 +5427,7 @@
       "home": 3,
       "away": 4
     },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
+    "updatedAt": "2026-12-06T05:15:38.583Z"
   },
   {
     "id": "6580846",
@@ -5427,7 +5457,7 @@
       "home": 2,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
+    "updatedAt": "2026-12-06T05:15:30.762Z"
   },
   {
     "id": "6580844",
@@ -5457,7 +5487,7 @@
       "home": 4,
       "away": 1
     },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
+    "updatedAt": "2026-12-06T05:15:30.762Z"
   },
   {
     "id": "5103725",
@@ -5487,1176 +5517,6 @@
       "home": 1,
       "away": 2
     },
-    "updatedAt": "2026-12-05T23:42:32.289Z"
-  },
-  {
-    "id": "6665009",
-    "competitionId": "130",
-    "competitionName": "MLS",
-    "competitionSlug": "mls",
-    "country": "USA",
-    "round": "Round of 16",
-    "utcDate": "2026-11-28T23:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "722265",
-      "name": "FC Cincinnati",
-      "shortName": "Cincinnati",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/722265.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "915807",
-      "name": "Nashville SC",
-      "shortName": "Nashville SC",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/915807.png",
-      "score": 0
-    },
-    "score": {
-      "home": 1,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
-  },
-  {
-    "id": "6580845",
-    "competitionId": "130",
-    "competitionName": "MLS",
-    "competitionSlug": "mls",
-    "country": "USA",
-    "round": "Round of 16",
-    "utcDate": "2026-11-28T21:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "191716",
-      "name": "Philadelphia Union",
-      "shortName": "Philadelphia",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/191716.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "6580",
-      "name": "New England Revolution",
-      "shortName": "New England",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6580.png",
-      "score": 0
-    },
-    "score": {
-      "home": 1,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
-  },
-  {
-    "id": "5887689",
-    "competitionId": "61",
-    "competitionName": "Liga Portugal",
-    "competitionSlug": "liga-portugal",
-    "country": "Portugal",
-    "round": 12,
-    "utcDate": "2026-11-28T20:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "7844",
-      "name": "Vitória de Guimarães",
-      "shortName": "Vitória de Guimarães",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7844.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "1074320",
-      "name": "Estrela da Amadora",
-      "shortName": "Estrela da Amadora",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1074320.png",
-      "score": 1
-    },
-    "score": {
-      "home": 1,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
-  },
-  {
-    "id": "5868148",
-    "competitionId": "87",
-    "competitionName": "LaLiga",
-    "competitionSlug": "laliga",
-    "country": "Spain",
-    "round": 14,
-    "utcDate": "2026-11-28T20:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8633",
-      "name": "Real Madrid",
-      "shortName": "Real Madrid",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "9866",
-      "name": "Deportivo Alavés",
-      "shortName": "Deportivo Alavés",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
-      "score": 2
-    },
-    "score": {
-      "home": 1,
-      "away": 2
-    },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
-  },
-  {
-    "id": "5781819",
-    "competitionId": "57",
-    "competitionName": "Eredivisie",
-    "competitionSlug": "eredivisie",
-    "country": "Netherlands",
-    "round": 14,
-    "utcDate": "2026-11-28T20:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "7788",
-      "name": "Cambuur",
-      "shortName": "Cambuur",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7788.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8614",
-      "name": "Sparta Rotterdam",
-      "shortName": "Sparta Rotterdam",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8614.png",
-      "score": 2
-    },
-    "score": {
-      "home": 2,
-      "away": 2
-    },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
-  },
-  {
-    "id": "5749764",
-    "competitionId": "55",
-    "competitionName": "Serie A",
-    "competitionSlug": "serie-a",
-    "country": "Italy",
-    "round": 13,
-    "utcDate": "2026-11-28T19:45:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8636",
-      "name": "Inter",
-      "shortName": "Inter",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8636.png",
-      "score": 4
-    },
-    "awayTeam": {
-      "id": "10233",
-      "name": "Genoa",
-      "shortName": "Genoa",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10233.png",
-      "score": 0
-    },
-    "score": {
-      "home": 4,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
-  },
-  {
-    "id": "5803003",
-    "competitionId": "53",
-    "competitionName": "Ligue 1",
-    "competitionSlug": "ligue-1",
-    "country": "France",
-    "round": 12,
-    "utcDate": "2026-11-28T19:45:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9746",
-      "name": "Le Havre",
-      "shortName": "Le Havre",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9746.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "9848",
-      "name": "Strasbourg",
-      "shortName": "Strasbourg",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9848.png",
-      "score": 3
-    },
-    "score": {
-      "home": 1,
-      "away": 3
-    },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
-  },
-  {
-    "id": "5803004",
-    "competitionId": "53",
-    "competitionName": "Ligue 1",
-    "competitionSlug": "ligue-1",
-    "country": "France",
-    "round": 12,
-    "utcDate": "2026-11-28T19:45:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8682",
-      "name": "Le Mans",
-      "shortName": "Le Mans",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8682.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8639",
-      "name": "Lille",
-      "shortName": "Lille",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8639.png",
-      "score": 1
-    },
-    "score": {
-      "home": 2,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
-  },
-  {
-    "id": "5803006",
-    "competitionId": "53",
-    "competitionName": "Ligue 1",
-    "competitionSlug": "ligue-1",
-    "country": "France",
-    "round": 12,
-    "utcDate": "2026-11-28T19:45:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9831",
-      "name": "Nice",
-      "shortName": "Nice",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9831.png",
-      "score": 4
-    },
-    "awayTeam": {
-      "id": "10242",
-      "name": "Troyes",
-      "shortName": "Troyes",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10242.png",
-      "score": 1
-    },
-    "score": {
-      "home": 4,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
-  },
-  {
-    "id": "5803007",
-    "competitionId": "53",
-    "competitionName": "Ligue 1",
-    "competitionSlug": "ligue-1",
-    "country": "France",
-    "round": 12,
-    "utcDate": "2026-11-28T19:45:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9847",
-      "name": "Paris Saint-Germain",
-      "shortName": "PSG",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8689",
-      "name": "Lorient",
-      "shortName": "Lorient",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8689.png",
-      "score": 0
-    },
-    "score": {
-      "home": 2,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
-  },
-  {
-    "id": "6580843",
-    "competitionId": "130",
-    "competitionName": "MLS",
-    "competitionSlug": "mls",
-    "country": "USA",
-    "round": "Round of 16",
-    "utcDate": "2026-11-28T19:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8259",
-      "name": "Houston Dynamo FC",
-      "shortName": "Houston",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8259.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "6603",
-      "name": "San Jose Earthquakes",
-      "shortName": "San Jose",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6603.png",
-      "score": 2
-    },
-    "score": {
-      "home": 3,
-      "away": 2
-    },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
-  },
-  {
-    "id": "1000015516",
-    "competitionId": "264",
-    "competitionName": "AFC Champions League",
-    "competitionSlug": "afc-champions-league",
-    "country": "Asia",
-    "round": 12,
-    "utcDate": "2026-11-28T19:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "213307",
-      "name": "KSC Lokeren",
-      "shortName": "KSC Lokeren",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/213307.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "583877",
-      "name": "Beerschot",
-      "shortName": "Beerschot",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/583877.png",
-      "score": 4
-    },
-    "score": {
-      "home": 2,
-      "away": 4
-    },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
-  },
-  {
-    "id": "5887681",
-    "competitionId": "61",
-    "competitionName": "Liga Portugal",
-    "competitionSlug": "liga-portugal",
-    "country": "Portugal",
-    "round": 12,
-    "utcDate": "2026-11-28T18:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "1786",
-      "name": "Académico Viseu",
-      "shortName": "Académico Viseu",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1786.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "9780",
-      "name": "Alverca",
-      "shortName": "Alverca",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9780.png",
-      "score": 2
-    },
-    "score": {
-      "home": 1,
-      "away": 2
-    },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
-  },
-  {
-    "id": "5781820",
-    "competitionId": "57",
-    "competitionName": "Eredivisie",
-    "competitionSlug": "eredivisie",
-    "country": "Netherlands",
-    "round": 14,
-    "utcDate": "2026-11-28T17:45:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8640",
-      "name": "PSV Eindhoven",
-      "shortName": "PSV Eindhoven",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8640.png",
-      "score": 4
-    },
-    "awayTeam": {
-      "id": "6433",
-      "name": "Go Ahead Eagles",
-      "shortName": "Go Ahead Eagles",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6433.png",
-      "score": 0
-    },
-    "score": {
-      "home": 4,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
-  },
-  {
-    "id": "5795530",
-    "competitionId": "47",
-    "competitionName": "Premier League",
-    "competitionSlug": "premier-league",
-    "country": "England",
-    "round": 12,
-    "utcDate": "2026-11-28T17:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9902",
-      "name": "Ipswich Town",
-      "shortName": "Ipswich",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "10252",
-      "name": "Aston Villa",
-      "shortName": "Aston Villa",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
-      "score": 2
-    },
-    "score": {
-      "home": 2,
-      "away": 2
-    },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
-  },
-  {
-    "id": "5868144",
-    "competitionId": "87",
-    "competitionName": "LaLiga",
-    "competitionSlug": "laliga",
-    "country": "Spain",
-    "round": 14,
-    "utcDate": "2026-11-28T17:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "10268",
-      "name": "Elche",
-      "shortName": "Elche",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10268.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "9906",
-      "name": "Atlético Madrid",
-      "shortName": "Atlético Madrid",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
-      "score": 3
-    },
-    "score": {
-      "home": 2,
-      "away": 3
-    },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
-  },
-  {
-    "id": "5881240",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 11,
-    "utcDate": "2026-11-28T17:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "10269",
-      "name": "VfB Stuttgart",
-      "shortName": "VfB Stuttgart",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10269.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "9810",
-      "name": "Eintracht Frankfurt",
-      "shortName": "Frankfurt",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9810.png",
-      "score": 2
-    },
-    "score": {
-      "home": 2,
-      "away": 2
-    },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
-  },
-  {
-    "id": "6580841",
-    "competitionId": "130",
-    "competitionName": "MLS",
-    "competitionSlug": "mls",
-    "country": "USA",
-    "round": "Round of 16",
-    "utcDate": "2026-11-28T17:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "1323940",
-      "name": "Charlotte FC",
-      "shortName": "Charlotte FC",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1323940.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "6397",
-      "name": "Chicago Fire FC",
-      "shortName": "Chicago",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6397.png",
-      "score": 1
-    },
-    "score": {
-      "home": 2,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
-  },
-  {
-    "id": "1000021468",
-    "competitionId": "536",
-    "competitionName": "Saudi Pro League",
-    "competitionSlug": "saudi-professional-league",
-    "country": "Saudi Arabia",
-    "round": 13,
-    "utcDate": "2026-11-28T17:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "2530",
-      "name": "Al Ahli",
-      "shortName": "Al Ahli",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2530.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "205686",
-      "name": "Al-Taawoun",
-      "shortName": "Al-Taawoun",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/205686.png",
-      "score": 1
-    },
-    "score": {
-      "home": 3,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
-  },
-  {
-    "id": "5749767",
-    "competitionId": "55",
-    "competitionName": "Serie A",
-    "competitionSlug": "serie-a",
-    "country": "Italy",
-    "round": 13,
-    "utcDate": "2026-11-28T17:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9804",
-      "name": "Torino",
-      "shortName": "Torino",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9804.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "8543",
-      "name": "Lazio",
-      "shortName": "Lazio",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8543.png",
-      "score": 2
-    },
-    "score": {
-      "home": 1,
-      "away": 2
-    },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
-  },
-  {
-    "id": "5803000",
-    "competitionId": "53",
-    "competitionName": "Ligue 1",
-    "competitionSlug": "ligue-1",
-    "country": "France",
-    "round": 12,
-    "utcDate": "2026-11-28T16:15:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8121",
-      "name": "Angers",
-      "shortName": "Angers",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8121.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8588",
-      "name": "Lens",
-      "shortName": "Lens",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8588.png",
-      "score": 5
-    },
-    "score": {
-      "home": 2,
-      "away": 5
-    },
-    "updatedAt": "2026-12-05T23:42:13.773Z"
-  },
-  {
-    "id": "5781816",
-    "competitionId": "57",
-    "competitionName": "Eredivisie",
-    "competitionSlug": "eredivisie",
-    "country": "Netherlands",
-    "round": 14,
-    "utcDate": "2026-11-28T15:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "10218",
-      "name": "Excelsior",
-      "shortName": "Excelsior",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10218.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "6414",
-      "name": "Telstar",
-      "shortName": "Telstar",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6414.png",
-      "score": 0
-    },
-    "score": {
-      "home": 1,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:30.544Z"
-  },
-  {
-    "id": "5887682",
-    "competitionId": "61",
-    "competitionName": "Liga Portugal",
-    "competitionSlug": "liga-portugal",
-    "country": "Portugal",
-    "round": 12,
-    "utcDate": "2026-11-28T15:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "158085",
-      "name": "Arouca",
-      "shortName": "Arouca",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158085.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "7841",
-      "name": "Rio Ave",
-      "shortName": "Rio Ave",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7841.png",
-      "score": 0
-    },
-    "score": {
-      "home": 0,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
-  },
-  {
-    "id": "5887686",
-    "competitionId": "61",
-    "competitionName": "Liga Portugal",
-    "competitionSlug": "liga-portugal",
-    "country": "Portugal",
-    "round": 12,
-    "utcDate": "2026-11-28T15:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8348",
-      "name": "Moreirense",
-      "shortName": "Moreirense",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8348.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "1567",
-      "name": "Santa Clara",
-      "shortName": "Santa Clara",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1567.png",
-      "score": 2
-    },
-    "score": {
-      "home": 0,
-      "away": 2
-    },
-    "updatedAt": "2026-12-05T23:42:31.400Z"
-  },
-  {
-    "id": "5868147",
-    "competitionId": "87",
-    "competitionName": "LaLiga",
-    "competitionSlug": "laliga",
-    "country": "Spain",
-    "round": 14,
-    "utcDate": "2026-11-28T15:15:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9864",
-      "name": "Málaga",
-      "shortName": "Málaga",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9864.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "8315",
-      "name": "Athletic Club",
-      "shortName": "Athletic Club",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8315.png",
-      "score": 4
-    },
-    "score": {
-      "home": 3,
-      "away": 4
-    },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
-  },
-  {
-    "id": "5795531",
-    "competitionId": "47",
-    "competitionName": "Premier League",
-    "competitionSlug": "premier-league",
-    "country": "England",
-    "round": 12,
-    "utcDate": "2026-11-28T15:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8463",
-      "name": "Leeds United",
-      "shortName": "Leeds",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "8669",
-      "name": "Coventry City",
-      "shortName": "Coventry",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
-      "score": 0
-    },
-    "score": {
-      "home": 3,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
-  },
-  {
-    "id": "5795532",
-    "competitionId": "47",
-    "competitionName": "Premier League",
-    "competitionSlug": "premier-league",
-    "country": "England",
-    "round": 12,
-    "utcDate": "2026-11-28T15:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "10260",
-      "name": "Manchester United",
-      "shortName": "Man United",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "9937",
-      "name": "Brentford",
-      "shortName": "Brentford",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
-      "score": 4
-    },
-    "score": {
-      "home": 0,
-      "away": 4
-    },
-    "updatedAt": "2026-12-05T23:42:07.848Z"
-  },
-  {
-    "id": "1000015517",
-    "competitionId": "264",
-    "competitionName": "AFC Champions League",
-    "competitionSlug": "afc-champions-league",
-    "country": "Asia",
-    "round": 12,
-    "utcDate": "2026-11-28T15:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "1173026",
-      "name": "Club Brugge NXT",
-      "shortName": "Club Brugge NXT",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1173026.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "465631",
-      "name": "K. Lierse SK",
-      "shortName": "K. Lierse SK",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/465631.png",
-      "score": 1
-    },
-    "score": {
-      "home": 2,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
-  },
-  {
-    "id": "1000015521",
-    "competitionId": "264",
-    "competitionName": "AFC Champions League",
-    "competitionSlug": "afc-champions-league",
-    "country": "Asia",
-    "round": 12,
-    "utcDate": "2026-11-28T15:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "274583",
-      "name": "Patro Eisden",
-      "shortName": "Patro Eisden",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/274583.png",
-      "score": 7
-    },
-    "awayTeam": {
-      "id": "1379188",
-      "name": "Gent U23",
-      "shortName": "Gent U23",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1379188.png",
-      "score": 0
-    },
-    "score": {
-      "home": 7,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:25.013Z"
-  },
-  {
-    "id": "5881234",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 11,
-    "utcDate": "2026-11-28T14:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8722",
-      "name": "1. FC Köln",
-      "shortName": "Köln",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8722.png",
-      "score": 5
-    },
-    "awayTeam": {
-      "id": "8232",
-      "name": "Elversberg",
-      "shortName": "Elversberg",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8232.png",
-      "score": 0
-    },
-    "score": {
-      "home": 5,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
-  },
-  {
-    "id": "5881236",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 11,
-    "utcDate": "2026-11-28T14:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9790",
-      "name": "Hamburger SV",
-      "shortName": "Hamburger SV",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9790.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "9823",
-      "name": "Bayern München",
-      "shortName": "Bayern München",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
-      "score": 0
-    },
-    "score": {
-      "home": 0,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
-  },
-  {
-    "id": "5881238",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 11,
-    "utcDate": "2026-11-28T14:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9905",
-      "name": "Mainz 05",
-      "shortName": "Mainz",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9905.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8149",
-      "name": "Union Berlin",
-      "shortName": "Union Berlin",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8149.png",
-      "score": 1
-    },
-    "score": {
-      "home": 2,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
-  },
-  {
-    "id": "5881239",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 11,
-    "utcDate": "2026-11-28T14:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8460",
-      "name": "Paderborn",
-      "shortName": "Paderborn",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8460.png",
-      "score": 8
-    },
-    "awayTeam": {
-      "id": "10189",
-      "name": "Schalke 04",
-      "shortName": "Schalke 04",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10189.png",
-      "score": 1
-    },
-    "score": {
-      "home": 8,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:12.895Z"
-  },
-  {
-    "id": "1000021470",
-    "competitionId": "536",
-    "competitionName": "Saudi Pro League",
-    "competitionSlug": "saudi-professional-league",
-    "country": "Saudi Arabia",
-    "round": 13,
-    "utcDate": "2026-11-28T14:20:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "101915",
-      "name": "Al-Ettifaq",
-      "shortName": "Al-Ettifaq",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101915.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "2529",
-      "name": "Al Hilal",
-      "shortName": "Al Hilal",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2529.png",
-      "score": 3
-    },
-    "score": {
-      "home": 1,
-      "away": 3
-    },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
-  },
-  {
-    "id": "5749763",
-    "competitionId": "55",
-    "competitionName": "Serie A",
-    "competitionSlug": "serie-a",
-    "country": "Italy",
-    "round": 13,
-    "utcDate": "2026-11-28T14:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9891",
-      "name": "Frosinone",
-      "shortName": "Frosinone",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9891.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "10167",
-      "name": "Parma",
-      "shortName": "Parma",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10167.png",
-      "score": 0
-    },
-    "score": {
-      "home": 3,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:11.359Z"
-  },
-  {
-    "id": "5868141",
-    "competitionId": "87",
-    "competitionName": "LaLiga",
-    "competitionSlug": "laliga",
-    "country": "Spain",
-    "round": 14,
-    "utcDate": "2026-11-28T13:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8603",
-      "name": "Real Betis",
-      "shortName": "Real Betis",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8603.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "8370",
-      "name": "Rayo Vallecano",
-      "shortName": "Rayo Vallecano",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8370.png",
-      "score": 1
-    },
-    "score": {
-      "home": 0,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:09.727Z"
-  },
-  {
-    "id": "1000021472",
-    "competitionId": "536",
-    "competitionName": "Saudi Pro League",
-    "competitionSlug": "saudi-professional-league",
-    "country": "Saudi Arabia",
-    "round": 13,
-    "utcDate": "2026-11-28T12:15:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "101911",
-      "name": "Al Hazem",
-      "shortName": "Al Hazem",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101911.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "101918",
-      "name": "Al Nassr FC",
-      "shortName": "Al Nassr FC",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
-      "score": 1
-    },
-    "score": {
-      "home": 0,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:23.612Z"
-  },
-  {
-    "id": "6665016",
-    "competitionId": "130",
-    "competitionName": "MLS",
-    "competitionSlug": "mls",
-    "country": "USA",
-    "round": "Round of 16",
-    "utcDate": "2026-11-28T03:30:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "6606",
-      "name": "Real Salt Lake",
-      "shortName": "Salt Lake",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6606.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "307691",
-      "name": "Vancouver Whitecaps",
-      "shortName": "Vancouver",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/307691.png",
-      "score": 1
-    },
-    "score": {
-      "home": 0,
-      "away": 1
-    },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
-  },
-  {
-    "id": "6580842",
-    "competitionId": "130",
-    "competitionName": "MLS",
-    "competitionSlug": "mls",
-    "country": "USA",
-    "round": "Round of 16",
-    "utcDate": "2026-11-28T01:00:00Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "6001",
-      "name": "Columbus Crew",
-      "shortName": "Columbus",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6001.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "960720",
-      "name": "Inter Miami CF",
-      "shortName": "Inter Miami CF",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/960720.png",
-      "score": 0
-    },
-    "score": {
-      "home": 1,
-      "away": 0
-    },
-    "updatedAt": "2026-12-05T23:42:22.112Z"
+    "updatedAt": "2026-12-06T05:15:40.445Z"
   }
 ]
