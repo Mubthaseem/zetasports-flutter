@@ -2,7 +2,7 @@
   "competitionId": "53",
   "competitionName": "Ligue 1",
   "season": "2026/2027",
-  "updatedAt": "2026-12-06T05:59:56.033Z",
+  "updatedAt": "2026-12-06T15:31:52.256Z",
   "table": [
     {
       "position": 1,
@@ -42,6 +42,25 @@
     },
     {
       "position": 3,
+      "teamId": "9748",
+      "teamName": "Lyon",
+      "shortName": "Lyon",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9748.png",
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "goalsFor": 19,
+      "goalsAgainst": 13,
+      "goalDifference": 6,
+      "points": 23,
+      "form": [
+        "#2AD572"
+      ],
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 4,
       "teamId": "9829",
       "teamName": "Monaco",
       "shortName": "Monaco",
@@ -55,11 +74,11 @@
       "goalDifference": 5,
       "points": 23,
       "form": [
-        "#2AD572"
+        "#FFD908"
       ]
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": "8639",
       "teamName": "Lille",
       "shortName": "Lille",
@@ -73,11 +92,11 @@
       "goalDifference": 5,
       "points": 22,
       "form": [
-        "#FFD908"
+        "#0046A7"
       ]
     },
     {
-      "position": 5,
+      "position": 6,
       "teamId": "8592",
       "teamName": "Marseille",
       "shortName": "Marseille",
@@ -91,11 +110,11 @@
       "goalDifference": 9,
       "points": 21,
       "form": [
-        "#0046A7"
+        "#02CCF0"
       ]
     },
     {
-      "position": 6,
+      "position": 7,
       "teamId": "8521",
       "teamName": "Brest",
       "shortName": "Brest",
@@ -107,13 +126,10 @@
       "goalsFor": 20,
       "goalsAgainst": 12,
       "goalDifference": 8,
-      "points": 21,
-      "form": [
-        "#02CCF0"
-      ]
+      "points": 21
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": "9831",
       "teamName": "Nice",
       "shortName": "Nice",
@@ -124,21 +140,6 @@
       "lost": 4,
       "goalsFor": 21,
       "goalsAgainst": 16,
-      "goalDifference": 5,
-      "points": 20
-    },
-    {
-      "position": 8,
-      "teamId": "9748",
-      "teamName": "Lyon",
-      "shortName": "Lyon",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9748.png",
-      "played": 12,
-      "won": 6,
-      "drawn": 2,
-      "lost": 4,
-      "goalsFor": 17,
-      "goalsAgainst": 12,
       "goalDifference": 5,
       "points": 20
     },
@@ -253,17 +254,18 @@
       "teamName": "Troyes",
       "shortName": "Troyes",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10242.png",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "drawn": 2,
-      "lost": 7,
-      "goalsFor": 11,
-      "goalsAgainst": 22,
-      "goalDifference": -11,
+      "lost": 8,
+      "goalsFor": 12,
+      "goalsAgainst": 24,
+      "goalDifference": -12,
       "points": 11,
       "form": [
         "#FFA72F"
-      ]
+      ],
+      "qualificationZone": "Active"
     },
     {
       "position": 17,
