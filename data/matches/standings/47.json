@@ -2,7 +2,7 @@
   "competitionId": "47",
   "competitionName": "Premier League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-05T19:55:31.431Z",
+  "updatedAt": "2026-12-06T05:59:49.235Z",
   "table": [
     {
       "position": 1,
@@ -28,14 +28,14 @@
       "teamName": "Manchester City",
       "shortName": "Man City",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
-      "played": 13,
+      "played": 14,
       "won": 8,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 3,
-      "goalsFor": 26,
-      "goalsAgainst": 16,
+      "goalsFor": 27,
+      "goalsAgainst": 17,
       "goalDifference": 10,
-      "points": 26,
+      "points": 27,
       "form": [
         "#2AD572"
       ]
@@ -96,6 +96,21 @@
     },
     {
       "position": 6,
+      "teamId": "9937",
+      "teamName": "Brentford",
+      "shortName": "Brentford",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
+      "played": 14,
+      "won": 5,
+      "drawn": 7,
+      "lost": 2,
+      "goalsFor": 26,
+      "goalsAgainst": 13,
+      "goalDifference": 13,
+      "points": 22
+    },
+    {
+      "position": 7,
       "teamId": "8455",
       "teamName": "Chelsea",
       "shortName": "Chelsea",
@@ -110,7 +125,7 @@
       "points": 22
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": "8678",
       "teamName": "AFC Bournemouth",
       "shortName": "Bournemouth",
@@ -123,21 +138,6 @@
       "goalsAgainst": 17,
       "goalDifference": 3,
       "points": 22
-    },
-    {
-      "position": 8,
-      "teamId": "9937",
-      "teamName": "Brentford",
-      "shortName": "Brentford",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
-      "played": 13,
-      "won": 5,
-      "drawn": 6,
-      "lost": 2,
-      "goalsFor": 25,
-      "goalsAgainst": 12,
-      "goalDifference": 13,
-      "points": 21
     },
     {
       "position": 9,
