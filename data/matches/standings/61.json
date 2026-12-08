@@ -2,7 +2,7 @@
   "competitionId": "61",
   "competitionName": "Liga Portugal",
   "season": "2026/2027",
-  "updatedAt": "2026-12-07T07:42:31.111Z",
+  "updatedAt": "2026-12-08T01:22:59.785Z",
   "table": [
     {
       "position": 1,
@@ -141,6 +141,21 @@
     },
     {
       "position": 9,
+      "teamId": "9780",
+      "teamName": "Alverca",
+      "shortName": "Alverca",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9780.png",
+      "played": 13,
+      "won": 5,
+      "drawn": 3,
+      "lost": 5,
+      "goalsFor": 20,
+      "goalsAgainst": 18,
+      "goalDifference": 2,
+      "points": 18
+    },
+    {
+      "position": 10,
       "teamId": "1634",
       "teamName": "Famalicão",
       "shortName": "Famalicão",
@@ -155,33 +170,18 @@
       "points": 16
     },
     {
-      "position": 10,
-      "teamId": "9780",
-      "teamName": "Alverca",
-      "shortName": "Alverca",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9780.png",
-      "played": 12,
-      "won": 4,
-      "drawn": 3,
-      "lost": 5,
-      "goalsFor": 16,
-      "goalsAgainst": 16,
-      "goalDifference": 0,
-      "points": 15
-    },
-    {
       "position": 11,
       "teamId": "8348",
       "teamName": "Moreirense",
       "shortName": "Moreirense",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8348.png",
-      "played": 12,
+      "played": 13,
       "won": 4,
       "drawn": 2,
-      "lost": 6,
-      "goalsFor": 13,
-      "goalsAgainst": 20,
-      "goalDifference": -7,
+      "lost": 7,
+      "goalsFor": 15,
+      "goalsAgainst": 24,
+      "goalDifference": -9,
       "points": 14
     },
     {
