@@ -2,10 +2,20 @@
   "competitionId": "42",
   "competitionName": "UEFA Champions League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-09T20:01:58.981Z",
+  "updatedAt": "2026-12-10T13:14:04.526Z",
   "scorers": [
     {
       "rank": 1,
+      "playerId": "701154",
+      "playerName": "Kylian Mbappé",
+      "teamId": "8633",
+      "teamName": "Real Madrid",
+      "teamLogoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
+      "goals": 8,
+      "assists": 0
+    },
+    {
+      "rank": 2,
       "playerId": "873270",
       "playerName": "Anastasios Douvikas",
       "teamId": "10171",
@@ -15,22 +25,12 @@
       "assists": 0
     },
     {
-      "rank": 2,
+      "rank": 3,
       "playerId": "737066",
       "playerName": "Erling Haaland",
       "teamId": "8456",
       "teamName": "Manchester City",
       "teamLogoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
-      "goals": 6,
-      "assists": 0
-    },
-    {
-      "rank": 3,
-      "playerId": "701154",
-      "playerName": "Kylian Mbappé",
-      "teamId": "8633",
-      "teamName": "Real Madrid",
-      "teamLogoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
       "goals": 6,
       "assists": 0
     }
