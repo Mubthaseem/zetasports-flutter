@@ -2,7 +2,7 @@
   "competitionId": "516",
   "competitionName": "Algerian Ligue 1",
   "season": "2026/2027",
-  "updatedAt": "2026-12-11T08:56:28.204Z",
+  "updatedAt": "2026-12-12T05:13:52.970Z",
   "table": [
     {
       "position": 1,
@@ -42,6 +42,24 @@
     },
     {
       "position": 3,
+      "teamId": "101628",
+      "teamName": "USM Alger",
+      "shortName": "USM Alger",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101628.png",
+      "played": 10,
+      "won": 6,
+      "drawn": 2,
+      "lost": 2,
+      "goalsFor": 13,
+      "goalsAgainst": 7,
+      "goalDifference": 6,
+      "points": 20,
+      "form": [
+        "#0294F0"
+      ]
+    },
+    {
+      "position": 4,
       "teamId": "101633",
       "teamName": "CR Bélouizdad",
       "shortName": "CR Bélouizdad",
@@ -53,13 +71,10 @@
       "goalsFor": 13,
       "goalsAgainst": 8,
       "goalDifference": 5,
-      "points": 20,
-      "form": [
-        "#0294F0"
-      ]
+      "points": 20
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": "1792386",
       "teamName": "MB Rouissat",
       "shortName": "MB Rouissat",
@@ -74,7 +89,7 @@
       "points": 19
     },
     {
-      "position": 5,
+      "position": 6,
       "teamId": "6353",
       "teamName": "MC Alger",
       "shortName": "MC Alger",
@@ -89,34 +104,19 @@
       "points": 18
     },
     {
-      "position": 6,
+      "position": 7,
       "teamId": "101636",
       "teamName": "MC Oran",
       "shortName": "MC Oran",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101636.png",
-      "played": 10,
+      "played": 11,
       "won": 5,
       "drawn": 3,
-      "lost": 2,
+      "lost": 3,
       "goalsFor": 8,
-      "goalsAgainst": 4,
-      "goalDifference": 4,
+      "goalsAgainst": 6,
+      "goalDifference": 2,
       "points": 18
-    },
-    {
-      "position": 7,
-      "teamId": "101628",
-      "teamName": "USM Alger",
-      "shortName": "USM Alger",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101628.png",
-      "played": 9,
-      "won": 5,
-      "drawn": 2,
-      "lost": 2,
-      "goalsFor": 11,
-      "goalsAgainst": 7,
-      "goalDifference": 4,
-      "points": 17
     },
     {
       "position": 8,
