@@ -2,7 +2,7 @@
   "competitionId": "53",
   "competitionName": "Ligue 1",
   "season": "2026/2027",
-  "updatedAt": "2026-12-12T21:39:01.455Z",
+  "updatedAt": "2026-12-13T11:53:33.714Z",
   "table": [
     {
       "position": 1,
@@ -96,25 +96,6 @@
     },
     {
       "position": 6,
-      "teamId": "8521",
-      "teamName": "Brest",
-      "shortName": "Brest",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8521.png",
-      "played": 14,
-      "won": 6,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 23,
-      "goalsAgainst": 16,
-      "goalDifference": 7,
-      "points": 22,
-      "form": [
-        "#02CCF0"
-      ],
-      "qualificationZone": "Active"
-    },
-    {
-      "position": 7,
       "teamId": "8639",
       "teamName": "Lille",
       "shortName": "Lille",
@@ -126,7 +107,25 @@
       "goalsFor": 16,
       "goalsAgainst": 11,
       "goalDifference": 5,
-      "points": 22
+      "points": 22,
+      "form": [
+        "#02CCF0"
+      ]
+    },
+    {
+      "position": 7,
+      "teamId": "8521",
+      "teamName": "Brest",
+      "shortName": "Brest",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8521.png",
+      "played": 14,
+      "won": 6,
+      "drawn": 3,
+      "lost": 5,
+      "goalsFor": 23,
+      "goalsAgainst": 17,
+      "goalDifference": 6,
+      "points": 21
     },
     {
       "position": 8,
@@ -220,6 +219,21 @@
     },
     {
       "position": 14,
+      "teamId": "10242",
+      "teamName": "Troyes",
+      "shortName": "Troyes",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10242.png",
+      "played": 14,
+      "won": 4,
+      "drawn": 2,
+      "lost": 8,
+      "goalsFor": 13,
+      "goalsAgainst": 24,
+      "goalDifference": -11,
+      "points": 14
+    },
+    {
+      "position": 15,
       "teamId": "9848",
       "teamName": "Strasbourg",
       "shortName": "Strasbourg",
@@ -231,11 +245,10 @@
       "goalsFor": 21,
       "goalsAgainst": 27,
       "goalDifference": -6,
-      "points": 13,
-      "qualificationZone": "Active"
+      "points": 13
     },
     {
-      "position": 15,
+      "position": 16,
       "teamId": "8583",
       "teamName": "Auxerre",
       "shortName": "Auxerre",
@@ -247,26 +260,10 @@
       "goalsFor": 16,
       "goalsAgainst": 29,
       "goalDifference": -13,
-      "points": 13
-    },
-    {
-      "position": 16,
-      "teamId": "10242",
-      "teamName": "Troyes",
-      "shortName": "Troyes",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10242.png",
-      "played": 14,
-      "won": 3,
-      "drawn": 3,
-      "lost": 8,
-      "goalsFor": 12,
-      "goalsAgainst": 24,
-      "goalDifference": -12,
-      "points": 12,
+      "points": 13,
       "form": [
         "#FFA72F"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 17,
@@ -284,8 +281,7 @@
       "points": 11,
       "form": [
         "#FF4646"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 18,

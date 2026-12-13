@@ -2,7 +2,7 @@
   "competitionId": "61",
   "competitionName": "Liga Portugal",
   "season": "2026/2027",
-  "updatedAt": "2026-12-12T21:39:20.615Z",
+  "updatedAt": "2026-12-13T11:53:56.235Z",
   "table": [
     {
       "position": 1,
@@ -47,17 +47,16 @@
       "shortName": "Sporting CP",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
       "played": 14,
-      "won": 8,
-      "drawn": 4,
+      "won": 9,
+      "drawn": 3,
       "lost": 2,
-      "goalsFor": 27,
+      "goalsFor": 31,
       "goalsAgainst": 15,
-      "goalDifference": 12,
-      "points": 28,
+      "goalDifference": 16,
+      "points": 30,
       "form": [
         "#FFD908"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 4,
@@ -97,22 +96,6 @@
     },
     {
       "position": 6,
-      "teamId": "9764",
-      "teamName": "Gil Vicente",
-      "shortName": "Gil Vicente",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9764.png",
-      "played": 14,
-      "won": 6,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 14,
-      "goalsAgainst": 10,
-      "goalDifference": 4,
-      "points": 22,
-      "qualificationZone": "Active"
-    },
-    {
-      "position": 7,
       "teamId": "10264",
       "teamName": "Braga",
       "shortName": "Braga",
@@ -124,6 +107,21 @@
       "goalsFor": 17,
       "goalsAgainst": 14,
       "goalDifference": 3,
+      "points": 21
+    },
+    {
+      "position": 7,
+      "teamId": "9764",
+      "teamName": "Gil Vicente",
+      "shortName": "Gil Vicente",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9764.png",
+      "played": 14,
+      "won": 6,
+      "drawn": 3,
+      "lost": 5,
+      "goalsFor": 14,
+      "goalsAgainst": 14,
+      "goalDifference": 0,
       "points": 21
     },
     {
