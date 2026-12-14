@@ -2,7 +2,7 @@
   "competitionId": "47",
   "competitionName": "Premier League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-13T11:53:28.240Z",
+  "updatedAt": "2026-12-14T03:21:18.166Z",
   "table": [
     {
       "position": 1,
@@ -10,14 +10,14 @@
       "teamName": "Arsenal",
       "shortName": "Arsenal",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
-      "played": 14,
-      "won": 9,
+      "played": 15,
+      "won": 10,
       "drawn": 4,
       "lost": 1,
-      "goalsFor": 21,
-      "goalsAgainst": 11,
-      "goalDifference": 10,
-      "points": 31,
+      "goalsFor": 25,
+      "goalsAgainst": 12,
+      "goalDifference": 13,
+      "points": 34,
       "form": [
         "#2AD572"
       ]
@@ -42,6 +42,24 @@
     },
     {
       "position": 3,
+      "teamId": "10204",
+      "teamName": "Brighton & Hove Albion",
+      "shortName": "Brighton",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
+      "played": 15,
+      "won": 8,
+      "drawn": 3,
+      "lost": 4,
+      "goalsFor": 28,
+      "goalsAgainst": 11,
+      "goalDifference": 17,
+      "points": 27,
+      "form": [
+        "#2AD572"
+      ]
+    },
+    {
+      "position": 4,
       "teamId": "8650",
       "teamName": "Liverpool",
       "shortName": "Liverpool",
@@ -59,7 +77,7 @@
       ]
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": "9937",
       "teamName": "Brentford",
       "shortName": "Brentford",
@@ -72,24 +90,6 @@
       "goalsAgainst": 13,
       "goalDifference": 15,
       "points": 25,
-      "form": [
-        "#2AD572"
-      ]
-    },
-    {
-      "position": 5,
-      "teamId": "10204",
-      "teamName": "Brighton & Hove Albion",
-      "shortName": "Brighton",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
-      "played": 14,
-      "won": 7,
-      "drawn": 3,
-      "lost": 4,
-      "goalsFor": 26,
-      "goalsAgainst": 10,
-      "goalDifference": 16,
-      "points": 24,
       "form": [
         "#0046A7"
       ]
@@ -126,17 +126,17 @@
     },
     {
       "position": 8,
-      "teamId": "8678",
-      "teamName": "AFC Bournemouth",
-      "shortName": "Bournemouth",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
-      "played": 14,
-      "won": 6,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 20,
-      "goalsAgainst": 17,
-      "goalDifference": 3,
+      "teamId": "10252",
+      "teamName": "Aston Villa",
+      "shortName": "Aston Villa",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
+      "played": 15,
+      "won": 5,
+      "drawn": 7,
+      "lost": 3,
+      "goalsFor": 27,
+      "goalsAgainst": 23,
+      "goalDifference": 4,
       "points": 22
     },
     {
@@ -156,6 +156,21 @@
     },
     {
       "position": 10,
+      "teamId": "8678",
+      "teamName": "AFC Bournemouth",
+      "shortName": "Bournemouth",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
+      "played": 15,
+      "won": 6,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 21,
+      "goalDifference": 0,
+      "points": 22
+    },
+    {
+      "position": 11,
       "teamId": "8667",
       "teamName": "Hull City",
       "shortName": "Hull",
@@ -170,7 +185,7 @@
       "points": 21
     },
     {
-      "position": 11,
+      "position": 12,
       "teamId": "8586",
       "teamName": "Tottenham Hotspur",
       "shortName": "Tottenham",
@@ -185,64 +200,49 @@
       "points": 20
     },
     {
-      "position": 12,
-      "teamId": "10252",
-      "teamName": "Aston Villa",
-      "shortName": "Aston Villa",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
-      "played": 14,
-      "won": 4,
-      "drawn": 7,
-      "lost": 3,
-      "goalsFor": 21,
-      "goalsAgainst": 23,
-      "goalDifference": -2,
-      "points": 19
-    },
-    {
       "position": 13,
       "teamId": "8668",
       "teamName": "Everton",
       "shortName": "Everton",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
-      "played": 14,
+      "played": 15,
       "won": 4,
       "drawn": 6,
-      "lost": 4,
-      "goalsFor": 16,
-      "goalsAgainst": 19,
-      "goalDifference": -3,
+      "lost": 5,
+      "goalsFor": 17,
+      "goalsAgainst": 21,
+      "goalDifference": -4,
       "points": 18
     },
     {
       "position": 14,
-      "teamId": "8669",
-      "teamName": "Coventry City",
-      "shortName": "Coventry",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
-      "played": 14,
-      "won": 5,
-      "drawn": 0,
-      "lost": 9,
-      "goalsFor": 16,
-      "goalsAgainst": 27,
-      "goalDifference": -11,
-      "points": 15
-    },
-    {
-      "position": 15,
       "teamId": "10203",
       "teamName": "Nottingham Forest",
       "shortName": "Nottm Forest",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10203.png",
-      "played": 14,
+      "played": 15,
       "won": 3,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 6,
-      "goalsFor": 13,
-      "goalsAgainst": 18,
+      "goalsFor": 15,
+      "goalsAgainst": 20,
       "goalDifference": -5,
-      "points": 14
+      "points": 15
+    },
+    {
+      "position": 15,
+      "teamId": "8669",
+      "teamName": "Coventry City",
+      "shortName": "Coventry",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
+      "played": 15,
+      "won": 5,
+      "drawn": 0,
+      "lost": 10,
+      "goalsFor": 16,
+      "goalsAgainst": 33,
+      "goalDifference": -17,
+      "points": 15
     },
     {
       "position": 16,
@@ -265,14 +265,14 @@
       "teamName": "Sunderland",
       "shortName": "Sunderland",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
-      "played": 14,
+      "played": 15,
       "won": 3,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 8,
-      "goalsFor": 10,
-      "goalsAgainst": 21,
+      "goalsFor": 12,
+      "goalsAgainst": 23,
       "goalDifference": -11,
-      "points": 12
+      "points": 13
     },
     {
       "position": 18,
@@ -298,13 +298,13 @@
       "teamName": "Manchester United",
       "shortName": "Man United",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
-      "played": 14,
+      "played": 15,
       "won": 2,
       "drawn": 5,
-      "lost": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 30,
-      "goalDifference": -12,
+      "lost": 8,
+      "goalsFor": 19,
+      "goalsAgainst": 32,
+      "goalDifference": -13,
       "points": 11,
       "form": [
         "#FF4646"
@@ -316,14 +316,14 @@
       "teamName": "Crystal Palace",
       "shortName": "Crystal Palace",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
-      "played": 14,
-      "won": 2,
+      "played": 15,
+      "won": 3,
       "drawn": 2,
       "lost": 10,
-      "goalsFor": 18,
-      "goalsAgainst": 35,
-      "goalDifference": -17,
-      "points": 8,
+      "goalsFor": 20,
+      "goalsAgainst": 36,
+      "goalDifference": -16,
+      "points": 11,
       "form": [
         "#FF4646"
       ]

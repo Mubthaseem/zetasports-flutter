@@ -2,7 +2,7 @@
   "competitionId": "87",
   "competitionName": "LaLiga",
   "season": "2026/2027",
-  "updatedAt": "2026-12-13T11:53:30.368Z",
+  "updatedAt": "2026-12-14T03:21:19.976Z",
   "table": [
     {
       "position": 1,
@@ -28,14 +28,14 @@
       "teamName": "Real Madrid",
       "shortName": "Real Madrid",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
-      "played": 16,
-      "won": 12,
+      "played": 17,
+      "won": 13,
       "drawn": 1,
       "lost": 3,
-      "goalsFor": 39,
+      "goalsFor": 44,
       "goalsAgainst": 14,
-      "goalDifference": 25,
-      "points": 37,
+      "goalDifference": 30,
+      "points": 40,
       "form": [
         "#2AD572"
       ]
@@ -46,14 +46,14 @@
       "teamName": "Atlético Madrid",
       "shortName": "Atlético Madrid",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
-      "played": 16,
+      "played": 17,
       "won": 11,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 4,
-      "goalsFor": 35,
-      "goalsAgainst": 20,
+      "goalsFor": 37,
+      "goalsAgainst": 22,
       "goalDifference": 15,
-      "points": 34,
+      "points": 35,
       "form": [
         "#2AD572"
       ]
@@ -96,6 +96,39 @@
     },
     {
       "position": 6,
+      "teamId": "8560",
+      "teamName": "Real Sociedad",
+      "shortName": "Real Sociedad",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
+      "played": 17,
+      "won": 8,
+      "drawn": 1,
+      "lost": 8,
+      "goalsFor": 28,
+      "goalsAgainst": 34,
+      "goalDifference": -6,
+      "points": 25,
+      "form": [
+        "#02CCF0"
+      ]
+    },
+    {
+      "position": 7,
+      "teamId": "8315",
+      "teamName": "Athletic Club",
+      "shortName": "Athletic Club",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8315.png",
+      "played": 16,
+      "won": 6,
+      "drawn": 6,
+      "lost": 4,
+      "goalsFor": 26,
+      "goalsAgainst": 17,
+      "goalDifference": 9,
+      "points": 24
+    },
+    {
+      "position": 8,
       "teamId": "10205",
       "teamName": "Villarreal",
       "shortName": "Villarreal",
@@ -107,40 +140,7 @@
       "goalsFor": 26,
       "goalsAgainst": 20,
       "goalDifference": 6,
-      "points": 24,
-      "form": [
-        "#02CCF0"
-      ]
-    },
-    {
-      "position": 7,
-      "teamId": "8315",
-      "teamName": "Athletic Club",
-      "shortName": "Athletic Club",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8315.png",
-      "played": 15,
-      "won": 6,
-      "drawn": 5,
-      "lost": 4,
-      "goalsFor": 25,
-      "goalsAgainst": 16,
-      "goalDifference": 9,
-      "points": 23
-    },
-    {
-      "position": 8,
-      "teamId": "8560",
-      "teamName": "Real Sociedad",
-      "shortName": "Real Sociedad",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
-      "played": 16,
-      "won": 7,
-      "drawn": 1,
-      "lost": 8,
-      "goalsFor": 26,
-      "goalsAgainst": 34,
-      "goalDifference": -8,
-      "points": 22
+      "points": 24
     },
     {
       "position": 9,
@@ -174,33 +174,33 @@
     },
     {
       "position": 11,
-      "teamId": "8371",
-      "teamName": "Osasuna",
-      "shortName": "Osasuna",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8371.png",
-      "played": 15,
-      "won": 5,
-      "drawn": 4,
-      "lost": 6,
-      "goalsFor": 16,
-      "goalsAgainst": 24,
-      "goalDifference": -8,
-      "points": 19
-    },
-    {
-      "position": 12,
       "teamId": "9783",
       "teamName": "Deportivo A Coruña",
       "shortName": "Deportivo A Coruña",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9783.png",
-      "played": 15,
+      "played": 16,
       "won": 4,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 5,
-      "goalsFor": 19,
-      "goalsAgainst": 23,
+      "goalsFor": 20,
+      "goalsAgainst": 24,
       "goalDifference": -4,
-      "points": 18
+      "points": 19
+    },
+    {
+      "position": 12,
+      "teamId": "8371",
+      "teamName": "Osasuna",
+      "shortName": "Osasuna",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8371.png",
+      "played": 16,
+      "won": 5,
+      "drawn": 4,
+      "lost": 7,
+      "goalsFor": 16,
+      "goalsAgainst": 29,
+      "goalDifference": -13,
+      "points": 19
     },
     {
       "position": 13,
@@ -238,14 +238,14 @@
       "teamName": "Valencia",
       "shortName": "Valencia",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10267.png",
-      "played": 15,
+      "played": 16,
       "won": 4,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 7,
-      "goalsFor": 13,
-      "goalsAgainst": 21,
+      "goalsFor": 15,
+      "goalsAgainst": 23,
       "goalDifference": -8,
-      "points": 16
+      "points": 17
     },
     {
       "position": 16,
@@ -283,13 +283,13 @@
       "teamName": "Getafe",
       "shortName": "Getafe",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8305.png",
-      "played": 15,
+      "played": 16,
       "won": 3,
       "drawn": 4,
-      "lost": 8,
+      "lost": 9,
       "goalsFor": 8,
-      "goalsAgainst": 24,
-      "goalDifference": -16,
+      "goalsAgainst": 26,
+      "goalDifference": -18,
       "points": 13,
       "form": [
         "#FF4646"
