@@ -2,7 +2,7 @@
   "competitionId": "55",
   "competitionName": "Serie A",
   "season": "2026/2027",
-  "updatedAt": "2026-12-14T03:21:21.199Z",
+  "updatedAt": "2026-12-15T00:41:27.926Z",
   "table": [
     {
       "position": 1,
@@ -118,13 +118,13 @@
       "teamName": "Juventus",
       "shortName": "Juventus",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "drawn": 3,
-      "lost": 4,
-      "goalsFor": 23,
-      "goalsAgainst": 15,
-      "goalDifference": 8,
+      "lost": 5,
+      "goalsFor": 24,
+      "goalsAgainst": 17,
+      "goalDifference": 7,
       "points": 24
     },
     {
@@ -144,6 +144,21 @@
     },
     {
       "position": 9,
+      "teamId": "8524",
+      "teamName": "Atalanta",
+      "shortName": "Atalanta",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8524.png",
+      "played": 15,
+      "won": 6,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 28,
+      "goalsAgainst": 27,
+      "goalDifference": 1,
+      "points": 22
+    },
+    {
+      "position": 10,
       "teamId": "9875",
       "teamName": "Napoli",
       "shortName": "Napoli",
@@ -158,33 +173,18 @@
       "points": 20
     },
     {
-      "position": 10,
-      "teamId": "8524",
-      "teamName": "Atalanta",
-      "shortName": "Atalanta",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8524.png",
-      "played": 14,
-      "won": 5,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 25,
-      "goalsAgainst": 27,
-      "goalDifference": -2,
-      "points": 19
-    },
-    {
       "position": 11,
       "teamId": "10233",
       "teamName": "Genoa",
       "shortName": "Genoa",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10233.png",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 2,
-      "lost": 7,
+      "lost": 8,
       "goalsFor": 15,
-      "goalsAgainst": 22,
-      "goalDifference": -7,
+      "goalsAgainst": 25,
+      "goalDifference": -10,
       "points": 17
     },
     {
@@ -223,14 +223,14 @@
       "teamName": "Monza",
       "shortName": "Monza",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6504.png",
-      "played": 14,
-      "won": 4,
+      "played": 15,
+      "won": 5,
       "drawn": 1,
       "lost": 9,
-      "goalsFor": 22,
-      "goalsAgainst": 29,
-      "goalDifference": -7,
-      "points": 13
+      "goalsFor": 24,
+      "goalsAgainst": 30,
+      "goalDifference": -6,
+      "points": 16
     },
     {
       "position": 15,

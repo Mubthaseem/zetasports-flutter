@@ -2,7 +2,7 @@
   "competitionId": "47",
   "competitionName": "Premier League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-14T03:21:18.166Z",
+  "updatedAt": "2026-12-15T00:41:24.509Z",
   "table": [
     {
       "position": 1,
@@ -96,6 +96,21 @@
     },
     {
       "position": 6,
+      "teamId": "8667",
+      "teamName": "Hull City",
+      "shortName": "Hull",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+      "played": 15,
+      "won": 6,
+      "drawn": 6,
+      "lost": 3,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "goalDifference": 7,
+      "points": 24
+    },
+    {
+      "position": 7,
       "teamId": "8463",
       "teamName": "Leeds United",
       "shortName": "Leeds",
@@ -110,7 +125,7 @@
       "points": 24
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": "8455",
       "teamName": "Chelsea",
       "shortName": "Chelsea",
@@ -125,7 +140,7 @@
       "points": 23
     },
     {
-      "position": 8,
+      "position": 9,
       "teamId": "10252",
       "teamName": "Aston Villa",
       "shortName": "Aston Villa",
@@ -140,7 +155,7 @@
       "points": 22
     },
     {
-      "position": 9,
+      "position": 10,
       "teamId": "10261",
       "teamName": "Newcastle United",
       "shortName": "Newcastle",
@@ -155,7 +170,7 @@
       "points": 22
     },
     {
-      "position": 10,
+      "position": 11,
       "teamId": "8678",
       "teamName": "AFC Bournemouth",
       "shortName": "Bournemouth",
@@ -170,33 +185,18 @@
       "points": 22
     },
     {
-      "position": 11,
-      "teamId": "8667",
-      "teamName": "Hull City",
-      "shortName": "Hull",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
-      "played": 14,
-      "won": 5,
-      "drawn": 6,
-      "lost": 3,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
-      "goalDifference": 5,
-      "points": 21
-    },
-    {
       "position": 12,
       "teamId": "8586",
       "teamName": "Tottenham Hotspur",
       "shortName": "Tottenham",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 5,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 16,
-      "goalsAgainst": 13,
-      "goalDifference": 3,
+      "goalsAgainst": 15,
+      "goalDifference": 1,
       "points": 20
     },
     {
