@@ -2,7 +2,7 @@
   "competitionId": "536",
   "competitionName": "Saudi Pro League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-15T00:41:37.999Z",
+  "updatedAt": "2026-12-16T01:57:15.376Z",
   "table": [
     {
       "position": 1,
@@ -24,6 +24,24 @@
     },
     {
       "position": 2,
+      "teamId": "101919",
+      "teamName": "Al Qadsiah",
+      "shortName": "Al Qadsiah",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101919.png",
+      "played": 16,
+      "won": 12,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 42,
+      "goalsAgainst": 15,
+      "goalDifference": 27,
+      "points": 37,
+      "form": [
+        "#c9dd03"
+      ]
+    },
+    {
+      "position": 3,
       "teamId": "101918",
       "teamName": "Al Nassr FC",
       "shortName": "Al Nassr FC",
@@ -41,37 +59,19 @@
       ]
     },
     {
-      "position": 3,
-      "teamId": "101919",
-      "teamName": "Al Qadsiah",
-      "shortName": "Al Qadsiah",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101919.png",
-      "played": 15,
-      "won": 11,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": 36,
-      "goalsAgainst": 14,
-      "goalDifference": 22,
-      "points": 34,
-      "form": [
-        "#c9dd03"
-      ]
-    },
-    {
       "position": 4,
       "teamId": "2530",
       "teamName": "Al Ahli",
       "shortName": "Al Ahli",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2530.png",
-      "played": 15,
-      "won": 10,
+      "played": 16,
+      "won": 11,
       "drawn": 1,
       "lost": 4,
-      "goalsFor": 37,
-      "goalsAgainst": 23,
-      "goalDifference": 14,
-      "points": 31,
+      "goalsFor": 40,
+      "goalsAgainst": 24,
+      "goalDifference": 16,
+      "points": 34,
       "form": [
         "#FFD908"
       ]
@@ -118,13 +118,13 @@
       "teamName": "Al-Ettifaq",
       "shortName": "Al-Ettifaq",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101915.png",
-      "played": 15,
+      "played": 16,
       "won": 6,
       "drawn": 4,
-      "lost": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 22,
-      "goalDifference": -1,
+      "lost": 6,
+      "goalsFor": 22,
+      "goalsAgainst": 25,
+      "goalDifference": -3,
       "points": 22
     },
     {
@@ -223,13 +223,13 @@
       "teamName": "Al Hazem",
       "shortName": "Al Hazem",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101911.png",
-      "played": 15,
+      "played": 16,
       "won": 3,
       "drawn": 4,
-      "lost": 8,
-      "goalsFor": 21,
-      "goalsAgainst": 25,
-      "goalDifference": -4,
+      "lost": 9,
+      "goalsFor": 22,
+      "goalsAgainst": 31,
+      "goalDifference": -9,
       "points": 13
     },
     {

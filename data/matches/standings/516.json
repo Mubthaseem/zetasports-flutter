@@ -2,7 +2,7 @@
   "competitionId": "516",
   "competitionName": "Algerian Ligue 1",
   "season": "2026/2027",
-  "updatedAt": "2026-12-15T00:42:02.779Z",
+  "updatedAt": "2026-12-16T01:57:42.626Z",
   "table": [
     {
       "position": 1,
@@ -46,14 +46,14 @@
       "teamName": "USM Alger",
       "shortName": "USM Alger",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101628.png",
-      "played": 10,
+      "played": 11,
       "won": 6,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 2,
-      "goalsFor": 13,
-      "goalsAgainst": 7,
+      "goalsFor": 15,
+      "goalsAgainst": 9,
       "goalDifference": 6,
-      "points": 20,
+      "points": 21,
       "form": [
         "#0294F0"
       ]
@@ -210,6 +210,24 @@
     },
     {
       "position": 14,
+      "teamId": "101629",
+      "teamName": "ASO Chlef",
+      "shortName": "ASO Chlef",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101629.png",
+      "played": 13,
+      "won": 1,
+      "drawn": 6,
+      "lost": 6,
+      "goalsFor": 11,
+      "goalsAgainst": 18,
+      "goalDifference": -7,
+      "points": 9,
+      "form": [
+        "#FF4646"
+      ]
+    },
+    {
+      "position": 15,
       "teamId": "1387869",
       "teamName": "USM Khenchela",
       "shortName": "USM Khenchela",
@@ -222,24 +240,6 @@
       "goalsAgainst": 13,
       "goalDifference": -7,
       "points": 9,
-      "form": [
-        "#FF4646"
-      ]
-    },
-    {
-      "position": 15,
-      "teamId": "101629",
-      "teamName": "ASO Chlef",
-      "shortName": "ASO Chlef",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101629.png",
-      "played": 12,
-      "won": 1,
-      "drawn": 5,
-      "lost": 6,
-      "goalsFor": 9,
-      "goalsAgainst": 16,
-      "goalDifference": -7,
-      "points": 8,
       "form": [
         "#FF4646"
       ]
