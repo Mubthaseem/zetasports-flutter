@@ -2,7 +2,7 @@
   "competitionId": "54",
   "competitionName": "Bundesliga",
   "season": "2026/2027",
-  "updatedAt": "2026-12-18T12:03:09.702Z",
+  "updatedAt": "2026-12-18T21:38:41.531Z",
   "table": [
     {
       "position": 1,
@@ -24,6 +24,24 @@
     },
     {
       "position": 2,
+      "teamId": "9823",
+      "teamName": "Bayern München",
+      "shortName": "Bayern München",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
+      "played": 14,
+      "won": 8,
+      "drawn": 5,
+      "lost": 1,
+      "goalsFor": 34,
+      "goalsAgainst": 13,
+      "goalDifference": 21,
+      "points": 29,
+      "form": [
+        "#2AD572"
+      ]
+    },
+    {
+      "position": 3,
       "teamId": "8178",
       "teamName": "Bayer Leverkusen",
       "shortName": "Leverkusen",
@@ -41,7 +59,7 @@
       ]
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": "8358",
       "teamName": "Freiburg",
       "shortName": "Freiburg",
@@ -54,24 +72,6 @@
       "goalsAgainst": 14,
       "goalDifference": 14,
       "points": 27,
-      "form": [
-        "#2AD572"
-      ]
-    },
-    {
-      "position": 4,
-      "teamId": "9823",
-      "teamName": "Bayern München",
-      "shortName": "Bayern München",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
-      "played": 13,
-      "won": 7,
-      "drawn": 5,
-      "lost": 1,
-      "goalsFor": 32,
-      "goalsAgainst": 13,
-      "goalDifference": 19,
-      "points": 26,
       "form": [
         "#2AD572"
       ]
@@ -118,13 +118,13 @@
       "teamName": "Werder Bremen",
       "shortName": "Werder Bremen",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8697.png",
-      "played": 13,
+      "played": 14,
       "won": 5,
       "drawn": 4,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 25,
-      "goalsAgainst": 23,
-      "goalDifference": 2,
+      "goalsAgainst": 25,
+      "goalDifference": 0,
       "points": 19
     },
     {
