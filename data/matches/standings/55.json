@@ -2,7 +2,7 @@
   "competitionId": "55",
   "competitionName": "Serie A",
   "season": "2026/2027",
-  "updatedAt": "2026-12-19T11:32:55.888Z",
+  "updatedAt": "2026-12-19T16:35:08.346Z",
   "table": [
     {
       "position": 1,
@@ -234,6 +234,21 @@
     },
     {
       "position": 15,
+      "teamId": "7943",
+      "teamName": "Sassuolo",
+      "shortName": "Sassuolo",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7943.png",
+      "played": 16,
+      "won": 4,
+      "drawn": 3,
+      "lost": 9,
+      "goalsFor": 22,
+      "goalsAgainst": 34,
+      "goalDifference": -12,
+      "points": 15
+    },
+    {
+      "position": 16,
       "teamId": "9888",
       "teamName": "Lecce",
       "shortName": "Lecce",
@@ -248,7 +263,7 @@
       "points": 13
     },
     {
-      "position": 16,
+      "position": 17,
       "teamId": "8535",
       "teamName": "Fiorentina",
       "shortName": "Fiorentina",
@@ -263,40 +278,7 @@
       "points": 12
     },
     {
-      "position": 17,
-      "teamId": "7943",
-      "teamName": "Sassuolo",
-      "shortName": "Sassuolo",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7943.png",
-      "played": 15,
-      "won": 3,
-      "drawn": 3,
-      "lost": 9,
-      "goalsFor": 18,
-      "goalsAgainst": 33,
-      "goalDifference": -15,
-      "points": 12
-    },
-    {
       "position": 18,
-      "teamId": "10167",
-      "teamName": "Parma",
-      "shortName": "Parma",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10167.png",
-      "played": 15,
-      "won": 3,
-      "drawn": 2,
-      "lost": 10,
-      "goalsFor": 11,
-      "goalsAgainst": 26,
-      "goalDifference": -15,
-      "points": 11,
-      "form": [
-        "#FF4646"
-      ]
-    },
-    {
-      "position": 19,
       "teamId": "7881",
       "teamName": "Venezia",
       "shortName": "Venezia",
@@ -308,6 +290,24 @@
       "goalsFor": 10,
       "goalsAgainst": 26,
       "goalDifference": -16,
+      "points": 11,
+      "form": [
+        "#FF4646"
+      ]
+    },
+    {
+      "position": 19,
+      "teamId": "10167",
+      "teamName": "Parma",
+      "shortName": "Parma",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10167.png",
+      "played": 16,
+      "won": 3,
+      "drawn": 2,
+      "lost": 11,
+      "goalsFor": 12,
+      "goalsAgainst": 30,
+      "goalDifference": -18,
       "points": 11,
       "form": [
         "#FF4646"

@@ -2,7 +2,7 @@
   "competitionId": "516",
   "competitionName": "Algerian Ligue 1",
   "season": "2026/2027",
-  "updatedAt": "2026-12-19T11:33:32.009Z",
+  "updatedAt": "2026-12-19T16:35:46.907Z",
   "table": [
     {
       "position": 1,
@@ -94,13 +94,13 @@
       "teamName": "MB Rouissat",
       "shortName": "MB Rouissat",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1792386.png",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "drawn": 4,
-      "lost": 3,
+      "lost": 4,
       "goalsFor": 10,
-      "goalsAgainst": 8,
-      "goalDifference": 2,
+      "goalsAgainst": 9,
+      "goalDifference": 1,
       "points": 19
     },
     {
@@ -124,13 +124,13 @@
       "teamName": "JS El Biar",
       "shortName": "JS El Biar",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2121859.png",
-      "played": 12,
+      "played": 13,
       "won": 4,
       "drawn": 4,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 15,
-      "goalsAgainst": 12,
-      "goalDifference": 3,
+      "goalsAgainst": 13,
+      "goalDifference": 2,
       "points": 16
     },
     {
@@ -195,6 +195,21 @@
     },
     {
       "position": 13,
+      "teamId": "1387869",
+      "teamName": "USM Khenchela",
+      "shortName": "USM Khenchela",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1387869.png",
+      "played": 13,
+      "won": 2,
+      "drawn": 6,
+      "lost": 5,
+      "goalsFor": 7,
+      "goalsAgainst": 13,
+      "goalDifference": -6,
+      "points": 12
+    },
+    {
+      "position": 14,
       "teamId": "319205",
       "teamName": "CR Temouchent",
       "shortName": "CR Temouchent",
@@ -206,10 +221,31 @@
       "goalsFor": 8,
       "goalsAgainst": 16,
       "goalDifference": -8,
-      "points": 11
+      "points": 11,
+      "form": [
+        "#FF4646"
+      ]
     },
     {
-      "position": 14,
+      "position": 15,
+      "teamId": "316409",
+      "teamName": "US Biskra",
+      "shortName": "US Biskra",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/316409.png",
+      "played": 13,
+      "won": 1,
+      "drawn": 7,
+      "lost": 5,
+      "goalsFor": 6,
+      "goalsAgainst": 15,
+      "goalDifference": -9,
+      "points": 10,
+      "form": [
+        "#FF4646"
+      ]
+    },
+    {
+      "position": 16,
       "teamId": "101629",
       "teamName": "ASO Chlef",
       "shortName": "ASO Chlef",
@@ -222,42 +258,6 @@
       "goalsAgainst": 18,
       "goalDifference": -7,
       "points": 9,
-      "form": [
-        "#FF4646"
-      ]
-    },
-    {
-      "position": 15,
-      "teamId": "1387869",
-      "teamName": "USM Khenchela",
-      "shortName": "USM Khenchela",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1387869.png",
-      "played": 12,
-      "won": 1,
-      "drawn": 6,
-      "lost": 5,
-      "goalsFor": 6,
-      "goalsAgainst": 13,
-      "goalDifference": -7,
-      "points": 9,
-      "form": [
-        "#FF4646"
-      ]
-    },
-    {
-      "position": 16,
-      "teamId": "316409",
-      "teamName": "US Biskra",
-      "shortName": "US Biskra",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/316409.png",
-      "played": 12,
-      "won": 0,
-      "drawn": 7,
-      "lost": 5,
-      "goalsFor": 5,
-      "goalsAgainst": 15,
-      "goalDifference": -10,
-      "points": 7,
       "form": [
         "#FF4646"
       ]
