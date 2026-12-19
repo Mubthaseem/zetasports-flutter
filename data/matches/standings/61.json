@@ -2,7 +2,7 @@
   "competitionId": "61",
   "competitionName": "Liga Portugal",
   "season": "2026/2027",
-  "updatedAt": "2026-12-19T16:35:31.870Z",
+  "updatedAt": "2026-12-19T20:55:12.693Z",
   "table": [
     {
       "position": 1,
@@ -78,24 +78,40 @@
     },
     {
       "position": 5,
-      "teamId": "158085",
-      "teamName": "Arouca",
-      "shortName": "Arouca",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158085.png",
-      "played": 14,
-      "won": 6,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 16,
-      "goalsAgainst": 12,
-      "goalDifference": 4,
-      "points": 22,
+      "teamId": "9764",
+      "teamName": "Gil Vicente",
+      "shortName": "Gil Vicente",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9764.png",
+      "played": 15,
+      "won": 7,
+      "drawn": 3,
+      "lost": 5,
+      "goalsFor": 15,
+      "goalsAgainst": 14,
+      "goalDifference": 1,
+      "points": 24,
       "form": [
         "#02CCF0"
       ]
     },
     {
       "position": 6,
+      "teamId": "158085",
+      "teamName": "Arouca",
+      "shortName": "Arouca",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158085.png",
+      "played": 15,
+      "won": 6,
+      "drawn": 5,
+      "lost": 4,
+      "goalsFor": 17,
+      "goalsAgainst": 13,
+      "goalDifference": 4,
+      "points": 23,
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 7,
       "teamId": "10264",
       "teamName": "Braga",
       "shortName": "Braga",
@@ -107,21 +123,6 @@
       "goalsFor": 19,
       "goalsAgainst": 17,
       "goalDifference": 2,
-      "points": 21
-    },
-    {
-      "position": 7,
-      "teamId": "9764",
-      "teamName": "Gil Vicente",
-      "shortName": "Gil Vicente",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9764.png",
-      "played": 14,
-      "won": 6,
-      "drawn": 3,
-      "lost": 5,
-      "goalsFor": 14,
-      "goalsAgainst": 14,
-      "goalDifference": 0,
       "points": 21
     },
     {
@@ -145,13 +146,13 @@
       "teamName": "Alverca",
       "shortName": "Alverca",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9780.png",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 3,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 21,
-      "goalsAgainst": 20,
-      "goalDifference": 1,
+      "goalsAgainst": 21,
+      "goalDifference": 0,
       "points": 18
     },
     {
@@ -250,17 +251,18 @@
       "teamName": "Casa Pia AC",
       "shortName": "Casa Pia AC",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/212821.png",
-      "played": 14,
+      "played": 15,
       "won": 2,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 8,
-      "goalsFor": 9,
-      "goalsAgainst": 24,
+      "goalsFor": 10,
+      "goalsAgainst": 25,
       "goalDifference": -15,
-      "points": 10,
+      "points": 11,
       "form": [
         "#FFA72F"
-      ]
+      ],
+      "qualificationZone": "Active"
     },
     {
       "position": 17,

@@ -2,7 +2,7 @@
   "competitionId": "55",
   "competitionName": "Serie A",
   "season": "2026/2027",
-  "updatedAt": "2026-12-19T16:35:08.346Z",
+  "updatedAt": "2026-12-19T20:54:50.890Z",
   "table": [
     {
       "position": 1,
@@ -46,14 +46,14 @@
       "teamName": "Milan",
       "shortName": "Milan",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
-      "played": 15,
+      "played": 16,
       "won": 10,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 1,
-      "goalsFor": 31,
-      "goalsAgainst": 15,
+      "goalsFor": 32,
+      "goalsAgainst": 16,
       "goalDifference": 16,
-      "points": 34,
+      "points": 35,
       "form": [
         "#2AD572"
       ]
@@ -64,17 +64,18 @@
       "teamName": "Roma",
       "shortName": "Roma",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-      "played": 15,
+      "played": 16,
       "won": 10,
       "drawn": 3,
-      "lost": 2,
+      "lost": 3,
       "goalsFor": 41,
-      "goalsAgainst": 14,
-      "goalDifference": 27,
+      "goalsAgainst": 16,
+      "goalDifference": 25,
       "points": 33,
       "form": [
         "#2AD572"
-      ]
+      ],
+      "qualificationZone": "Active"
     },
     {
       "position": 5,
@@ -82,20 +83,39 @@
       "teamName": "Como",
       "shortName": "Como",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
-      "played": 15,
+      "played": 16,
       "won": 10,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 3,
-      "goalsFor": 25,
-      "goalsAgainst": 13,
+      "goalsFor": 26,
+      "goalsAgainst": 14,
       "goalDifference": 12,
-      "points": 32,
+      "points": 33,
       "form": [
         "#0046A7"
       ]
     },
     {
       "position": 6,
+      "teamId": "9885",
+      "teamName": "Juventus",
+      "shortName": "Juventus",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
+      "played": 16,
+      "won": 8,
+      "drawn": 3,
+      "lost": 5,
+      "goalsFor": 26,
+      "goalsAgainst": 17,
+      "goalDifference": 9,
+      "points": 27,
+      "form": [
+        "#02CCF0"
+      ],
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 7,
       "teamId": "9891",
       "teamName": "Frosinone",
       "shortName": "Frosinone",
@@ -107,25 +127,7 @@
       "goalsFor": 37,
       "goalsAgainst": 32,
       "goalDifference": 5,
-      "points": 27,
-      "form": [
-        "#02CCF0"
-      ]
-    },
-    {
-      "position": 7,
-      "teamId": "9885",
-      "teamName": "Juventus",
-      "shortName": "Juventus",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
-      "played": 15,
-      "won": 7,
-      "drawn": 3,
-      "lost": 5,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
-      "goalDifference": 7,
-      "points": 24
+      "points": 27
     },
     {
       "position": 8,

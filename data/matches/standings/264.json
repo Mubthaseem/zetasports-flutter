@@ -2,7 +2,7 @@
   "competitionId": "264",
   "competitionName": "AFC Champions League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-19T16:35:21.254Z",
+  "updatedAt": "2026-12-19T20:55:03.111Z",
   "table": [
     {
       "position": 1,
@@ -32,14 +32,13 @@
       "won": 10,
       "drawn": 2,
       "lost": 2,
-      "goalsFor": 23,
+      "goalsFor": 24,
       "goalsAgainst": 8,
-      "goalDifference": 15,
+      "goalDifference": 16,
       "points": 32,
       "form": [
         "#FFD908"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 3,
@@ -52,13 +51,12 @@
       "drawn": 2,
       "lost": 4,
       "goalsFor": 29,
-      "goalsAgainst": 20,
-      "goalDifference": 9,
+      "goalsAgainst": 21,
+      "goalDifference": 8,
       "points": 26,
       "form": [
         "#FFD908"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 4,
@@ -80,6 +78,25 @@
     },
     {
       "position": 5,
+      "teamId": "96953",
+      "teamName": "Francs Borains",
+      "shortName": "Francs Borains",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/96953.png",
+      "played": 14,
+      "won": 7,
+      "drawn": 2,
+      "lost": 5,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
+      "goalDifference": 0,
+      "points": 23,
+      "form": [
+        "#FFD908"
+      ],
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 6,
       "teamId": "2263",
       "teamName": "Sporting Hasselt",
       "shortName": "Sporting Hasselt",
@@ -91,25 +108,7 @@
       "goalsFor": 24,
       "goalsAgainst": 21,
       "goalDifference": 3,
-      "points": 22,
-      "form": [
-        "#FFD908"
-      ]
-    },
-    {
-      "position": 6,
-      "teamId": "96953",
-      "teamName": "Francs Borains",
-      "shortName": "Francs Borains",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/96953.png",
-      "played": 13,
-      "won": 6,
-      "drawn": 2,
-      "lost": 5,
-      "goalsFor": 15,
-      "goalsAgainst": 17,
-      "goalDifference": -2,
-      "points": 20
+      "points": 22
     },
     {
       "position": 7,
@@ -139,8 +138,7 @@
       "goalsFor": 21,
       "goalsAgainst": 28,
       "goalDifference": -7,
-      "points": 18,
-      "qualificationZone": "Active"
+      "points": 18
     },
     {
       "position": 9,
@@ -185,8 +183,7 @@
       "goalsFor": 21,
       "goalsAgainst": 31,
       "goalDifference": -10,
-      "points": 14,
-      "qualificationZone": "Active"
+      "points": 14
     },
     {
       "position": 12,
@@ -209,14 +206,15 @@
       "teamName": "Club Brugge NXT",
       "shortName": "Club Brugge NXT",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1173026.png",
-      "played": 13,
+      "played": 14,
       "won": 3,
       "drawn": 4,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 18,
-      "goalsAgainst": 29,
-      "goalDifference": -11,
-      "points": 13
+      "goalsAgainst": 31,
+      "goalDifference": -13,
+      "points": 13,
+      "qualificationZone": "Active"
     },
     {
       "position": 14,
