@@ -1,842 +1,812 @@
 [
   {
-    "id": "6835108",
-    "competitionId": "130",
-    "competitionName": "MLS",
-    "competitionSlug": "mls",
-    "country": "USA",
-    "round": "Final",
-    "utcDate": "2026-12-19T02:17:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "307691",
-      "name": "Vancouver Whitecaps",
-      "shortName": "Vancouver",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/307691.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "6580",
-      "name": "New England Revolution",
-      "shortName": "New England",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6580.png",
-      "score": 0
-    },
-    "score": {
-      "home": 1,
-      "away": 0
-    },
-    "updatedAt": "2026-12-19T20:47:30.658Z"
-  },
-  {
-    "id": "5795567",
-    "competitionId": "47",
-    "competitionName": "Premier League",
-    "competitionSlug": "premier-league",
-    "country": "England",
-    "round": 16,
-    "utcDate": "2026-12-19T12:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9937",
-      "name": "Brentford",
-      "shortName": "Brentford",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "10261",
-      "name": "Newcastle United",
-      "shortName": "Newcastle",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10261.png",
-      "score": 4
-    },
-    "score": {
-      "home": 1,
-      "away": 4
-    },
-    "updatedAt": "2026-12-19T20:47:16.808Z"
-  },
-  {
-    "id": "5868179",
-    "competitionId": "87",
-    "competitionName": "LaLiga",
-    "competitionSlug": "laliga",
-    "country": "Spain",
-    "round": 17,
-    "utcDate": "2026-12-19T13:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8302",
-      "name": "Sevilla",
-      "shortName": "Sevilla",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8302.png",
-      "score": 4
-    },
-    "awayTeam": {
-      "id": "8696",
-      "name": "Racing Santander",
-      "shortName": "Racing Santander",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8696.png",
-      "score": 0
-    },
-    "score": {
-      "home": 4,
-      "away": 0
-    },
-    "updatedAt": "2026-12-19T20:47:19.214Z"
-  },
-  {
-    "id": "5989903",
-    "competitionId": "516",
-    "competitionName": "Algerian Ligue 1",
-    "competitionSlug": "algerian-ligue-1",
-    "country": "Algeria",
-    "round": 13,
-    "utcDate": "2026-12-19T13:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "2121859",
-      "name": "JS El Biar",
-      "shortName": "JS El Biar",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2121859.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "316409",
-      "name": "US Biskra",
-      "shortName": "US Biskra",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/316409.png",
-      "score": 1
-    },
-    "score": {
-      "home": 0,
-      "away": 1
-    },
-    "updatedAt": "2026-12-19T20:47:46.981Z"
-  },
-  {
-    "id": "5989902",
-    "competitionId": "516",
-    "competitionName": "Algerian Ligue 1",
-    "competitionSlug": "algerian-ligue-1",
-    "country": "Algeria",
-    "round": 13,
-    "utcDate": "2026-12-19T13:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "1387869",
-      "name": "USM Khenchela",
-      "shortName": "USM Khenchela",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1387869.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "1792386",
-      "name": "MB Rouissat",
-      "shortName": "MB Rouissat",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1792386.png",
-      "score": 0
-    },
-    "score": {
-      "home": 1,
-      "away": 0
-    },
-    "updatedAt": "2026-12-19T20:47:46.981Z"
-  },
-  {
-    "id": "5749797",
-    "competitionId": "55",
-    "competitionName": "Serie A",
-    "competitionSlug": "serie-a",
-    "country": "Italy",
-    "round": 16,
-    "utcDate": "2026-12-19T14:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "7943",
-      "name": "Sassuolo",
-      "shortName": "Sassuolo",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7943.png",
-      "score": 4
-    },
-    "awayTeam": {
-      "id": "10167",
-      "name": "Parma",
-      "shortName": "Parma",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10167.png",
-      "score": 1
-    },
-    "score": {
-      "home": 4,
-      "away": 1
-    },
-    "updatedAt": "2026-12-19T20:47:20.924Z"
-  },
-  {
-    "id": "5881260",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 14,
-    "utcDate": "2026-12-19T14:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8406",
-      "name": "Augsburg",
-      "shortName": "Augsburg",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8406.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "8460",
-      "name": "Paderborn",
-      "shortName": "Paderborn",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8460.png",
-      "score": 2
-    },
-    "score": {
-      "home": 3,
-      "away": 2
-    },
-    "updatedAt": "2026-12-19T20:47:21.823Z"
-  },
-  {
-    "id": "5881261",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 14,
-    "utcDate": "2026-12-19T14:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8178",
-      "name": "Bayer Leverkusen",
-      "shortName": "Leverkusen",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8178.png",
-      "score": 4
-    },
-    "awayTeam": {
-      "id": "9810",
-      "name": "Eintracht Frankfurt",
-      "shortName": "Frankfurt",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9810.png",
-      "score": 1
-    },
-    "score": {
-      "home": 4,
-      "away": 1
-    },
-    "updatedAt": "2026-12-19T20:47:21.823Z"
-  },
-  {
-    "id": "5881263",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 14,
-    "utcDate": "2026-12-19T14:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8232",
-      "name": "Elversberg",
-      "shortName": "Elversberg",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8232.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "9790",
-      "name": "Hamburger SV",
-      "shortName": "Hamburger SV",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9790.png",
-      "score": 1
-    },
-    "score": {
-      "home": 1,
-      "away": 1
-    },
-    "updatedAt": "2026-12-19T20:47:21.823Z"
-  },
-  {
-    "id": "5881265",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 14,
-    "utcDate": "2026-12-19T14:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "9905",
-      "name": "Mainz 05",
-      "shortName": "Mainz",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9905.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8722",
-      "name": "1. FC Köln",
-      "shortName": "Köln",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8722.png",
-      "score": 2
-    },
-    "score": {
-      "home": 2,
-      "away": 2
-    },
-    "updatedAt": "2026-12-19T20:47:21.823Z"
-  },
-  {
-    "id": "5795565",
-    "competitionId": "47",
-    "competitionName": "Premier League",
-    "competitionSlug": "premier-league",
-    "country": "England",
-    "round": 16,
-    "utcDate": "2026-12-19T15:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8678",
-      "name": "AFC Bournemouth",
-      "shortName": "Bournemouth",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
-      "score": 1
-    },
-    "awayTeam": {
-      "id": "8669",
-      "name": "Coventry City",
-      "shortName": "Coventry",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8669.png",
-      "score": 1
-    },
-    "score": {
-      "home": 1,
-      "away": 1
-    },
-    "updatedAt": "2026-12-19T20:47:16.808Z"
-  },
-  {
-    "id": "5795570",
-    "competitionId": "47",
-    "competitionName": "Premier League",
-    "competitionSlug": "premier-league",
-    "country": "England",
-    "round": 16,
-    "utcDate": "2026-12-19T15:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8463",
-      "name": "Leeds United",
-      "shortName": "Leeds",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "9879",
-      "name": "Fulham",
-      "shortName": "Fulham",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9879.png",
-      "score": 0
-    },
-    "score": {
-      "home": 3,
-      "away": 0
-    },
-    "updatedAt": "2026-12-19T20:47:16.808Z"
-  },
-  {
-    "id": "5795572",
-    "competitionId": "47",
-    "competitionName": "Premier League",
-    "competitionSlug": "premier-league",
-    "country": "England",
-    "round": 16,
-    "utcDate": "2026-12-19T15:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8456",
-      "name": "Manchester City",
-      "shortName": "Man City",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8667",
-      "name": "Hull City",
-      "shortName": "Hull",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
-      "score": 1
-    },
-    "score": {
-      "home": 2,
-      "away": 1
-    },
-    "updatedAt": "2026-12-19T20:47:16.808Z"
-  },
-  {
-    "id": "1000015539",
-    "competitionId": "264",
-    "competitionName": "AFC Champions League",
-    "competitionSlug": "afc-champions-league",
-    "country": "Asia",
-    "round": 15,
-    "utcDate": "2026-12-19T15:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "7947",
-      "name": "FCV Dender EH",
-      "shortName": "FCV Dender EH",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7947.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "6351",
-      "name": "Eupen",
-      "shortName": "Eupen",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6351.png",
-      "score": 1
-    },
-    "score": {
-      "home": 3,
-      "away": 1
-    },
-    "updatedAt": "2026-12-19T20:47:32.808Z"
-  },
-  {
-    "id": "1000015540",
-    "competitionId": "264",
-    "competitionName": "AFC Champions League",
-    "competitionSlug": "afc-champions-league",
-    "country": "Asia",
-    "round": 15,
-    "utcDate": "2026-12-19T15:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "1379188",
-      "name": "Gent U23",
-      "shortName": "Gent U23",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1379188.png",
-      "score": 3
-    },
-    "awayTeam": {
-      "id": "6363",
-      "name": "FC Liège",
-      "shortName": "FC Liège",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6363.png",
-      "score": 0
-    },
-    "score": {
-      "home": 3,
-      "away": 0
-    },
-    "updatedAt": "2026-12-19T20:47:32.808Z"
-  },
-  {
-    "id": "5868180",
-    "competitionId": "87",
-    "competitionName": "LaLiga",
-    "competitionSlug": "laliga",
-    "country": "Spain",
-    "round": 17,
-    "utcDate": "2026-12-19T15:15:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "10267",
-      "name": "Valencia",
-      "shortName": "Valencia",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10267.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "8558",
-      "name": "Espanyol",
-      "shortName": "Espanyol",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8558.png",
-      "score": 2
-    },
-    "score": {
-      "home": 0,
-      "away": 2
-    },
-    "updatedAt": "2026-12-19T20:47:19.214Z"
-  },
-  {
-    "id": "5781848",
+    "id": "5781847",
     "competitionId": "57",
     "competitionName": "Eredivisie",
     "competitionSlug": "eredivisie",
     "country": "Netherlands",
     "round": 17,
-    "utcDate": "2026-12-19T15:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
+    "utcDate": "2026-12-20T11:15:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
     "homeTeam": {
-      "id": "10218",
-      "name": "Excelsior",
-      "shortName": "Excelsior",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10218.png",
-      "score": 1
+      "id": "8464",
+      "name": "NEC Nijmegen",
+      "shortName": "NEC Nijmegen",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8464.png",
+      "score": null
     },
     "awayTeam": {
-      "id": "10229",
-      "name": "AZ Alkmaar",
-      "shortName": "AZ Alkmaar",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10229.png",
-      "score": 3
+      "id": "10217",
+      "name": "ADO Den Haag",
+      "shortName": "ADO Den Haag",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10217.png",
+      "score": null
     },
     "score": {
-      "home": 1,
-      "away": 3
+      "home": null,
+      "away": null
     },
-    "updatedAt": "2026-12-19T20:47:37.615Z"
+    "updatedAt": "2026-12-20T03:09:21.926Z"
   },
   {
-    "id": "5749790",
+    "id": "5749793",
     "competitionId": "55",
     "competitionName": "Serie A",
     "competitionSlug": "serie-a",
     "country": "Italy",
     "round": 16,
-    "utcDate": "2026-12-19T17:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
+    "utcDate": "2026-12-20T11:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
     "homeTeam": {
-      "id": "8564",
-      "name": "Milan",
-      "shortName": "Milan",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8564.png",
-      "score": 1
+      "id": "8535",
+      "name": "Fiorentina",
+      "shortName": "Fiorentina",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8535.png",
+      "score": null
     },
     "awayTeam": {
-      "id": "10171",
-      "name": "Como",
-      "shortName": "Como",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10171.png",
-      "score": 1
+      "id": "9857",
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9857.png",
+      "score": null
     },
     "score": {
-      "home": 1,
-      "away": 1
+      "home": null,
+      "away": null
     },
-    "updatedAt": "2026-12-19T20:47:20.924Z"
+    "updatedAt": "2026-12-20T03:09:07.990Z"
   },
   {
-    "id": "5795571",
-    "competitionId": "47",
-    "competitionName": "Premier League",
-    "competitionSlug": "premier-league",
-    "country": "England",
-    "round": 16,
-    "utcDate": "2026-12-19T17:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "8650",
-      "name": "Liverpool",
-      "shortName": "Liverpool",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8650.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8586",
-      "name": "Tottenham Hotspur",
-      "shortName": "Tottenham",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8586.png",
-      "score": 1
-    },
-    "score": {
-      "home": 2,
-      "away": 1
-    },
-    "updatedAt": "2026-12-19T20:47:16.808Z"
-  },
-  {
-    "id": "5868177",
+    "id": "5868178",
     "competitionId": "87",
     "competitionName": "LaLiga",
     "competitionSlug": "laliga",
     "country": "Spain",
     "round": 17,
-    "utcDate": "2026-12-19T17:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
+    "utcDate": "2026-12-20T13:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
     "homeTeam": {
-      "id": "8371",
-      "name": "Osasuna",
-      "shortName": "Osasuna",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8371.png",
-      "score": 1
+      "id": "8370",
+      "name": "Rayo Vallecano",
+      "shortName": "Rayo Vallecano",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8370.png",
+      "score": null
     },
     "awayTeam": {
-      "id": "10205",
-      "name": "Villarreal",
-      "shortName": "Villarreal",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10205.png",
-      "score": 3
+      "id": "9864",
+      "name": "Málaga",
+      "shortName": "Málaga",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9864.png",
+      "score": null
     },
     "score": {
-      "home": 1,
-      "away": 3
+      "home": null,
+      "away": null
     },
-    "updatedAt": "2026-12-19T20:47:19.214Z"
+    "updatedAt": "2026-12-20T03:09:06.614Z"
   },
   {
-    "id": "5881266",
-    "competitionId": "54",
-    "competitionName": "Bundesliga",
-    "competitionSlug": "bundesliga",
-    "country": "Germany",
-    "round": 14,
-    "utcDate": "2026-12-19T17:30:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
-    "homeTeam": {
-      "id": "178475",
-      "name": "RB Leipzig",
-      "shortName": "RB Leipzig",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/178475.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "9789",
-      "name": "Borussia Dortmund",
-      "shortName": "Dortmund",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
-      "score": 0
-    },
-    "score": {
-      "home": 2,
-      "away": 0
-    },
-    "updatedAt": "2026-12-19T20:47:21.823Z"
-  },
-  {
-    "id": "5781840",
+    "id": "5781842",
     "competitionId": "57",
     "competitionName": "Eredivisie",
     "competitionSlug": "eredivisie",
     "country": "Netherlands",
     "round": 17,
-    "utcDate": "2026-12-19T17:45:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
+    "utcDate": "2026-12-20T13:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
     "homeTeam": {
-      "id": "6422",
-      "name": "Fortuna Sittard",
-      "shortName": "Fortuna Sittard",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6422.png",
-      "score": 1
+      "id": "7788",
+      "name": "Cambuur",
+      "shortName": "Cambuur",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7788.png",
+      "score": null
     },
     "awayTeam": {
-      "id": "8614",
-      "name": "Sparta Rotterdam",
-      "shortName": "Sparta Rotterdam",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8614.png",
-      "score": 2
+      "id": "8674",
+      "name": "FC Groningen",
+      "shortName": "FC Groningen",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8674.png",
+      "score": null
     },
     "score": {
-      "home": 1,
-      "away": 2
+      "home": null,
+      "away": null
     },
-    "updatedAt": "2026-12-19T20:47:37.615Z"
+    "updatedAt": "2026-12-20T03:09:21.926Z"
   },
   {
-    "id": "5887708",
+    "id": "5781843",
+    "competitionId": "57",
+    "competitionName": "Eredivisie",
+    "competitionSlug": "eredivisie",
+    "country": "Netherlands",
+    "round": 17,
+    "utcDate": "2026-12-20T13:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "10235",
+      "name": "Feyenoord",
+      "shortName": "Feyenoord",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10235.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "8611",
+      "name": "FC Twente",
+      "shortName": "FC Twente",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8611.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:21.926Z"
+  },
+  {
+    "id": "5795568",
+    "competitionId": "47",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "country": "England",
+    "round": 16,
+    "utcDate": "2026-12-20T14:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "10204",
+      "name": "Brighton & Hove Albion",
+      "shortName": "Brighton",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "9902",
+      "name": "Ipswich Town",
+      "shortName": "Ipswich",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:04.882Z"
+  },
+  {
+    "id": "5795573",
+    "competitionId": "47",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "country": "England",
+    "round": 16,
+    "utcDate": "2026-12-20T14:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "10203",
+      "name": "Nottingham Forest",
+      "shortName": "Nottm Forest",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10203.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "8668",
+      "name": "Everton",
+      "shortName": "Everton",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:04.882Z"
+  },
+  {
+    "id": "5795574",
+    "competitionId": "47",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "country": "England",
+    "round": 16,
+    "utcDate": "2026-12-20T14:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "8472",
+      "name": "Sunderland",
+      "shortName": "Sunderland",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "9826",
+      "name": "Crystal Palace",
+      "shortName": "Crystal Palace",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9826.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:04.882Z"
+  },
+  {
+    "id": "5749798",
+    "competitionId": "55",
+    "competitionName": "Serie A",
+    "competitionSlug": "serie-a",
+    "country": "Italy",
+    "round": 16,
+    "utcDate": "2026-12-20T14:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "9804",
+      "name": "Torino",
+      "shortName": "Torino",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9804.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "8529",
+      "name": "Cagliari",
+      "shortName": "Cagliari",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8529.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:07.990Z"
+  },
+  {
+    "id": "5749799",
+    "competitionId": "55",
+    "competitionName": "Serie A",
+    "competitionSlug": "serie-a",
+    "country": "Italy",
+    "round": 16,
+    "utcDate": "2026-12-20T14:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "7881",
+      "name": "Venezia",
+      "shortName": "Venezia",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7881.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "6504",
+      "name": "Monza",
+      "shortName": "Monza",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6504.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:07.990Z"
+  },
+  {
+    "id": "5881264",
+    "competitionId": "54",
+    "competitionName": "Bundesliga",
+    "competitionSlug": "bundesliga",
+    "country": "Germany",
+    "round": 14,
+    "utcDate": "2026-12-20T14:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "8358",
+      "name": "Freiburg",
+      "shortName": "Freiburg",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8358.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "10269",
+      "name": "VfB Stuttgart",
+      "shortName": "VfB Stuttgart",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10269.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:08.741Z"
+  },
+  {
+    "id": "1000015536",
+    "competitionId": "264",
+    "competitionName": "AFC Champions League",
+    "competitionSlug": "afc-champions-league",
+    "country": "Asia",
+    "round": 15,
+    "utcDate": "2026-12-20T15:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "2263",
+      "name": "Sporting Hasselt",
+      "shortName": "Sporting Hasselt",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2263.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "213307",
+      "name": "KSC Lokeren",
+      "shortName": "KSC Lokeren",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/213307.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:17.362Z"
+  },
+  {
+    "id": "5868173",
+    "competitionId": "87",
+    "competitionName": "LaLiga",
+    "competitionSlug": "laliga",
+    "country": "Spain",
+    "round": 17,
+    "utcDate": "2026-12-20T15:15:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "9910",
+      "name": "Celta Vigo",
+      "shortName": "Celta Vigo",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9910.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "9906",
+      "name": "Atlético Madrid",
+      "shortName": "Atlético Madrid",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9906.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:06.614Z"
+  },
+  {
+    "id": "5887713",
     "competitionId": "61",
     "competitionName": "Liga Portugal",
     "competitionSlug": "liga-portugal",
     "country": "Portugal",
     "round": 15,
-    "utcDate": "2026-12-19T18:00:00.000Z",
-    "status": "FINISHED",
-    "minute": "FT",
+    "utcDate": "2026-12-20T15:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
     "homeTeam": {
-      "id": "9780",
-      "name": "Alverca",
-      "shortName": "Alverca",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9780.png",
-      "score": 0
+      "id": "10214",
+      "name": "Nacional",
+      "shortName": "Nacional",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10214.png",
+      "score": null
     },
     "awayTeam": {
-      "id": "9764",
-      "name": "Gil Vicente",
-      "shortName": "Gil Vicente",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9764.png",
-      "score": 1
+      "id": "8348",
+      "name": "Moreirense",
+      "shortName": "Moreirense",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8348.png",
+      "score": null
     },
     "score": {
-      "home": 0,
-      "away": 1
+      "home": null,
+      "away": null
     },
-    "updatedAt": "2026-12-19T20:47:38.656Z"
+    "updatedAt": "2026-12-20T03:09:22.672Z"
   },
   {
-    "id": "1000015538",
-    "competitionId": "264",
-    "competitionName": "AFC Champions League",
-    "competitionSlug": "afc-champions-league",
-    "country": "Asia",
-    "round": 15,
-    "utcDate": "2026-12-19T19:00:00.000Z",
-    "status": "IN_PLAY",
-    "minute": "88‎’‎",
-    "homeTeam": {
-      "id": "1173026",
-      "name": "Club Brugge NXT",
-      "shortName": "Club Brugge NXT",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1173026.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "96953",
-      "name": "Francs Borains",
-      "shortName": "Francs Borains",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/96953.png",
-      "score": 2
-    },
-    "score": {
-      "home": 0,
-      "away": 2
-    },
-    "updatedAt": "2026-12-19T20:47:32.808Z"
-  },
-  {
-    "id": "5749791",
-    "competitionId": "55",
-    "competitionName": "Serie A",
-    "competitionSlug": "serie-a",
-    "country": "Italy",
-    "round": 16,
-    "utcDate": "2026-12-19T19:45:00.000Z",
-    "status": "IN_PLAY",
-    "minute": "HT",
-    "homeTeam": {
-      "id": "8686",
-      "name": "Roma",
-      "shortName": "Roma",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-      "score": 0
-    },
-    "awayTeam": {
-      "id": "9885",
-      "name": "Juventus",
-      "shortName": "Juventus",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9885.png",
-      "score": 2
-    },
-    "score": {
-      "home": 0,
-      "away": 2
-    },
-    "updatedAt": "2026-12-19T20:47:20.924Z"
-  },
-  {
-    "id": "5868175",
-    "competitionId": "87",
-    "competitionName": "LaLiga",
-    "competitionSlug": "laliga",
-    "country": "Spain",
-    "round": 17,
-    "utcDate": "2026-12-19T20:00:00.000Z",
-    "status": "IN_PLAY",
-    "minute": "43‎’‎",
-    "homeTeam": {
-      "id": "8634",
-      "name": "Barcelona",
-      "shortName": "Barcelona",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
-      "score": 2
-    },
-    "awayTeam": {
-      "id": "8560",
-      "name": "Real Sociedad",
-      "shortName": "Real Sociedad",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8560.png",
-      "score": 0
-    },
-    "score": {
-      "home": 2,
-      "away": 0
-    },
-    "updatedAt": "2026-12-19T20:47:19.214Z"
-  },
-  {
-    "id": "5781844",
+    "id": "5781841",
     "competitionId": "57",
     "competitionName": "Eredivisie",
     "competitionSlug": "eredivisie",
     "country": "Netherlands",
     "round": 17,
-    "utcDate": "2026-12-19T20:00:00.000Z",
-    "status": "IN_PLAY",
-    "minute": "45‎’‎",
+    "utcDate": "2026-12-20T15:45:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
     "homeTeam": {
-      "id": "9908",
-      "name": "FC Utrecht",
-      "shortName": "FC Utrecht",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9908.png",
-      "score": 0
+      "id": "6433",
+      "name": "Go Ahead Eagles",
+      "shortName": "Go Ahead Eagles",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6433.png",
+      "score": null
     },
     "awayTeam": {
-      "id": "10228",
-      "name": "SC Heerenveen",
-      "shortName": "SC Heerenveen",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10228.png",
-      "score": 0
+      "id": "8593",
+      "name": "Ajax",
+      "shortName": "Ajax",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8593.png",
+      "score": null
     },
     "score": {
-      "home": 0,
-      "away": 0
+      "home": null,
+      "away": null
     },
-    "updatedAt": "2026-12-19T20:47:37.615Z"
+    "updatedAt": "2026-12-20T03:09:21.926Z"
   },
   {
-    "id": "5887710",
+    "id": "5795566",
+    "competitionId": "47",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "country": "England",
+    "round": 16,
+    "utcDate": "2026-12-20T16:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "9825",
+      "name": "Arsenal",
+      "shortName": "Arsenal",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "10260",
+      "name": "Manchester United",
+      "shortName": "Man United",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:04.882Z"
+  },
+  {
+    "id": "5881268",
+    "competitionId": "54",
+    "competitionName": "Bundesliga",
+    "competitionSlug": "bundesliga",
+    "country": "Germany",
+    "round": 14,
+    "utcDate": "2026-12-20T16:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "8149",
+      "name": "Union Berlin",
+      "shortName": "Union Berlin",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8149.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "8226",
+      "name": "Hoffenheim",
+      "shortName": "Hoffenheim",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8226.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:08.741Z"
+  },
+  {
+    "id": "5749795",
+    "competitionId": "55",
+    "competitionName": "Serie A",
+    "competitionSlug": "serie-a",
+    "country": "Italy",
+    "round": 16,
+    "utcDate": "2026-12-20T17:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "10233",
+      "name": "Genoa",
+      "shortName": "Genoa",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10233.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "8600",
+      "name": "Udinese",
+      "shortName": "Udinese",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8600.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:07.990Z"
+  },
+  {
+    "id": "5868171",
+    "competitionId": "87",
+    "competitionName": "LaLiga",
+    "competitionSlug": "laliga",
+    "country": "Spain",
+    "round": 17,
+    "utcDate": "2026-12-20T17:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "9866",
+      "name": "Deportivo Alavés",
+      "shortName": "Deportivo Alavés",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9866.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "10268",
+      "name": "Elche",
+      "shortName": "Elche",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10268.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:06.614Z"
+  },
+  {
+    "id": "5868176",
+    "competitionId": "87",
+    "competitionName": "LaLiga",
+    "competitionSlug": "laliga",
+    "country": "Spain",
+    "round": 17,
+    "utcDate": "2026-12-20T17:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "8305",
+      "name": "Getafe",
+      "shortName": "Getafe",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8305.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "8581",
+      "name": "Levante",
+      "shortName": "Levante",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8581.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:06.614Z"
+  },
+  {
+    "id": "5887709",
     "competitionId": "61",
     "competitionName": "Liga Portugal",
     "competitionSlug": "liga-portugal",
     "country": "Portugal",
     "round": 15,
-    "utcDate": "2026-12-19T20:30:00.000Z",
-    "status": "IN_PLAY",
-    "minute": "16‎’‎",
+    "utcDate": "2026-12-20T18:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
     "homeTeam": {
-      "id": "158085",
-      "name": "Arouca",
-      "shortName": "Arouca",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/158085.png",
-      "score": 1
+      "id": "1074320",
+      "name": "Estrela da Amadora",
+      "shortName": "Estrela da Amadora",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1074320.png",
+      "score": null
     },
     "awayTeam": {
-      "id": "212821",
-      "name": "Casa Pia AC",
-      "shortName": "Casa Pia AC",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/212821.png",
-      "score": 1
+      "id": "10212",
+      "name": "Marítimo",
+      "shortName": "Marítimo",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10212.png",
+      "score": null
     },
     "score": {
-      "home": 1,
-      "away": 1
+      "home": null,
+      "away": null
     },
-    "updatedAt": "2026-12-19T20:47:38.656Z"
+    "updatedAt": "2026-12-20T03:09:22.672Z"
+  },
+  {
+    "id": "1000015537",
+    "competitionId": "264",
+    "competitionName": "AFC Champions League",
+    "competitionSlug": "afc-champions-league",
+    "country": "Asia",
+    "round": 15,
+    "utcDate": "2026-12-20T18:15:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "465631",
+      "name": "K. Lierse SK",
+      "shortName": "K. Lierse SK",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/465631.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "1378463",
+      "name": "Genk U23",
+      "shortName": "Genk U23",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1378463.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:17.362Z"
+  },
+  {
+    "id": "5881267",
+    "competitionId": "54",
+    "competitionName": "Bundesliga",
+    "competitionSlug": "bundesliga",
+    "country": "Germany",
+    "round": 14,
+    "utcDate": "2026-12-20T18:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "10189",
+      "name": "Schalke 04",
+      "shortName": "Schalke 04",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10189.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "9788",
+      "name": "Borussia Mönchengladbach",
+      "shortName": "M'gladbach",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9788.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:08.741Z"
+  },
+  {
+    "id": "5781845",
+    "competitionId": "57",
+    "competitionName": "Eredivisie",
+    "competitionSlug": "eredivisie",
+    "country": "Netherlands",
+    "round": 17,
+    "utcDate": "2026-12-20T19:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "8640",
+      "name": "PSV Eindhoven",
+      "shortName": "PSV Eindhoven",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8640.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "6413",
+      "name": "PEC Zwolle",
+      "shortName": "PEC Zwolle",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6413.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:21.926Z"
+  },
+  {
+    "id": "5749792",
+    "competitionId": "55",
+    "competitionName": "Serie A",
+    "competitionSlug": "serie-a",
+    "country": "Italy",
+    "round": 16,
+    "utcDate": "2026-12-20T19:45:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "8524",
+      "name": "Atalanta",
+      "shortName": "Atalanta",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8524.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "9875",
+      "name": "Napoli",
+      "shortName": "Napoli",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:07.990Z"
+  },
+  {
+    "id": "5868174",
+    "competitionId": "87",
+    "competitionName": "LaLiga",
+    "competitionSlug": "laliga",
+    "country": "Spain",
+    "round": 17,
+    "utcDate": "2026-12-20T20:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "9783",
+      "name": "Deportivo A Coruña",
+      "shortName": "Deportivo A Coruña",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9783.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "8633",
+      "name": "Real Madrid",
+      "shortName": "Real Madrid",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8633.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:06.614Z"
+  },
+  {
+    "id": "5887715",
+    "competitionId": "61",
+    "competitionName": "Liga Portugal",
+    "competitionSlug": "liga-portugal",
+    "country": "Portugal",
+    "round": 15,
+    "utcDate": "2026-12-20T20:30:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "1567",
+      "name": "Santa Clara",
+      "shortName": "Santa Clara",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1567.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "7844",
+      "name": "Vitória de Guimarães",
+      "shortName": "Vitória de Guimarães",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/7844.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-20T03:09:22.672Z"
   }
 ]
