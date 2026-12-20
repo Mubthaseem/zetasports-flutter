@@ -2,7 +2,7 @@
   "competitionId": "264",
   "competitionName": "AFC Champions League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-20T16:54:00.211Z",
+  "updatedAt": "2026-12-20T21:08:57.658Z",
   "table": [
     {
       "position": 1,
@@ -160,13 +160,13 @@
       "teamName": "K. Lierse SK",
       "shortName": "K. Lierse SK",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/465631.png",
-      "played": 13,
+      "played": 14,
       "won": 4,
       "drawn": 2,
-      "lost": 7,
-      "goalsFor": 14,
-      "goalsAgainst": 21,
-      "goalDifference": -7,
+      "lost": 8,
+      "goalsFor": 15,
+      "goalsAgainst": 23,
+      "goalDifference": -8,
       "points": 14
     },
     {
@@ -186,6 +186,21 @@
     },
     {
       "position": 12,
+      "teamId": "1378463",
+      "teamName": "Genk U23",
+      "shortName": "Genk U23",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1378463.png",
+      "played": 14,
+      "won": 3,
+      "drawn": 5,
+      "lost": 6,
+      "goalsFor": 19,
+      "goalsAgainst": 30,
+      "goalDifference": -11,
+      "points": 14
+    },
+    {
+      "position": 13,
       "teamId": "1378461",
       "teamName": "Anderlecht Futures",
       "shortName": "Anderlecht Futures",
@@ -200,7 +215,7 @@
       "points": 13
     },
     {
-      "position": 13,
+      "position": 14,
       "teamId": "1173026",
       "teamName": "Club Brugge NXT",
       "shortName": "Club Brugge NXT",
@@ -212,22 +227,7 @@
       "goalsFor": 18,
       "goalsAgainst": 31,
       "goalDifference": -13,
-      "points": 13
-    },
-    {
-      "position": 14,
-      "teamId": "1378463",
-      "teamName": "Genk U23",
-      "shortName": "Genk U23",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1378463.png",
-      "played": 13,
-      "won": 2,
-      "drawn": 5,
-      "lost": 6,
-      "goalsFor": 17,
-      "goalsAgainst": 29,
-      "goalDifference": -12,
-      "points": 11,
+      "points": 13,
       "form": [
         "#FF4646"
       ]
