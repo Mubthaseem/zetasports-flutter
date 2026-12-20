@@ -2,7 +2,7 @@
   "competitionId": "54",
   "competitionName": "Bundesliga",
   "season": "2026/2027",
-  "updatedAt": "2026-12-20T11:41:52.043Z",
+  "updatedAt": "2026-12-20T16:53:48.936Z",
   "table": [
     {
       "position": 1,
@@ -24,6 +24,24 @@
     },
     {
       "position": 2,
+      "teamId": "8358",
+      "teamName": "Freiburg",
+      "shortName": "Freiburg",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8358.png",
+      "played": 14,
+      "won": 9,
+      "drawn": 3,
+      "lost": 2,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "goalDifference": 15,
+      "points": 30,
+      "form": [
+        "#2AD572"
+      ]
+    },
+    {
+      "position": 3,
       "teamId": "9789",
       "teamName": "Borussia Dortmund",
       "shortName": "Dortmund",
@@ -41,7 +59,7 @@
       ]
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": "9823",
       "teamName": "Bayern München",
       "shortName": "Bayern München",
@@ -54,24 +72,6 @@
       "goalsAgainst": 13,
       "goalDifference": 21,
       "points": 29,
-      "form": [
-        "#2AD572"
-      ]
-    },
-    {
-      "position": 4,
-      "teamId": "8358",
-      "teamName": "Freiburg",
-      "shortName": "Freiburg",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8358.png",
-      "played": 13,
-      "won": 8,
-      "drawn": 3,
-      "lost": 2,
-      "goalsFor": 28,
-      "goalsAgainst": 14,
-      "goalDifference": 14,
-      "points": 27,
       "form": [
         "#2AD572"
       ]
@@ -159,6 +159,22 @@
     },
     {
       "position": 10,
+      "teamId": "8226",
+      "teamName": "Hoffenheim",
+      "shortName": "Hoffenheim",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8226.png",
+      "played": 14,
+      "won": 6,
+      "drawn": 1,
+      "lost": 7,
+      "goalsFor": 22,
+      "goalsAgainst": 24,
+      "goalDifference": -2,
+      "points": 19,
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 11,
       "teamId": "8722",
       "teamName": "1. FC Köln",
       "shortName": "Köln",
@@ -170,21 +186,6 @@
       "goalsFor": 22,
       "goalsAgainst": 20,
       "goalDifference": 2,
-      "points": 17
-    },
-    {
-      "position": 11,
-      "teamId": "10269",
-      "teamName": "VfB Stuttgart",
-      "shortName": "VfB Stuttgart",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10269.png",
-      "played": 13,
-      "won": 5,
-      "drawn": 2,
-      "lost": 6,
-      "goalsFor": 21,
-      "goalsAgainst": 23,
-      "goalDifference": -2,
       "points": 17
     },
     {
@@ -204,6 +205,21 @@
     },
     {
       "position": 13,
+      "teamId": "10269",
+      "teamName": "VfB Stuttgart",
+      "shortName": "VfB Stuttgart",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10269.png",
+      "played": 14,
+      "won": 5,
+      "drawn": 2,
+      "lost": 7,
+      "goalsFor": 22,
+      "goalsAgainst": 25,
+      "goalDifference": -3,
+      "points": 17
+    },
+    {
+      "position": 14,
       "teamId": "9790",
       "teamName": "Hamburger SV",
       "shortName": "Hamburger SV",
@@ -216,21 +232,6 @@
       "goalsAgainst": 29,
       "goalDifference": -15,
       "points": 17
-    },
-    {
-      "position": 14,
-      "teamId": "8226",
-      "teamName": "Hoffenheim",
-      "shortName": "Hoffenheim",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8226.png",
-      "played": 13,
-      "won": 5,
-      "drawn": 1,
-      "lost": 7,
-      "goalsFor": 20,
-      "goalsAgainst": 24,
-      "goalDifference": -4,
-      "points": 16
     },
     {
       "position": 15,
@@ -271,17 +272,18 @@
       "teamName": "Union Berlin",
       "shortName": "Union Berlin",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8149.png",
-      "played": 13,
+      "played": 14,
       "won": 1,
       "drawn": 4,
-      "lost": 8,
+      "lost": 9,
       "goalsFor": 11,
-      "goalsAgainst": 32,
-      "goalDifference": -21,
+      "goalsAgainst": 34,
+      "goalDifference": -23,
       "points": 7,
       "form": [
         "#FF4646"
-      ]
+      ],
+      "qualificationZone": "Active"
     },
     {
       "position": 18,
