@@ -2,7 +2,7 @@
   "competitionId": "57",
   "competitionName": "Eredivisie",
   "season": "2026/2027",
-  "updatedAt": "2026-12-20T03:50:05.608Z",
+  "updatedAt": "2026-12-20T11:42:11.625Z",
   "table": [
     {
       "position": 1,
@@ -132,6 +132,22 @@
     },
     {
       "position": 8,
+      "teamId": "8464",
+      "teamName": "NEC Nijmegen",
+      "shortName": "NEC Nijmegen",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8464.png",
+      "played": 17,
+      "won": 6,
+      "drawn": 5,
+      "lost": 6,
+      "goalsFor": 26,
+      "goalsAgainst": 26,
+      "goalDifference": 0,
+      "points": 23,
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 9,
       "teamId": "8674",
       "teamName": "FC Groningen",
       "shortName": "FC Groningen",
@@ -143,21 +159,6 @@
       "goalsFor": 38,
       "goalsAgainst": 38,
       "goalDifference": 0,
-      "points": 20
-    },
-    {
-      "position": 9,
-      "teamId": "8464",
-      "teamName": "NEC Nijmegen",
-      "shortName": "NEC Nijmegen",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8464.png",
-      "played": 16,
-      "won": 5,
-      "drawn": 5,
-      "lost": 6,
-      "goalsFor": 25,
-      "goalsAgainst": 26,
-      "goalDifference": -1,
       "points": 20
     },
     {
@@ -274,17 +275,18 @@
       "teamName": "ADO Den Haag",
       "shortName": "ADO Den Haag",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10217.png",
-      "played": 15,
+      "played": 16,
       "won": 2,
       "drawn": 4,
-      "lost": 9,
+      "lost": 10,
       "goalsFor": 19,
-      "goalsAgainst": 32,
-      "goalDifference": -13,
+      "goalsAgainst": 33,
+      "goalDifference": -14,
       "points": 10,
       "form": [
         "#FF4646"
-      ]
+      ],
+      "qualificationZone": "Active"
     },
     {
       "position": 18,
