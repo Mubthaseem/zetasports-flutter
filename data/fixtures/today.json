@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "5989890",
+    "competitionId": "516",
+    "competitionName": "Algerian Ligue 1",
+    "competitionSlug": "algerian-ligue-1",
+    "country": "Algeria",
+    "round": 11,
+    "utcDate": "2026-12-25T17:00:00.000Z",
+    "status": "SCHEDULED",
+    "minute": null,
+    "homeTeam": {
+      "id": "101628",
+      "name": "USM Alger",
+      "shortName": "USM Alger",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101628.png",
+      "score": null
+    },
+    "awayTeam": {
+      "id": "6353",
+      "name": "MC Alger",
+      "shortName": "MC Alger",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/6353.png",
+      "score": null
+    },
+    "score": {
+      "home": null,
+      "away": null
+    },
+    "updatedAt": "2026-12-25T04:08:38.575Z"
+  }
+]
