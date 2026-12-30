@@ -2,7 +2,7 @@
   "competitionId": "516",
   "competitionName": "Algerian Ligue 1",
   "season": "2026/2027",
-  "updatedAt": "2026-12-30T13:44:22.744Z",
+  "updatedAt": "2026-12-30T23:18:46.743Z",
   "table": [
     {
       "position": 1,
@@ -24,6 +24,24 @@
     },
     {
       "position": 2,
+      "teamId": "101633",
+      "teamName": "CR Bélouizdad",
+      "shortName": "CR Bélouizdad",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101633.png",
+      "played": 12,
+      "won": 7,
+      "drawn": 4,
+      "lost": 1,
+      "goalsFor": 17,
+      "goalsAgainst": 11,
+      "goalDifference": 6,
+      "points": 25,
+      "form": [
+        "#FFD908"
+      ]
+    },
+    {
+      "position": 3,
       "teamId": "1660716",
       "teamName": "Olympique Akbou",
       "shortName": "Olympique Akbou",
@@ -37,11 +55,11 @@
       "goalDifference": 7,
       "points": 24,
       "form": [
-        "#FFD908"
+        "#0294F0"
       ]
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": "101628",
       "teamName": "USM Alger",
       "shortName": "USM Alger",
@@ -52,24 +70,6 @@
       "lost": 3,
       "goalsFor": 17,
       "goalsAgainst": 11,
-      "goalDifference": 6,
-      "points": 24,
-      "form": [
-        "#0294F0"
-      ]
-    },
-    {
-      "position": 4,
-      "teamId": "101633",
-      "teamName": "CR Bélouizdad",
-      "shortName": "CR Bélouizdad",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101633.png",
-      "played": 11,
-      "won": 7,
-      "drawn": 3,
-      "lost": 1,
-      "goalsFor": 16,
-      "goalsAgainst": 10,
       "goalDifference": 6,
       "points": 24
     },
@@ -120,6 +120,21 @@
     },
     {
       "position": 8,
+      "teamId": "277392",
+      "teamName": "CS Constantine",
+      "shortName": "CS Constantine",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/277392.png",
+      "played": 13,
+      "won": 5,
+      "drawn": 2,
+      "lost": 6,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
+      "goalDifference": -3,
+      "points": 17
+    },
+    {
+      "position": 9,
       "teamId": "2121859",
       "teamName": "JS El Biar",
       "shortName": "JS El Biar",
@@ -131,21 +146,6 @@
       "goalsFor": 15,
       "goalsAgainst": 13,
       "goalDifference": 2,
-      "points": 16
-    },
-    {
-      "position": 9,
-      "teamId": "277392",
-      "teamName": "CS Constantine",
-      "shortName": "CS Constantine",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/277392.png",
-      "played": 12,
-      "won": 5,
-      "drawn": 1,
-      "lost": 6,
-      "goalsFor": 15,
-      "goalsAgainst": 18,
-      "goalDifference": -3,
       "points": 16
     },
     {
