@@ -2,7 +2,7 @@
   "competitionId": "536",
   "competitionName": "Saudi Pro League",
   "season": "2026/2027",
-  "updatedAt": "2026-12-31T13:56:55.530Z",
+  "updatedAt": "2026-12-31T23:11:54.175Z",
   "table": [
     {
       "position": 1,
@@ -82,14 +82,14 @@
       "teamName": "Al Ittihad",
       "shortName": "Al Ittihad",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8577.png",
-      "played": 16,
+      "played": 17,
       "won": 9,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 1,
-      "goalsFor": 31,
-      "goalsAgainst": 18,
+      "goalsFor": 33,
+      "goalsAgainst": 20,
       "goalDifference": 13,
-      "points": 33,
+      "points": 34,
       "form": [
         "#FFD908"
       ]
@@ -104,14 +104,13 @@
       "won": 7,
       "drawn": 4,
       "lost": 6,
-      "goalsFor": 23,
-      "goalsAgainst": 25,
+      "goalsFor": 24,
+      "goalsAgainst": 26,
       "goalDifference": -2,
       "points": 25,
       "form": [
         "#0046A7"
-      ],
-      "qualificationZone": "Active"
+      ]
     },
     {
       "position": 7,
@@ -149,13 +148,13 @@
       "teamName": "Al Kholood",
       "shortName": "Al Kholood",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1523706.png",
-      "played": 16,
+      "played": 17,
       "won": 6,
       "drawn": 5,
-      "lost": 5,
-      "goalsFor": 27,
-      "goalsAgainst": 32,
-      "goalDifference": -5,
+      "lost": 6,
+      "goalsFor": 28,
+      "goalsAgainst": 35,
+      "goalDifference": -7,
       "points": 23
     },
     {
@@ -175,6 +174,21 @@
     },
     {
       "position": 11,
+      "teamId": "101911",
+      "teamName": "Al Hazem",
+      "shortName": "Al Hazem",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101911.png",
+      "played": 17,
+      "won": 4,
+      "drawn": 4,
+      "lost": 9,
+      "goalsFor": 25,
+      "goalsAgainst": 32,
+      "goalDifference": -7,
+      "points": 16
+    },
+    {
+      "position": 12,
       "teamId": "550433",
       "teamName": "Al Khaleej",
       "shortName": "Al Khaleej",
@@ -189,7 +203,7 @@
       "points": 16
     },
     {
-      "position": 12,
+      "position": 13,
       "teamId": "582749",
       "teamName": "Al-Fayha",
       "shortName": "Al-Fayha",
@@ -198,14 +212,13 @@
       "won": 3,
       "drawn": 6,
       "lost": 8,
-      "goalsFor": 22,
-      "goalsAgainst": 29,
+      "goalsFor": 23,
+      "goalsAgainst": 30,
       "goalDifference": -7,
-      "points": 15,
-      "qualificationZone": "Active"
+      "points": 15
     },
     {
-      "position": 13,
+      "position": 14,
       "teamId": "205687",
       "teamName": "Al-Faisaly",
       "shortName": "Al-Faisaly",
@@ -220,22 +233,22 @@
       "points": 14
     },
     {
-      "position": 14,
-      "teamId": "101911",
-      "teamName": "Al Hazem",
-      "shortName": "Al Hazem",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101911.png",
-      "played": 16,
-      "won": 3,
-      "drawn": 4,
-      "lost": 9,
-      "goalsFor": 22,
-      "goalsAgainst": 31,
-      "goalDifference": -9,
+      "position": 15,
+      "teamId": "205686",
+      "teamName": "Al-Taawoun",
+      "shortName": "Al-Taawoun",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/205686.png",
+      "played": 17,
+      "won": 2,
+      "drawn": 7,
+      "lost": 8,
+      "goalsFor": 13,
+      "goalsAgainst": 26,
+      "goalDifference": -13,
       "points": 13
     },
     {
-      "position": 15,
+      "position": 16,
       "teamId": "582739",
       "teamName": "Al Riyadh",
       "shortName": "Al Riyadh",
@@ -247,22 +260,7 @@
       "goalsFor": 13,
       "goalsAgainst": 38,
       "goalDifference": -25,
-      "points": 13
-    },
-    {
-      "position": 16,
-      "teamId": "205686",
-      "teamName": "Al-Taawoun",
-      "shortName": "Al-Taawoun",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/205686.png",
-      "played": 16,
-      "won": 2,
-      "drawn": 6,
-      "lost": 8,
-      "goalsFor": 11,
-      "goalsAgainst": 24,
-      "goalDifference": -13,
-      "points": 12,
+      "points": 13,
       "form": [
         "#FF4646"
       ]
