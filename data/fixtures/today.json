@@ -7,8 +7,8 @@
     "country": "Saudi Arabia",
     "round": 17,
     "utcDate": "2027-01-01T12:50:00.000Z",
-    "status": "IN_PLAY",
-    "minute": "73‎’‎",
+    "status": "FINISHED",
+    "minute": "FT",
     "homeTeam": {
       "id": "150414",
       "name": "Abha",
@@ -27,7 +27,7 @@
       "home": 2,
       "away": 0
     },
-    "updatedAt": "2027-01-01T14:20:08.756Z"
+    "updatedAt": "2027-01-01T23:06:36.032Z"
   },
   {
     "id": "1000021512",
@@ -37,27 +37,27 @@
     "country": "Saudi Arabia",
     "round": 17,
     "utcDate": "2027-01-01T14:00:00.000Z",
-    "status": "IN_PLAY",
-    "minute": "21‎’‎",
+    "status": "FINISHED",
+    "minute": "FT",
     "homeTeam": {
       "id": "1699505",
       "name": "Neom SC",
       "shortName": "Neom SC",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1699505.png",
-      "score": 0
+      "score": 2
     },
     "awayTeam": {
       "id": "2530",
       "name": "Al Ahli",
       "shortName": "Al Ahli",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2530.png",
-      "score": 1
+      "score": 2
     },
     "score": {
-      "home": 0,
-      "away": 1
+      "home": 2,
+      "away": 2
     },
-    "updatedAt": "2027-01-01T14:20:08.756Z"
+    "updatedAt": "2027-01-01T23:06:36.032Z"
   },
   {
     "id": "1000021509",
@@ -67,27 +67,27 @@
     "country": "Saudi Arabia",
     "round": 17,
     "utcDate": "2027-01-01T16:30:00.000Z",
-    "status": "SCHEDULED",
-    "minute": null,
+    "status": "FINISHED",
+    "minute": "FT",
     "homeTeam": {
       "id": "101918",
       "name": "Al Nassr FC",
       "shortName": "Al Nassr FC",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101918.png",
-      "score": null
+      "score": 0
     },
     "awayTeam": {
       "id": "2529",
       "name": "Al Hilal",
       "shortName": "Al Hilal",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/2529.png",
-      "score": null
+      "score": 1
     },
     "score": {
-      "home": null,
-      "away": null
+      "home": 0,
+      "away": 1
     },
-    "updatedAt": "2027-01-01T14:20:08.756Z"
+    "updatedAt": "2027-01-01T23:06:36.032Z"
   },
   {
     "id": "5795600",
@@ -97,26 +97,26 @@
     "country": "England",
     "round": 19,
     "utcDate": "2027-01-01T20:00:00.000Z",
-    "status": "SCHEDULED",
-    "minute": null,
+    "status": "FINISHED",
+    "minute": "FT",
     "homeTeam": {
       "id": "8463",
       "name": "Leeds United",
       "shortName": "Leeds",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
-      "score": null
+      "score": 3
     },
     "awayTeam": {
       "id": "8668",
       "name": "Everton",
       "shortName": "Everton",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
-      "score": null
+      "score": 1
     },
     "score": {
-      "home": null,
-      "away": null
+      "home": 3,
+      "away": 1
     },
-    "updatedAt": "2027-01-01T14:19:58.855Z"
+    "updatedAt": "2027-01-01T23:06:25.728Z"
   }
 ]
