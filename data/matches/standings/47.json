@@ -2,7 +2,7 @@
   "competitionId": "47",
   "competitionName": "Premier League",
   "season": "2026/2027",
-  "updatedAt": "2027-01-01T14:34:50.696Z",
+  "updatedAt": "2027-01-01T23:17:31.802Z",
   "table": [
     {
       "position": 1,
@@ -60,6 +60,24 @@
     },
     {
       "position": 4,
+      "teamId": "8463",
+      "teamName": "Leeds United",
+      "shortName": "Leeds",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "goalDifference": 15,
+      "points": 33,
+      "form": [
+        "#2AD572"
+      ]
+    },
+    {
+      "position": 5,
       "teamId": "8650",
       "teamName": "Liverpool",
       "shortName": "Liverpool",
@@ -72,24 +90,6 @@
       "goalsAgainst": 19,
       "goalDifference": 10,
       "points": 33,
-      "form": [
-        "#2AD572"
-      ]
-    },
-    {
-      "position": 5,
-      "teamId": "8463",
-      "teamName": "Leeds United",
-      "shortName": "Leeds",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8463.png",
-      "played": 18,
-      "won": 8,
-      "drawn": 6,
-      "lost": 4,
-      "goalsFor": 27,
-      "goalsAgainst": 14,
-      "goalDifference": 13,
-      "points": 30,
       "form": [
         "#0046A7"
       ]
@@ -220,13 +220,13 @@
       "teamName": "Everton",
       "shortName": "Everton",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8668.png",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 7,
-      "lost": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDifference": -7,
+      "lost": 8,
+      "goalsFor": 19,
+      "goalsAgainst": 28,
+      "goalDifference": -9,
       "points": 19
     },
     {
