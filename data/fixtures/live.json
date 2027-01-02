@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "5749802",
+    "competitionId": "55",
+    "competitionName": "Serie A",
+    "competitionSlug": "serie-a",
+    "country": "Italy",
+    "round": 17,
+    "utcDate": "2027-01-02T11:30:00.000Z",
+    "status": "IN_PLAY",
+    "minute": "64‎’‎",
+    "homeTeam": {
+      "id": "8529",
+      "name": "Cagliari",
+      "shortName": "Cagliari",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8529.png",
+      "score": 2
+    },
+    "awayTeam": {
+      "id": "10233",
+      "name": "Genoa",
+      "shortName": "Genoa",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10233.png",
+      "score": 1
+    },
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "updatedAt": "2027-01-02T12:53:18.172Z"
+  },
+  {
+    "id": "5795598",
+    "competitionId": "47",
+    "competitionName": "Premier League",
+    "competitionSlug": "premier-league",
+    "country": "England",
+    "round": 19,
+    "utcDate": "2027-01-02T12:30:00.000Z",
+    "status": "IN_PLAY",
+    "minute": "23‎’‎",
+    "homeTeam": {
+      "id": "10204",
+      "name": "Brighton & Hove Albion",
+      "shortName": "Brighton",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
+      "score": 1
+    },
+    "awayTeam": {
+      "id": "10260",
+      "name": "Manchester United",
+      "shortName": "Man United",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+      "score": 0
+    },
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "updatedAt": "2027-01-02T12:53:14.510Z"
+  }
+]
