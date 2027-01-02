@@ -2,7 +2,7 @@
   "competitionId": "516",
   "competitionName": "Algerian Ligue 1",
   "season": "2026/2027",
-  "updatedAt": "2027-01-02T05:00:01.823Z",
+  "updatedAt": "2027-01-02T13:06:27.840Z",
   "table": [
     {
       "position": 1,
@@ -24,6 +24,25 @@
     },
     {
       "position": 2,
+      "teamId": "1660716",
+      "teamName": "Olympique Akbou",
+      "shortName": "Olympique Akbou",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1660716.png",
+      "played": 14,
+      "won": 7,
+      "drawn": 4,
+      "lost": 3,
+      "goalsFor": 16,
+      "goalsAgainst": 9,
+      "goalDifference": 7,
+      "points": 25,
+      "form": [
+        "#FFD908"
+      ],
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 3,
       "teamId": "101633",
       "teamName": "CR Bélouizdad",
       "shortName": "CR Bélouizdad",
@@ -36,24 +55,6 @@
       "goalsAgainst": 11,
       "goalDifference": 6,
       "points": 25,
-      "form": [
-        "#FFD908"
-      ]
-    },
-    {
-      "position": 3,
-      "teamId": "1660716",
-      "teamName": "Olympique Akbou",
-      "shortName": "Olympique Akbou",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1660716.png",
-      "played": 13,
-      "won": 7,
-      "drawn": 3,
-      "lost": 3,
-      "goalsFor": 16,
-      "goalsAgainst": 9,
-      "goalDifference": 7,
-      "points": 24,
       "form": [
         "#0294F0"
       ]
@@ -94,14 +95,15 @@
       "teamName": "MB Rouissat",
       "shortName": "MB Rouissat",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/1792386.png",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 4,
       "goalsFor": 10,
       "goalsAgainst": 9,
       "goalDifference": 1,
-      "points": 19
+      "points": 20,
+      "qualificationZone": "Active"
     },
     {
       "position": 7,
@@ -109,14 +111,15 @@
       "teamName": "MC Oran",
       "shortName": "MC Oran",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/101636.png",
-      "played": 12,
+      "played": 13,
       "won": 5,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 4,
       "goalsFor": 8,
       "goalsAgainst": 7,
       "goalDifference": 1,
-      "points": 18
+      "points": 19,
+      "qualificationZone": "Active"
     },
     {
       "position": 8,
@@ -232,17 +235,18 @@
       "teamName": "US Biskra",
       "shortName": "US Biskra",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/316409.png",
-      "played": 13,
+      "played": 14,
       "won": 1,
-      "drawn": 7,
+      "drawn": 8,
       "lost": 5,
       "goalsFor": 6,
       "goalsAgainst": 15,
       "goalDifference": -9,
-      "points": 10,
+      "points": 11,
       "form": [
         "#FF4646"
-      ]
+      ],
+      "qualificationZone": "Active"
     },
     {
       "position": 16,

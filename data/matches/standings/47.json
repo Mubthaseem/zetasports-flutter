@@ -2,7 +2,7 @@
   "competitionId": "47",
   "competitionName": "Premier League",
   "season": "2026/2027",
-  "updatedAt": "2027-01-02T04:59:24.783Z",
+  "updatedAt": "2027-01-02T13:05:51.936Z",
   "table": [
     {
       "position": 1,
@@ -24,6 +24,25 @@
     },
     {
       "position": 2,
+      "teamId": "10204",
+      "teamName": "Brighton & Hove Albion",
+      "shortName": "Brighton",
+      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
+      "played": 19,
+      "won": 11,
+      "drawn": 4,
+      "lost": 4,
+      "goalsFor": 38,
+      "goalsAgainst": 12,
+      "goalDifference": 26,
+      "points": 37,
+      "form": [
+        "#2AD572"
+      ],
+      "qualificationZone": "Active"
+    },
+    {
+      "position": 3,
       "teamId": "8456",
       "teamName": "Manchester City",
       "shortName": "Man City",
@@ -36,24 +55,6 @@
       "goalsAgainst": 22,
       "goalDifference": 12,
       "points": 35,
-      "form": [
-        "#2AD572"
-      ]
-    },
-    {
-      "position": 3,
-      "teamId": "10204",
-      "teamName": "Brighton & Hove Albion",
-      "shortName": "Brighton",
-      "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
-      "played": 18,
-      "won": 10,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 37,
-      "goalsAgainst": 12,
-      "goalDifference": 25,
-      "points": 34,
       "form": [
         "#2AD572"
       ]
@@ -235,14 +236,15 @@
       "teamName": "Manchester United",
       "shortName": "Man United",
       "logoUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 5,
-      "lost": 9,
+      "lost": 10,
       "goalsFor": 25,
-      "goalsAgainst": 35,
-      "goalDifference": -10,
-      "points": 17
+      "goalsAgainst": 36,
+      "goalDifference": -11,
+      "points": 17,
+      "qualificationZone": "Active"
     },
     {
       "position": 16,
